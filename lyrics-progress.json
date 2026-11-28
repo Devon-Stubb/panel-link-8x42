@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-27 21:38 CST",
- "updated_epoch": 1795837080,
- "library_songs": 1900,
+ "updated": "2026-11-28 13:01 CST",
+ "updated_epoch": 1795892484,
+ "library_songs": 1905,
  "total": 895,
- "done": 597,
- "open": 298,
+ "done": 602,
+ "open": 293,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 217,
+  "has_lyrics_needs_sync": 212,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 398,
-   "open": 273
+   "done": 403,
+   "open": 268
   },
   "BabyRu78": {
    "done": 67,
@@ -34,6 +34,26 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "krispylife-kidd-lil-yachty-bonus-track-krispy-boat-feat-lil-yachty",
+   "when": "Nov 28 10:50"
+  },
+  {
+   "slug": "nardo-wick-shhh",
+   "when": "Nov 28 10:49"
+  },
+  {
+   "slug": "rio-da-yung-og-rmc-mike-shitty-talkin",
+   "when": "Nov 28 10:49"
+  },
+  {
+   "slug": "dababy-youngboy-never-broke-again-neighborhood-superstar",
+   "when": "Nov 28 10:49"
+  },
+  {
+   "slug": "maf-teeski-thf-lil-law-slug-4-me-feat-thf-lil-law",
+   "when": "Nov 28 10:47"
+  },
   {
    "slug": "jay-montana-topoppgen-puppy-feat-topoppgen",
    "when": "Nov 27 17:34"
@@ -57,14 +77,6 @@
  ],
  "transcribing_now": [],
  "in_progress": [
-  {
-   "slug": "krispylife-kidd-lil-yachty-bonus-track-krispy-boat-feat-lil-yachty",
-   "title": "(Bonus Track) Krispy Boat (feat. Lil Yachty)",
-   "artist": "KrispyLife Kidd, Lil Yachty",
-   "tier": "Rest of playlist",
-   "stage": "Finishing \u2014 checking lines & timing",
-   "detail": "Passes in: enh, raw, small"
-  },
   {
    "slug": "krispylife-kidd-certified-motion",
    "title": "Certified Motion",
