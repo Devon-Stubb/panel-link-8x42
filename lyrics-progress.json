@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-29 05:17 CST",
- "updated_epoch": 1795951024,
- "library_songs": 1905,
+ "updated": "2026-11-29 21:05 UTC",
+ "updated_epoch": 1795986320,
+ "library_songs": 1906,
  "total": 895,
- "done": 602,
- "open": 293,
+ "done": 636,
+ "open": 259,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 212,
+  "has_lyrics_needs_sync": 178,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 403,
-   "open": 268
+   "done": 437,
+   "open": 234
   },
   "BabyRu78": {
    "done": 67,
@@ -35,44 +35,60 @@
  },
  "finished_recently": [
   {
-   "slug": "krispylife-kidd-lil-yachty-bonus-track-krispy-boat-feat-lil-yachty",
-   "when": "Nov 28 10:50"
+   "slug": "chief-keef-tony-montana-flow",
+   "when": "Nov 29 16:47"
   },
   {
-   "slug": "nardo-wick-shhh",
-   "when": "Nov 28 10:49"
+   "slug": "dababy-sellin-crack",
+   "when": "Nov 29 16:47"
   },
   {
-   "slug": "rio-da-yung-og-rmc-mike-shitty-talkin",
-   "when": "Nov 28 10:49"
+   "slug": "dababy-ghetto-girls",
+   "when": "Nov 29 16:47"
   },
   {
-   "slug": "dababy-youngboy-never-broke-again-neighborhood-superstar",
-   "when": "Nov 28 10:49"
+   "slug": "lil-uzi-vert-mama-i-m-sorry",
+   "when": "Nov 29 16:47"
   },
   {
-   "slug": "maf-teeski-thf-lil-law-slug-4-me-feat-thf-lil-law",
-   "when": "Nov 28 10:47"
+   "slug": "lil-uzi-vert-amped",
+   "when": "Nov 29 16:47"
   },
   {
-   "slug": "jay-montana-topoppgen-puppy-feat-topoppgen",
-   "when": "Nov 27 17:34"
+   "slug": "lil-uzi-vert-that-fiya",
+   "when": "Nov 29 16:47"
   },
   {
-   "slug": "babyru78-bak-jay-whole-hunnid",
-   "when": "Nov 27 16:35"
+   "slug": "42-dugg-one-time",
+   "when": "Nov 29 16:47"
   },
   {
-   "slug": "bak-jay-kidding-me",
-   "when": "Nov 27 16:30"
+   "slug": "moneybagg-yo-nun-like-me",
+   "when": "Nov 29 16:47"
   },
   {
-   "slug": "babyru78-one-more-chance",
-   "when": "Nov 27 16:26"
+   "slug": "moneybagg-yo-super-wet",
+   "when": "Nov 29 16:47"
   },
   {
-   "slug": "dee-mula-oh-lord",
-   "when": "Nov 27 11:46"
+   "slug": "sexyy-red-i-m-the-shit",
+   "when": "Nov 29 16:47"
+  },
+  {
+   "slug": "moneybagg-yo-f-my-bm",
+   "when": "Nov 29 16:47"
+  },
+  {
+   "slug": "est-gee-special-remix",
+   "when": "Nov 29 16:47"
+  },
+  {
+   "slug": "est-gee-special",
+   "when": "Nov 29 16:47"
+  },
+  {
+   "slug": "nle-choppa-steppers",
+   "when": "Nov 29 16:47"
   }
  ],
  "transcribing_now": [],
