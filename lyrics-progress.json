@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-30 02:20 CST",
- "updated_epoch": 1796026845,
- "library_songs": 1906,
+ "updated": "2026-11-30 15:41 CST",
+ "updated_epoch": 1796074882,
+ "library_songs": 1911,
  "total": 895,
- "done": 636,
- "open": 259,
+ "done": 641,
+ "open": 254,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 178,
+  "has_lyrics_needs_sync": 173,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 437,
-   "open": 234
+   "done": 442,
+   "open": 229
   },
   "BabyRu78": {
    "done": 67,
@@ -34,6 +34,26 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "bossman-dlow-finesse",
+   "when": "Nov 30 10:53"
+  },
+  {
+   "slug": "chief-keef-dirty-nachos",
+   "when": "Nov 30 10:53"
+  },
+  {
+   "slug": "lil-durk-cross-the-globe",
+   "when": "Nov 30 10:50"
+  },
+  {
+   "slug": "lil-mosey-kamikaze",
+   "when": "Nov 30 10:50"
+  },
+  {
+   "slug": "krispylife-kidd-juice-world",
+   "when": "Nov 30 10:49"
+  },
   {
    "slug": "chief-keef-tony-montana-flow",
    "when": "Nov 29 10:47"
@@ -68,26 +88,6 @@
   },
   {
    "slug": "moneybagg-yo-super-wet",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "sexyy-red-i-m-the-shit",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "moneybagg-yo-f-my-bm",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "est-gee-special-remix",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "est-gee-special",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "nle-choppa-steppers",
    "when": "Nov 29 10:47"
   }
  ],
