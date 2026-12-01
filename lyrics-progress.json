@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-01 07:57 CST",
- "updated_epoch": 1796133477,
- "library_songs": 1911,
+ "updated": "2026-12-01 13:42 CST",
+ "updated_epoch": 1796154176,
+ "library_songs": 1916,
  "total": 895,
- "done": 641,
- "open": 254,
+ "done": 646,
+ "open": 249,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 173,
+  "has_lyrics_needs_sync": 168,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 442,
-   "open": 229
+   "done": 447,
+   "open": 224
   },
   "BabyRu78": {
    "done": 67,
@@ -35,6 +35,26 @@
  },
  "finished_recently": [
   {
+   "slug": "skilla-baby-free-big-meech",
+   "when": "Dec 01 10:46"
+  },
+  {
+   "slug": "rod-wave-numb",
+   "when": "Dec 01 10:46"
+  },
+  {
+   "slug": "ynw-melly-save-me",
+   "when": "Dec 01 10:46"
+  },
+  {
+   "slug": "bigxthaplug-left-eye",
+   "when": "Dec 01 10:46"
+  },
+  {
+   "slug": "g-herbo-2-chains",
+   "when": "Dec 01 10:46"
+  },
+  {
    "slug": "bossman-dlow-finesse",
    "when": "Nov 30 10:53"
   },
@@ -53,42 +73,6 @@
   {
    "slug": "krispylife-kidd-juice-world",
    "when": "Nov 30 10:49"
-  },
-  {
-   "slug": "chief-keef-tony-montana-flow",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "dababy-sellin-crack",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "dababy-ghetto-girls",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "lil-uzi-vert-mama-i-m-sorry",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "lil-uzi-vert-amped",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "lil-uzi-vert-that-fiya",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "42-dugg-one-time",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "moneybagg-yo-nun-like-me",
-   "when": "Nov 29 10:47"
-  },
-  {
-   "slug": "moneybagg-yo-super-wet",
-   "when": "Nov 29 10:47"
   }
  ],
  "transcribing_now": [],
