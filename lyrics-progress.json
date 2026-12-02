@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-02 04:50 CST",
- "updated_epoch": 1796208636,
- "library_songs": 1916,
+ "updated": "2026-12-02 13:56 CST",
+ "updated_epoch": 1796241407,
+ "library_songs": 1921,
  "total": 895,
- "done": 646,
- "open": 249,
+ "done": 651,
+ "open": 244,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 168,
+  "has_lyrics_needs_sync": 163,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 447,
-   "open": 224
+   "done": 452,
+   "open": 219
   },
   "BabyRu78": {
    "done": 67,
@@ -35,6 +35,26 @@
  },
  "finished_recently": [
   {
+   "slug": "polo-g-s-i-p",
+   "when": "Dec 02 10:44"
+  },
+  {
+   "slug": "a-ap-rocky-wild-for-the-night",
+   "when": "Dec 02 10:44"
+  },
+  {
+   "slug": "juice-wrld-cavalier",
+   "when": "Dec 02 10:44"
+  },
+  {
+   "slug": "bandopop-flights",
+   "when": "Dec 02 10:44"
+  },
+  {
+   "slug": "the-kid-laroi-tragic",
+   "when": "Dec 02 10:44"
+  },
+  {
    "slug": "skilla-baby-free-big-meech",
    "when": "Dec 01 10:46"
   },
@@ -53,26 +73,6 @@
   {
    "slug": "g-herbo-2-chains",
    "when": "Dec 01 10:46"
-  },
-  {
-   "slug": "bossman-dlow-finesse",
-   "when": "Nov 30 10:53"
-  },
-  {
-   "slug": "chief-keef-dirty-nachos",
-   "when": "Nov 30 10:53"
-  },
-  {
-   "slug": "lil-durk-cross-the-globe",
-   "when": "Nov 30 10:50"
-  },
-  {
-   "slug": "lil-mosey-kamikaze",
-   "when": "Nov 30 10:50"
-  },
-  {
-   "slug": "krispylife-kidd-juice-world",
-   "when": "Nov 30 10:49"
   }
  ],
  "transcribing_now": [],
