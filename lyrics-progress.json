@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-03 03:56 CST",
- "updated_epoch": 1796291792,
- "library_songs": 1921,
+ "updated": "2026-12-04 00:12 UTC",
+ "updated_epoch": 1796343169,
+ "library_songs": 1927,
  "total": 895,
- "done": 651,
- "open": 244,
+ "done": 657,
+ "open": 238,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 163,
+  "has_lyrics_needs_sync": 157,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 452,
-   "open": 219
+   "done": 458,
+   "open": 213
   },
   "BabyRu78": {
    "done": 67,
@@ -35,44 +35,48 @@
  },
  "finished_recently": [
   {
+   "slug": "glockboybobo-no-diss",
+   "when": "Dec 03 17:03"
+  },
+  {
+   "slug": "juice-wrld-ktm-drip",
+   "when": "Dec 03 16:46"
+  },
+  {
+   "slug": "ynw-melly-slang-that-iron",
+   "when": "Dec 03 16:46"
+  },
+  {
+   "slug": "lil-uzi-vert-not-an-option",
+   "when": "Dec 03 16:46"
+  },
+  {
+   "slug": "vonoff1700-out-the-window",
+   "when": "Dec 03 16:46"
+  },
+  {
+   "slug": "lil-durk-monitoring-me",
+   "when": "Dec 03 16:46"
+  },
+  {
    "slug": "polo-g-s-i-p",
-   "when": "Dec 02 10:44"
+   "when": "Dec 02 16:44"
   },
   {
    "slug": "a-ap-rocky-wild-for-the-night",
-   "when": "Dec 02 10:44"
+   "when": "Dec 02 16:44"
   },
   {
    "slug": "juice-wrld-cavalier",
-   "when": "Dec 02 10:44"
+   "when": "Dec 02 16:44"
   },
   {
    "slug": "bandopop-flights",
-   "when": "Dec 02 10:44"
+   "when": "Dec 02 16:44"
   },
   {
    "slug": "the-kid-laroi-tragic",
-   "when": "Dec 02 10:44"
-  },
-  {
-   "slug": "skilla-baby-free-big-meech",
-   "when": "Dec 01 10:46"
-  },
-  {
-   "slug": "rod-wave-numb",
-   "when": "Dec 01 10:46"
-  },
-  {
-   "slug": "ynw-melly-save-me",
-   "when": "Dec 01 10:46"
-  },
-  {
-   "slug": "bigxthaplug-left-eye",
-   "when": "Dec 01 10:46"
-  },
-  {
-   "slug": "g-herbo-2-chains",
-   "when": "Dec 01 10:46"
+   "when": "Dec 02 16:44"
   }
  ],
  "transcribing_now": [],
