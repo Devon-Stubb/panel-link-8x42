@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-07 10:25 UTC",
- "updated_epoch": 1796639136,
- "library_songs": 1943,
+ "updated": "2026-12-07 18:16 UTC",
+ "updated_epoch": 1796667391,
+ "library_songs": 1948,
  "total": 895,
- "done": 673,
- "open": 222,
+ "done": 678,
+ "open": 217,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 141,
+  "has_lyrics_needs_sync": 136,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 474,
-   "open": 197
+   "done": 479,
+   "open": 192
   },
   "BabyRu78": {
    "done": 67,
@@ -35,6 +35,26 @@
  },
  "finished_recently": [
   {
+   "slug": "juice-wrld-lightyears",
+   "when": "Dec 07 16:44"
+  },
+  {
+   "slug": "polo-g-g63",
+   "when": "Dec 07 16:44"
+  },
+  {
+   "slug": "polo-g-from-the-heart",
+   "when": "Dec 07 16:44"
+  },
+  {
+   "slug": "skilla-baby-duck-yo-taco",
+   "when": "Dec 07 16:44"
+  },
+  {
+   "slug": "skilla-baby-can-t-stop",
+   "when": "Dec 07 16:44"
+  },
+  {
    "slug": "skilla-baby-leave-it-in-the-streets",
    "when": "Dec 06 16:45"
   },
@@ -53,30 +73,6 @@
   {
    "slug": "lil-yachty-stunt-double",
    "when": "Dec 06 16:45"
-  },
-  {
-   "slug": "ysr-gramz-hooty-hoo",
-   "when": "Dec 05 17:10"
-  },
-  {
-   "slug": "t3ppa-15-years",
-   "when": "Dec 05 16:45"
-  },
-  {
-   "slug": "maf-teeski-abc-s",
-   "when": "Dec 05 16:45"
-  },
-  {
-   "slug": "key-glock-money-habits",
-   "when": "Dec 05 16:45"
-  },
-  {
-   "slug": "ice-spice-bb-belt",
-   "when": "Dec 05 16:45"
-  },
-  {
-   "slug": "rockout-danny-how-to-bip",
-   "when": "Dec 05 16:45"
   }
  ],
  "transcribing_now": [],
