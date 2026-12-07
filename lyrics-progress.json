@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-06 05:09 CST",
- "updated_epoch": 1796555344,
- "library_songs": 1938,
+ "updated": "2026-12-07 09:48 UTC",
+ "updated_epoch": 1796636892,
+ "library_songs": 1943,
  "total": 895,
- "done": 668,
- "open": 227,
+ "done": 673,
+ "open": 222,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 146,
+  "has_lyrics_needs_sync": 141,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 469,
-   "open": 202
+   "done": 474,
+   "open": 197
   },
   "BabyRu78": {
    "done": 67,
@@ -35,48 +35,48 @@
  },
  "finished_recently": [
   {
+   "slug": "skilla-baby-leave-it-in-the-streets",
+   "when": "Dec 06 16:45"
+  },
+  {
+   "slug": "bay-swag-all-night-long",
+   "when": "Dec 06 16:45"
+  },
+  {
+   "slug": "rod-wave-great-gatsby",
+   "when": "Dec 06 16:45"
+  },
+  {
+   "slug": "comethazine-my-way",
+   "when": "Dec 06 16:45"
+  },
+  {
+   "slug": "lil-yachty-stunt-double",
+   "when": "Dec 06 16:45"
+  },
+  {
    "slug": "ysr-gramz-hooty-hoo",
-   "when": "Dec 05 11:10"
+   "when": "Dec 05 17:10"
   },
   {
    "slug": "t3ppa-15-years",
-   "when": "Dec 05 10:45"
+   "when": "Dec 05 16:45"
   },
   {
    "slug": "maf-teeski-abc-s",
-   "when": "Dec 05 10:45"
+   "when": "Dec 05 16:45"
   },
   {
    "slug": "key-glock-money-habits",
-   "when": "Dec 05 10:45"
+   "when": "Dec 05 16:45"
   },
   {
    "slug": "ice-spice-bb-belt",
-   "when": "Dec 05 10:45"
+   "when": "Dec 05 16:45"
   },
   {
    "slug": "rockout-danny-how-to-bip",
-   "when": "Dec 05 10:45"
-  },
-  {
-   "slug": "rio-da-yung-og-4-minutes-of-hell",
-   "when": "Dec 04 10:44"
-  },
-  {
-   "slug": "rio-da-yung-og-rap-war",
-   "when": "Dec 04 10:44"
-  },
-  {
-   "slug": "rio-da-yung-og-off-rap",
-   "when": "Dec 04 10:44"
-  },
-  {
-   "slug": "ski-mask-the-slump-god-wake-up",
-   "when": "Dec 04 10:44"
-  },
-  {
-   "slug": "juice-wrld-love-letter",
-   "when": "Dec 04 10:44"
+   "when": "Dec 05 16:45"
   }
  ],
  "transcribing_now": [],
