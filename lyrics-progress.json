@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09 14:22 UTC",
- "updated_epoch": 1796826174,
- "library_songs": 1954,
+ "updated": "2026-12-09 17:35 UTC",
+ "updated_epoch": 1796837733,
+ "library_songs": 1959,
  "total": 897,
- "done": 684,
- "open": 213,
+ "done": 689,
+ "open": 208,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 132,
+  "has_lyrics_needs_sync": 127,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 483,
-   "open": 188
+   "done": 488,
+   "open": 183
   },
   "BabyRu78": {
    "done": 69,
@@ -34,6 +34,26 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "bossman-dlow-ion-wanna-hear-it",
+   "when": "Dec 09 16:47"
+  },
+  {
+   "slug": "ynw-melly-fix-that",
+   "when": "Dec 09 16:47"
+  },
+  {
+   "slug": "9lokknine-i-don-t-need-no-help",
+   "when": "Dec 09 16:47"
+  },
+  {
+   "slug": "dee-mula-mula-franklin",
+   "when": "Dec 09 16:47"
+  },
+  {
+   "slug": "skilla-baby-plate",
+   "when": "Dec 09 16:47"
+  },
   {
    "slug": "babyru78-shhh",
    "when": "Dec 08 17:58"
@@ -57,26 +77,6 @@
   {
    "slug": "rowdy-rebel-jesse-owens",
    "when": "Dec 08 16:44"
-  },
-  {
-   "slug": "juice-wrld-lightyears",
-   "when": "Dec 07 16:44"
-  },
-  {
-   "slug": "polo-g-g63",
-   "when": "Dec 07 16:44"
-  },
-  {
-   "slug": "polo-g-from-the-heart",
-   "when": "Dec 07 16:44"
-  },
-  {
-   "slug": "skilla-baby-duck-yo-taco",
-   "when": "Dec 07 16:44"
-  },
-  {
-   "slug": "skilla-baby-can-t-stop",
-   "when": "Dec 07 16:44"
   }
  ],
  "transcribing_now": [],
