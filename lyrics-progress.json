@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-08 02:45 CST",
- "updated_epoch": 1796719536,
- "library_songs": 1948,
- "total": 895,
- "done": 678,
- "open": 217,
+ "updated": "2026-12-08 18:14 CST",
+ "updated_epoch": 1796775267,
+ "library_songs": 1954,
+ "total": 897,
+ "done": 684,
+ "open": 213,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 136,
+  "has_lyrics_needs_sync": 132,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 479,
-   "open": 192
+   "done": 483,
+   "open": 188
   },
   "BabyRu78": {
-   "done": 67,
+   "done": 69,
    "open": 20
   },
   "TopOppGen": {
@@ -34,6 +34,30 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "babyru78-shhh",
+   "when": "Dec 08 11:58"
+  },
+  {
+   "slug": "babyru78-bully",
+   "when": "Dec 08 11:33"
+  },
+  {
+   "slug": "skilla-baby-slimm-shady",
+   "when": "Dec 08 10:44"
+  },
+  {
+   "slug": "skilla-baby-bulletproof",
+   "when": "Dec 08 10:44"
+  },
+  {
+   "slug": "skilla-baby-trapped",
+   "when": "Dec 08 10:44"
+  },
+  {
+   "slug": "rowdy-rebel-jesse-owens",
+   "when": "Dec 08 10:44"
+  },
   {
    "slug": "juice-wrld-lightyears",
    "when": "Dec 07 10:44"
@@ -53,26 +77,6 @@
   {
    "slug": "skilla-baby-can-t-stop",
    "when": "Dec 07 10:44"
-  },
-  {
-   "slug": "skilla-baby-leave-it-in-the-streets",
-   "when": "Dec 06 10:45"
-  },
-  {
-   "slug": "bay-swag-all-night-long",
-   "when": "Dec 06 10:45"
-  },
-  {
-   "slug": "rod-wave-great-gatsby",
-   "when": "Dec 06 10:45"
-  },
-  {
-   "slug": "comethazine-my-way",
-   "when": "Dec 06 10:45"
-  },
-  {
-   "slug": "lil-yachty-stunt-double",
-   "when": "Dec 06 10:45"
   }
  ],
  "transcribing_now": [],
