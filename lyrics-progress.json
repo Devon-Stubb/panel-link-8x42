@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-11 03:23 CST",
- "updated_epoch": 1796980988,
- "library_songs": 1961,
+ "updated": "2026-12-11 19:50 UTC",
+ "updated_epoch": 1797018639,
+ "library_songs": 1971,
  "total": 897,
- "done": 691,
- "open": 206,
+ "done": 696,
+ "open": 201,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 125,
+  "has_lyrics_needs_sync": 120,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 490,
-   "open": 181
+   "done": 495,
+   "open": 176
   },
   "BabyRu78": {
    "done": 69,
@@ -35,32 +35,32 @@
  },
  "finished_recently": [
   {
+   "slug": "maf-teeski-this-aint-that",
+   "when": "Dec 11 17:10"
+  },
+  {
+   "slug": "bak-jay-too-damn-lit",
+   "when": "Dec 11 17:08"
+  },
+  {
+   "slug": "bak-jay-how-i-m-feeling",
+   "when": "Dec 11 17:08"
+  },
+  {
+   "slug": "rio-da-yung-og-warm-up",
+   "when": "Dec 11 17:08"
+  },
+  {
+   "slug": "rio-da-yung-og-off-the-chain",
+   "when": "Dec 11 17:08"
+  },
+  {
    "slug": "fly-rich-double-mississippi",
-   "when": "Dec 10 11:02"
+   "when": "Dec 10 17:02"
   },
   {
    "slug": "real-boston-richey-bubba-man",
-   "when": "Dec 10 10:53"
-  },
-  {
-   "slug": "bossman-dlow-ion-wanna-hear-it",
-   "when": "Dec 09 10:47"
-  },
-  {
-   "slug": "ynw-melly-fix-that",
-   "when": "Dec 09 10:47"
-  },
-  {
-   "slug": "9lokknine-i-don-t-need-no-help",
-   "when": "Dec 09 10:47"
-  },
-  {
-   "slug": "dee-mula-mula-franklin",
-   "when": "Dec 09 10:47"
-  },
-  {
-   "slug": "skilla-baby-plate",
-   "when": "Dec 09 10:47"
+   "when": "Dec 10 16:53"
   }
  ],
  "transcribing_now": [],
