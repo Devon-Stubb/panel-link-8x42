@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12 02:09 UTC",
- "updated_epoch": 1797041364,
- "library_songs": 1971,
+ "updated": "2026-12-12 11:39 CST",
+ "updated_epoch": 1797097150,
+ "library_songs": 1977,
  "total": 897,
  "done": 696,
  "open": 201,
@@ -36,31 +36,23 @@
  "finished_recently": [
   {
    "slug": "maf-teeski-this-aint-that",
-   "when": "Dec 11 17:10"
+   "when": "Dec 11 11:10"
   },
   {
    "slug": "bak-jay-too-damn-lit",
-   "when": "Dec 11 17:08"
+   "when": "Dec 11 11:08"
   },
   {
    "slug": "bak-jay-how-i-m-feeling",
-   "when": "Dec 11 17:08"
+   "when": "Dec 11 11:08"
   },
   {
    "slug": "rio-da-yung-og-warm-up",
-   "when": "Dec 11 17:08"
+   "when": "Dec 11 11:08"
   },
   {
    "slug": "rio-da-yung-og-off-the-chain",
-   "when": "Dec 11 17:08"
-  },
-  {
-   "slug": "fly-rich-double-mississippi",
-   "when": "Dec 10 17:02"
-  },
-  {
-   "slug": "real-boston-richey-bubba-man",
-   "when": "Dec 10 16:53"
+   "when": "Dec 11 11:08"
   }
  ],
  "transcribing_now": [],
@@ -82,6 +74,14 @@
    "detail": "Re-checking specific lines against the audio"
   },
   {
+   "slug": "juice-wrld-codeine-casket",
+   "title": "Codeine Casket",
+   "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
    "slug": "juice-wrld-denial-3-demo",
    "title": "DENIAL </3 (demo)",
    "artist": "Juice WRLD",
@@ -96,6 +96,22 @@
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "2 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "jakub-t-umaczenia-underwrld",
+   "title": "Underwrld",
+   "artist": "Jakub t\u0142umaczenia",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "juice-wrld-until-it-s-over-closure-prod-nick-mira-sidepce",
+   "title": "until it's over (closure) [prod. nick mira, sidepce]",
+   "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
   }
  ]
 }
