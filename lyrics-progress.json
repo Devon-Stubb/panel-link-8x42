@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-12 11:39 CST",
- "updated_epoch": 1797097150,
- "library_songs": 1977,
+ "updated": "2026-12-12 13:43 CST",
+ "updated_epoch": 1797104633,
+ "library_songs": 1981,
  "total": 897,
- "done": 696,
- "open": 201,
+ "done": 701,
+ "open": 196,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 120,
+  "has_lyrics_needs_sync": 115,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 495,
-   "open": 176
+   "done": 500,
+   "open": 171
   },
   "BabyRu78": {
    "done": 69,
@@ -34,6 +34,26 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "juice-wrld-on-my-mind-prod-sidepce",
+   "when": "Dec 12 11:54"
+  },
+  {
+   "slug": "juice-wrld-on-the-road",
+   "when": "Dec 12 11:54"
+  },
+  {
+   "slug": "juice-wrld-until-it-s-over-closure-prod-nick-mira-sidepce",
+   "when": "Dec 12 11:39"
+  },
+  {
+   "slug": "jakub-t-umaczenia-underwrld",
+   "when": "Dec 12 11:39"
+  },
+  {
+   "slug": "juice-wrld-codeine-casket",
+   "when": "Dec 12 11:39"
+  },
   {
    "slug": "maf-teeski-this-aint-that",
    "when": "Dec 11 11:10"
@@ -74,14 +94,6 @@
    "detail": "Re-checking specific lines against the audio"
   },
   {
-   "slug": "juice-wrld-codeine-casket",
-   "title": "Codeine Casket",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
    "slug": "juice-wrld-denial-3-demo",
    "title": "DENIAL </3 (demo)",
    "artist": "Juice WRLD",
@@ -96,22 +108,6 @@
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "2 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "jakub-t-umaczenia-underwrld",
-   "title": "Underwrld",
-   "artist": "Jakub t\u0142umaczenia",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-until-it-s-over-closure-prod-nick-mira-sidepce",
-   "title": "until it's over (closure) [prod. nick mira, sidepce]",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
   }
  ]
 }
