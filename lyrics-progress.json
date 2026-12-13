@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-13 01:38 CST",
- "updated_epoch": 1797147491,
- "library_songs": 1981,
+ "updated": "2026-12-13 16:14 CST",
+ "updated_epoch": 1797200073,
+ "library_songs": 1991,
  "total": 897,
- "done": 701,
- "open": 196,
+ "done": 706,
+ "open": 191,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 115,
+  "has_lyrics_needs_sync": 110,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 500,
-   "open": 171
+   "done": 505,
+   "open": 166
   },
   "BabyRu78": {
    "done": 69,
@@ -35,6 +35,26 @@
  },
  "finished_recently": [
   {
+   "slug": "sada-baby-bully-ball",
+   "when": "Dec 13 11:11"
+  },
+  {
+   "slug": "kenny-muney-lowkey",
+   "when": "Dec 13 11:11"
+  },
+  {
+   "slug": "maf-teeski-41-boyz",
+   "when": "Dec 13 11:11"
+  },
+  {
+   "slug": "maf-teeski-i-get-mad-fast",
+   "when": "Dec 13 11:11"
+  },
+  {
+   "slug": "thf-lil-law-perc-syrup",
+   "when": "Dec 13 11:11"
+  },
+  {
    "slug": "juice-wrld-on-my-mind-prod-sidepce",
    "when": "Dec 12 11:54"
   },
@@ -53,26 +73,6 @@
   {
    "slug": "juice-wrld-codeine-casket",
    "when": "Dec 12 11:39"
-  },
-  {
-   "slug": "maf-teeski-this-aint-that",
-   "when": "Dec 11 11:10"
-  },
-  {
-   "slug": "bak-jay-too-damn-lit",
-   "when": "Dec 11 11:08"
-  },
-  {
-   "slug": "bak-jay-how-i-m-feeling",
-   "when": "Dec 11 11:08"
-  },
-  {
-   "slug": "rio-da-yung-og-warm-up",
-   "when": "Dec 11 11:08"
-  },
-  {
-   "slug": "rio-da-yung-og-off-the-chain",
-   "when": "Dec 11 11:08"
   }
  ],
  "transcribing_now": [],
