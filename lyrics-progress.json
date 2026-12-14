@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-13 16:14 CST",
- "updated_epoch": 1797200073,
- "library_songs": 1991,
+ "updated": "2026-12-14 18:53 UTC",
+ "updated_epoch": 1797274416,
+ "library_songs": 2001,
  "total": 897,
- "done": 706,
- "open": 191,
+ "done": 711,
+ "open": 186,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 110,
+  "has_lyrics_needs_sync": 105,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 505,
-   "open": 166
+   "done": 510,
+   "open": 161
   },
   "BabyRu78": {
    "done": 69,
@@ -35,44 +35,44 @@
  },
  "finished_recently": [
   {
+   "slug": "big30-blrrrrdddd",
+   "when": "Dec 14 17:27"
+  },
+  {
+   "slug": "sqweez-4-for-4",
+   "when": "Dec 14 17:27"
+  },
+  {
+   "slug": "ytb-fatt-what-happened-feat-lil-baby",
+   "when": "Dec 14 17:27"
+  },
+  {
+   "slug": "yfg-fatso-high-speed-games",
+   "when": "Dec 14 17:27"
+  },
+  {
+   "slug": "krispylife-kidd-spicelations-3-32-feat-rmc-mike-babytron",
+   "when": "Dec 14 17:27"
+  },
+  {
    "slug": "sada-baby-bully-ball",
-   "when": "Dec 13 11:11"
+   "when": "Dec 13 17:11"
   },
   {
    "slug": "kenny-muney-lowkey",
-   "when": "Dec 13 11:11"
+   "when": "Dec 13 17:11"
   },
   {
    "slug": "maf-teeski-41-boyz",
-   "when": "Dec 13 11:11"
+   "when": "Dec 13 17:11"
   },
   {
    "slug": "maf-teeski-i-get-mad-fast",
-   "when": "Dec 13 11:11"
+   "when": "Dec 13 17:11"
   },
   {
    "slug": "thf-lil-law-perc-syrup",
-   "when": "Dec 13 11:11"
-  },
-  {
-   "slug": "juice-wrld-on-my-mind-prod-sidepce",
-   "when": "Dec 12 11:54"
-  },
-  {
-   "slug": "juice-wrld-on-the-road",
-   "when": "Dec 12 11:54"
-  },
-  {
-   "slug": "juice-wrld-until-it-s-over-closure-prod-nick-mira-sidepce",
-   "when": "Dec 12 11:39"
-  },
-  {
-   "slug": "jakub-t-umaczenia-underwrld",
-   "when": "Dec 12 11:39"
-  },
-  {
-   "slug": "juice-wrld-codeine-casket",
-   "when": "Dec 12 11:39"
+   "when": "Dec 13 17:11"
   }
  ],
  "transcribing_now": [],
@@ -108,6 +108,14 @@
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "2 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "dcg-brothers-2rare-on-the-ground-feat-2rare",
+   "title": "On the Ground (feat. 2Rare)",
+   "artist": "DCG BROTHERS, 2Rare",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
   }
  ]
 }
