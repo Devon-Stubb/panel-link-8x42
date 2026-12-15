@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15 04:20 CST",
- "updated_epoch": 1797330039,
- "library_songs": 2003,
+ "updated": "2026-12-15 10:15 CST",
+ "updated_epoch": 1797351346,
+ "library_songs": 2045,
  "total": 897,
- "done": 712,
- "open": 185,
+ "done": 737,
+ "open": 160,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 104,
+  "has_lyrics_needs_sync": 79,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 511,
-   "open": 160
+   "done": 536,
+   "open": 135
   },
   "BabyRu78": {
    "done": 69,
@@ -35,48 +35,60 @@
  },
  "finished_recently": [
   {
-   "slug": "vonoff1700-lil-baby-still-thuggin-feat-lil-baby",
-   "when": "Dec 15 04:16"
+   "slug": "lil-wayne-rich-the-kid-feelin-like-tunechi",
+   "when": "Dec 15 05:06"
   },
   {
-   "slug": "big30-blrrrrdddd",
-   "when": "Dec 14 11:27"
+   "slug": "rio-da-yung-og-grease",
+   "when": "Dec 15 05:02"
   },
   {
-   "slug": "sqweez-4-for-4",
-   "when": "Dec 14 11:27"
+   "slug": "rio-da-yung-og-rmc-mike-mike-voice-feat-rmc-mike",
+   "when": "Dec 15 05:02"
   },
   {
-   "slug": "ytb-fatt-what-happened-feat-lil-baby",
-   "when": "Dec 14 11:27"
+   "slug": "skilla-baby-polo-g-misfit-feat-polo-g",
+   "when": "Dec 15 04:59"
   },
   {
-   "slug": "yfg-fatso-high-speed-games",
-   "when": "Dec 14 11:27"
+   "slug": "skilla-baby-g-herbo-rob49-mike-jack-feat-g-herbo-rob49",
+   "when": "Dec 15 04:56"
   },
   {
-   "slug": "krispylife-kidd-spicelations-3-32-feat-rmc-mike-babytron",
-   "when": "Dec 14 11:27"
+   "slug": "king-von-polo-g-phil-jackson",
+   "when": "Dec 15 04:55"
   },
   {
-   "slug": "sada-baby-bully-ball",
-   "when": "Dec 13 11:11"
+   "slug": "rio-da-yung-og-crystal-clear",
+   "when": "Dec 15 04:54"
   },
   {
-   "slug": "kenny-muney-lowkey",
-   "when": "Dec 13 11:11"
+   "slug": "foolio-voo-doo",
+   "when": "Dec 15 04:54"
   },
   {
-   "slug": "maf-teeski-41-boyz",
-   "when": "Dec 13 11:11"
+   "slug": "21-savage-travis-scott-metro-boomin-n-e-nah",
+   "when": "Dec 15 04:49"
   },
   {
-   "slug": "maf-teeski-i-get-mad-fast",
-   "when": "Dec 13 11:11"
+   "slug": "big-yavo-dumb-ass",
+   "when": "Dec 15 04:48"
   },
   {
-   "slug": "thf-lil-law-perc-syrup",
-   "when": "Dec 13 11:11"
+   "slug": "skilla-baby-tay-b-style",
+   "when": "Dec 15 04:47"
+  },
+  {
+   "slug": "moneybagg-yo-cmg-the-label-50-50-moneybagg-yo",
+   "when": "Dec 15 04:46"
+  },
+  {
+   "slug": "rio-da-yung-og-who-made-this",
+   "when": "Dec 15 04:45"
+  },
+  {
+   "slug": "king-kong-kiki",
+   "when": "Dec 15 04:41"
   }
  ],
  "transcribing_now": [],
@@ -98,6 +110,54 @@
    "detail": "Re-checking specific lines against the audio"
   },
   {
+   "slug": "lil-double-0-200",
+   "title": "200",
+   "artist": "Lil Double 0",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "babychiefdoit-bad-guys-jiggy-jiggy",
+   "title": "Bad Guys (Jiggy Jiggy)",
+   "artist": "BabyChiefDoit",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "0kmateo-bandz",
+   "title": "Bandz",
+   "artist": "0kmateo",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "lil-double-0-big-head",
+   "title": "Big Head",
+   "artist": "Lil Double 0",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "skilla-baby-black-force-music",
+   "title": "Black Force Music",
+   "artist": "Skilla Baby",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "1900rugrat-california-girls-remix",
+   "title": "California Girls Remix",
+   "artist": "1900Rugrat, -",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
    "slug": "juice-wrld-denial-3-demo",
    "title": "DENIAL </3 (demo)",
    "artist": "Juice WRLD",
@@ -114,9 +174,41 @@
    "detail": "2 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "dcg-brothers-2rare-on-the-ground-feat-2rare",
-   "title": "On the Ground (feat. 2Rare)",
-   "artist": "DCG BROTHERS, 2Rare",
+   "slug": "nle-choppa-gang-baby",
+   "title": "Gang Baby",
+   "artist": "NLE Choppa",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "hotboii-polo-g-goat-talk-2",
+   "title": "Goat Talk 2",
+   "artist": "Hotboii, Polo G",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "tee-grizzley-skilla-baby-gorgeous",
+   "title": "Gorgeous",
+   "artist": "Tee Grizzley, Skilla Baby",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "bossman-dlow-heating-up",
+   "title": "Heating Up",
+   "artist": "BossMan Dlow",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "rio-da-yung-og-how-to-run",
+   "title": "How To Run",
+   "artist": "Rio Da Yung Og",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
