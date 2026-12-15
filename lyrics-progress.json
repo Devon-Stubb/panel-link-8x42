@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-15 12:14 CST",
- "updated_epoch": 1797358446,
+ "updated": "2026-12-15 13:04 CST",
+ "updated_epoch": 1797361485,
  "library_songs": 2122,
  "total": 979,
  "done": 814,
  "open": 165,
  "by_status": {
-  "no_lyrics_yet": 4,
+  "no_lyrics_yet": 0,
   "has_lyrics_needs_sync": 76,
-  "transcribing": 4,
+  "transcribing": 8,
   "blocked_on_audio": 73
  },
  "tiers": {
@@ -92,16 +92,32 @@
   }
  ],
  "transcribing_now": [
-  "babyru78 wake up"
+  "loser theorem the only thing that women and death have in common is that i want them but i m scared of them stripped"
  ],
  "in_progress": [
   {
-   "slug": "babyru78-wake-up",
-   "title": "Wake Up",
-   "artist": "BabyRu78",
-   "tier": "BabyRu78",
+   "slug": "loser-theorem-the-only-thing-that-women-and-death-have-in-common-is-that-i-want-them-but-i-m-scared-of-them-stripped",
+   "title": "the only thing that women and death have in common is that i want them but i\u2019m scared of them - stripped",
+   "artist": "loser_theorem",
+   "tier": "Rest of playlist",
    "stage": "Transcribing now",
-   "detail": "pass.py \u00b7 raw pass \u00b7 running 00:01"
+   "detail": "pass.py \u00b7 enh pass \u00b7 running 00:23"
+  },
+  {
+   "slug": "bak-jay-bumm",
+   "title": "BUMM",
+   "artist": "BAK Jay",
+   "tier": "Rest of playlist",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
+  },
+  {
+   "slug": "bak-jay-who-tf",
+   "title": "Who TF",
+   "artist": "BAK Jay",
+   "tier": "Rest of playlist",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
   },
   {
    "slug": "krispylife-kidd-certified-motion",
@@ -118,6 +134,14 @@
    "tier": "Rest of playlist",
    "stage": "Fix in progress",
    "detail": "Re-checking specific lines against the audio"
+  },
+  {
+   "slug": "babyru78-wake-up",
+   "title": "Wake Up",
+   "artist": "BabyRu78",
+   "tier": "BabyRu78",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
    "slug": "lil-double-0-200",
@@ -187,30 +211,6 @@
    "slug": "babyface-ray-bossman-dlow-count-money-feat-bossman-dlow",
    "title": "Count Money (feat. Bossman Dlow)",
    "artist": "Babyface Ray, BossMan Dlow",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "bak-jay-fbg-murda-d-to-da-murda",
-   "title": "D To Da Murda",
-   "artist": "BAK Jay, FBG Murda",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-denial-3-demo",
-   "title": "DENIAL </3 (demo)",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
-   "title": "First One (feat. YTB Fatt)",
-   "artist": "VonOff1700, YTB Fatt",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
