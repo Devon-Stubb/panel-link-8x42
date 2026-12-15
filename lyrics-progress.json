@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-15 11:20 CST",
- "updated_epoch": 1797355239,
- "library_songs": 2120,
+ "updated": "2026-12-15 11:25 CST",
+ "updated_epoch": 1797355542,
+ "library_songs": 2122,
  "total": 979,
- "done": 812,
- "open": 167,
+ "done": 814,
+ "open": 165,
  "by_status": {
   "no_lyrics_yet": 8,
-  "has_lyrics_needs_sync": 78,
+  "has_lyrics_needs_sync": 76,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 21
   },
   "Rest of playlist": {
-   "done": 610,
-   "open": 141
+   "done": 612,
+   "open": 139
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,14 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "1900rugrat-roll-n-rock",
+   "when": "Dec 15 11:25"
+  },
+  {
+   "slug": "1900rugrat-hunxho-headhuncho-amir-hard-feat-hunxho-headhuncho-amir",
+   "when": "Dec 15 11:21"
+  },
   {
    "slug": "mgk-trippie-redd-struggles",
    "when": "Dec 15 11:18"
@@ -80,14 +88,6 @@
   },
   {
    "slug": "loser-theorem-heart-attack-demo",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "loser-theorem-out-of-my-league-stripped",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "loser-theorem-at-least-mom-tried-stripped",
    "when": "Dec 15 11:16"
   }
  ],
