@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15 04:15 CST",
- "updated_epoch": 1797329739,
- "library_songs": 2001,
+ "updated": "2026-12-15 04:20 CST",
+ "updated_epoch": 1797330039,
+ "library_songs": 2003,
  "total": 897,
- "done": 711,
- "open": 186,
+ "done": 712,
+ "open": 185,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 105,
+  "has_lyrics_needs_sync": 104,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 510,
-   "open": 161
+   "done": 511,
+   "open": 160
   },
   "BabyRu78": {
    "done": 69,
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "vonoff1700-lil-baby-still-thuggin-feat-lil-baby",
+   "when": "Dec 15 04:16"
+  },
   {
    "slug": "big30-blrrrrdddd",
    "when": "Dec 14 11:27"
