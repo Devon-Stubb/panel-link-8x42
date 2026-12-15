@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-15 11:36 CST",
- "updated_epoch": 1797356202,
+ "updated": "2026-12-15 12:14 CST",
+ "updated_epoch": 1797358446,
  "library_songs": 2122,
  "total": 979,
  "done": 814,
  "open": 165,
  "by_status": {
-  "no_lyrics_yet": 8,
+  "no_lyrics_yet": 4,
   "has_lyrics_needs_sync": 76,
-  "transcribing": 0,
+  "transcribing": 4,
   "blocked_on_audio": 73
  },
  "tiers": {
@@ -91,8 +91,18 @@
    "when": "Dec 15 11:16"
   }
  ],
- "transcribing_now": [],
+ "transcribing_now": [
+  "babyru78 wake up"
+ ],
  "in_progress": [
+  {
+   "slug": "babyru78-wake-up",
+   "title": "Wake Up",
+   "artist": "BabyRu78",
+   "tier": "BabyRu78",
+   "stage": "Transcribing now",
+   "detail": "pass.py \u00b7 raw pass \u00b7 running 00:01"
+  },
   {
    "slug": "krispylife-kidd-certified-motion",
    "title": "Certified Motion",
@@ -201,14 +211,6 @@
    "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
    "title": "First One (feat. YTB Fatt)",
    "artist": "VonOff1700, YTB Fatt",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-floor-it",
-   "title": "Floor It",
-   "artist": "Juice WRLD",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
