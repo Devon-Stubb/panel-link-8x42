@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-15 11:15 CST",
- "updated_epoch": 1797354926,
- "library_songs": 2055,
- "total": 897,
- "done": 747,
- "open": 150,
+ "updated": "2026-12-15 11:19 CST",
+ "updated_epoch": 1797355143,
+ "library_songs": 2120,
+ "total": 979,
+ "done": 812,
+ "open": 167,
  "by_status": {
-  "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 69,
+  "no_lyrics_yet": 8,
+  "has_lyrics_needs_sync": 78,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
-  "Rest of playlist": {
-   "done": 546,
-   "open": 125
+  "TopOppGen": {
+   "done": 53,
+   "open": 0
   },
   "BabyRu78": {
    "done": 69,
-   "open": 20
+   "open": 21
   },
-  "TopOppGen": {
-   "done": 52,
-   "open": 0
+  "Rest of playlist": {
+   "done": 610,
+   "open": 141
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -35,60 +35,60 @@
  },
  "finished_recently": [
   {
-   "slug": "ytb-fatt-rio-da-yung-og-ghetto-fox-feat-rio-da-yung-og",
-   "when": "Dec 15 11:03"
+   "slug": "mgk-trippie-redd-struggles",
+   "when": "Dec 15 11:18"
   },
   {
-   "slug": "rio-da-yung-og-2-52am-in-atlanta",
-   "when": "Dec 15 11:02"
+   "slug": "babyru78-topoppgen-mesmerizing",
+   "when": "Dec 15 11:17"
   },
   {
-   "slug": "rio-da-yung-og-something-happen",
-   "when": "Dec 15 11:01"
+   "slug": "juice-wrld-k-like-a-russian",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "42-dugg-lil-baby-no-love-feat-lil-baby",
-   "when": "Dec 15 11:00"
+   "slug": "bloodhound-q50-head-taps",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "rio-da-yung-og-do-dat",
-   "when": "Dec 15 10:59"
+   "slug": "pooh-shiesty-got-dat",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "bossman-dlow-ice-spice-pillsbury-dlow-feat-ice-spice",
-   "when": "Dec 15 10:57"
+   "slug": "polo-g-dope-spot",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "juice-wrld-jeffrey",
-   "when": "Dec 15 10:57"
+   "slug": "tee-grizzley-grand-theft-auto-vi-ikyfl-from-gtavi-the-album",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "vonoff1700-rob49-slide-feat-rob49",
-   "when": "Dec 15 10:51"
+   "slug": "sofaygo-knock-knock",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "g-herbo-lil-durk-in-the-air-feat-lil-durk",
-   "when": "Dec 15 10:50"
+   "slug": "loser-theorem-diane-stripped",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "g-herbo-high-school",
-   "when": "Dec 15 10:49"
+   "slug": "loser-theorem-you-were-my-favorite-distraction-demo",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "lil-wayne-rich-the-kid-feelin-like-tunechi",
-   "when": "Dec 15 05:06"
+   "slug": "loser-theorem-i-wonder-if-she-knows-stripped",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "rio-da-yung-og-grease",
-   "when": "Dec 15 05:02"
+   "slug": "loser-theorem-heart-attack-demo",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "rio-da-yung-og-rmc-mike-mike-voice-feat-rmc-mike",
-   "when": "Dec 15 05:02"
+   "slug": "loser-theorem-out-of-my-league-stripped",
+   "when": "Dec 15 11:16"
   },
   {
-   "slug": "skilla-baby-polo-g-misfit-feat-polo-g",
-   "when": "Dec 15 04:59"
+   "slug": "loser-theorem-at-least-mom-tried-stripped",
+   "when": "Dec 15 11:16"
   }
  ],
  "transcribing_now": [],
