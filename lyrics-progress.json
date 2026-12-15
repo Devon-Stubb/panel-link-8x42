@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15 11:00 CST",
- "updated_epoch": 1797354058,
- "library_songs": 2052,
+ "updated": "2026-12-15 11:05 CST",
+ "updated_epoch": 1797354341,
+ "library_songs": 2055,
  "total": 897,
- "done": 744,
- "open": 153,
+ "done": 747,
+ "open": 150,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 72,
+  "has_lyrics_needs_sync": 69,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 543,
-   "open": 128
+   "done": 546,
+   "open": 125
   },
   "BabyRu78": {
    "done": 69,
@@ -34,6 +34,18 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "ytb-fatt-rio-da-yung-og-ghetto-fox-feat-rio-da-yung-og",
+   "when": "Dec 15 11:03"
+  },
+  {
+   "slug": "rio-da-yung-og-2-52am-in-atlanta",
+   "when": "Dec 15 11:02"
+  },
+  {
+   "slug": "rio-da-yung-og-something-happen",
+   "when": "Dec 15 11:01"
+  },
   {
    "slug": "42-dugg-lil-baby-no-love-feat-lil-baby",
    "when": "Dec 15 11:00"
@@ -77,18 +89,6 @@
   {
    "slug": "skilla-baby-polo-g-misfit-feat-polo-g",
    "when": "Dec 15 04:59"
-  },
-  {
-   "slug": "skilla-baby-g-herbo-rob49-mike-jack-feat-g-herbo-rob49",
-   "when": "Dec 15 04:56"
-  },
-  {
-   "slug": "king-von-polo-g-phil-jackson",
-   "when": "Dec 15 04:55"
-  },
-  {
-   "slug": "rio-da-yung-og-crystal-clear",
-   "when": "Dec 15 04:54"
   }
  ],
  "transcribing_now": [],
@@ -182,6 +182,14 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
+   "slug": "bak-jay-fbg-murda-d-to-da-murda",
+   "title": "D To Da Murda",
+   "artist": "BAK Jay, FBG Murda",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
    "slug": "juice-wrld-denial-3-demo",
    "title": "DENIAL </3 (demo)",
    "artist": "Juice WRLD",
@@ -198,17 +206,9 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "juice-wrld-forever",
-   "title": "Forever",
+   "slug": "juice-wrld-floor-it",
+   "title": "Floor It",
    "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "2 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "nle-choppa-gang-baby",
-   "title": "Gang Baby",
-   "artist": "NLE Choppa",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
