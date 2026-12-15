@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-15 13:25 CST",
- "updated_epoch": 1797362739,
- "library_songs": 2122,
+ "updated": "2026-12-15 14:25 CST",
+ "updated_epoch": 1797366346,
+ "library_songs": 2125,
  "total": 979,
- "done": 814,
- "open": 165,
+ "done": 817,
+ "open": 162,
  "by_status": {
   "no_lyrics_yet": 0,
   "has_lyrics_needs_sync": 76,
-  "transcribing": 8,
+  "transcribing": 5,
   "blocked_on_audio": 73
  },
  "tiers": {
@@ -21,8 +21,8 @@
    "open": 21
   },
   "Rest of playlist": {
-   "done": 612,
-   "open": 139
+   "done": 615,
+   "open": 136
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,18 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "vonoff1700-jillaoff1500-blazo-flylife-ikey-toss-of-the-city-feat-jillaoff1500-blazo-flylife-ikey",
+   "when": "Dec 15 13:42"
+  },
+  {
+   "slug": "bak-jay-bumm",
+   "when": "Dec 15 13:42"
+  },
+  {
+   "slug": "bak-jay-who-tf",
+   "when": "Dec 15 13:42"
+  },
   {
    "slug": "1900rugrat-roll-n-rock",
    "when": "Dec 15 11:25"
@@ -77,36 +89,32 @@
   {
    "slug": "loser-theorem-diane-stripped",
    "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "loser-theorem-you-were-my-favorite-distraction-demo",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "loser-theorem-i-wonder-if-she-knows-stripped",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "loser-theorem-heart-attack-demo",
-   "when": "Dec 15 11:16"
   }
  ],
  "transcribing_now": [
-  "bak jay bumm"
+  "loser theorem the only thing that women and death have in common is that i want them but i m scared of them stripped"
  ],
  "in_progress": [
   {
-   "slug": "bak-jay-bumm",
-   "title": "BUMM",
-   "artist": "BAK Jay",
+   "slug": "slimstackalott-by-my-lone",
+   "title": "By My Lone.",
+   "artist": "SlimStackAlott",
    "tier": "Rest of playlist",
    "stage": "Finishing \u2014 checking lines & timing",
    "detail": "Passes in: enh, raw, small"
   },
   {
-   "slug": "bak-jay-who-tf",
-   "title": "Who TF",
-   "artist": "BAK Jay",
+   "slug": "tkk-tony-zhg-juwop-gangsta-ratz",
+   "title": "Gangsta ratz",
+   "artist": "TKK Tony, Zhg Juwop",
+   "tier": "Rest of playlist",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
+  },
+  {
+   "slug": "tkk-tony-i-like-opp-h0es-too",
+   "title": "I like opp h0es too",
+   "artist": "TKK Tony",
    "tier": "Rest of playlist",
    "stage": "Finishing \u2014 checking lines & timing",
    "detail": "Passes in: enh, raw, small"
@@ -203,14 +211,6 @@
    "slug": "1900rugrat-california-girls-remix",
    "title": "California Girls Remix",
    "artist": "1900Rugrat, -",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "babyface-ray-bossman-dlow-count-money-feat-bossman-dlow",
-   "title": "Count Money (feat. Bossman Dlow)",
-   "artist": "Babyface Ray, BossMan Dlow",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
