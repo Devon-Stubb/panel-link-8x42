@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-15 14:25 CST",
- "updated_epoch": 1797366346,
- "library_songs": 2125,
+ "updated": "2026-12-16 11:20 CST",
+ "updated_epoch": 1797441655,
+ "library_songs": 2136,
  "total": 979,
- "done": 817,
- "open": 162,
+ "done": 828,
+ "open": 151,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 76,
-  "transcribing": 5,
+  "has_lyrics_needs_sync": 70,
+  "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
@@ -17,12 +17,12 @@
    "open": 0
   },
   "BabyRu78": {
-   "done": 69,
-   "open": 21
+   "done": 70,
+   "open": 20
   },
   "Rest of playlist": {
-   "done": 615,
-   "open": 136
+   "done": 625,
+   "open": 126
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -35,6 +35,50 @@
  },
  "finished_recently": [
   {
+   "slug": "babyru78-wake-up",
+   "when": "Dec 16 11:10"
+  },
+  {
+   "slug": "ddg-skilla-baby-gta-feat-skilla-baby",
+   "when": "Dec 16 11:03"
+  },
+  {
+   "slug": "9lokknine-kill-kill",
+   "when": "Dec 16 11:02"
+  },
+  {
+   "slug": "money-man-rio-da-yung-og-cardio",
+   "when": "Dec 16 11:00"
+  },
+  {
+   "slug": "icewear-vezzo-lil-baby-know-the-difference-feat-lil-baby",
+   "when": "Dec 16 10:57"
+  },
+  {
+   "slug": "maf-teeski-vonoff1700-3am-in-the-raq",
+   "when": "Dec 16 10:54"
+  },
+  {
+   "slug": "rio-da-yung-og-rmc-mike-me-and-mike",
+   "when": "Dec 16 10:49"
+  },
+  {
+   "slug": "slimstackalott-by-my-lone",
+   "when": "Dec 15 15:55"
+  },
+  {
+   "slug": "tkk-tony-zhg-juwop-gangsta-ratz",
+   "when": "Dec 15 14:47"
+  },
+  {
+   "slug": "tkk-tony-i-like-opp-h0es-too",
+   "when": "Dec 15 14:40"
+  },
+  {
+   "slug": "loser-theorem-the-only-thing-that-women-and-death-have-in-common-is-that-i-want-them-but-i-m-scared-of-them-stripped",
+   "when": "Dec 15 14:33"
+  },
+  {
    "slug": "vonoff1700-jillaoff1500-blazo-flylife-ikey-toss-of-the-city-feat-jillaoff1500-blazo-flylife-ikey",
    "when": "Dec 15 13:42"
   },
@@ -45,88 +89,10 @@
   {
    "slug": "bak-jay-who-tf",
    "when": "Dec 15 13:42"
-  },
-  {
-   "slug": "1900rugrat-roll-n-rock",
-   "when": "Dec 15 11:25"
-  },
-  {
-   "slug": "1900rugrat-hunxho-headhuncho-amir-hard-feat-hunxho-headhuncho-amir",
-   "when": "Dec 15 11:21"
-  },
-  {
-   "slug": "mgk-trippie-redd-struggles",
-   "when": "Dec 15 11:18"
-  },
-  {
-   "slug": "babyru78-topoppgen-mesmerizing",
-   "when": "Dec 15 11:17"
-  },
-  {
-   "slug": "juice-wrld-k-like-a-russian",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "bloodhound-q50-head-taps",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "pooh-shiesty-got-dat",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "polo-g-dope-spot",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "tee-grizzley-grand-theft-auto-vi-ikyfl-from-gtavi-the-album",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "sofaygo-knock-knock",
-   "when": "Dec 15 11:16"
-  },
-  {
-   "slug": "loser-theorem-diane-stripped",
-   "when": "Dec 15 11:16"
   }
  ],
- "transcribing_now": [
-  "loser theorem the only thing that women and death have in common is that i want them but i m scared of them stripped"
- ],
+ "transcribing_now": [],
  "in_progress": [
-  {
-   "slug": "slimstackalott-by-my-lone",
-   "title": "By My Lone.",
-   "artist": "SlimStackAlott",
-   "tier": "Rest of playlist",
-   "stage": "Finishing \u2014 checking lines & timing",
-   "detail": "Passes in: enh, raw, small"
-  },
-  {
-   "slug": "tkk-tony-zhg-juwop-gangsta-ratz",
-   "title": "Gangsta ratz",
-   "artist": "TKK Tony, Zhg Juwop",
-   "tier": "Rest of playlist",
-   "stage": "Finishing \u2014 checking lines & timing",
-   "detail": "Passes in: enh, raw, small"
-  },
-  {
-   "slug": "tkk-tony-i-like-opp-h0es-too",
-   "title": "I like opp h0es too",
-   "artist": "TKK Tony",
-   "tier": "Rest of playlist",
-   "stage": "Finishing \u2014 checking lines & timing",
-   "detail": "Passes in: enh, raw, small"
-  },
-  {
-   "slug": "loser-theorem-the-only-thing-that-women-and-death-have-in-common-is-that-i-want-them-but-i-m-scared-of-them-stripped",
-   "title": "the only thing that women and death have in common is that i want them but i\u2019m scared of them - stripped",
-   "artist": "loser_theorem",
-   "tier": "Rest of playlist",
-   "stage": "Finishing \u2014 checking lines & timing",
-   "detail": "Passes in: enh, raw, small"
-  },
   {
    "slug": "krispylife-kidd-certified-motion",
    "title": "Certified Motion",
@@ -142,14 +108,6 @@
    "tier": "Rest of playlist",
    "stage": "Fix in progress",
    "detail": "Re-checking specific lines against the audio"
-  },
-  {
-   "slug": "babyru78-wake-up",
-   "title": "Wake Up",
-   "artist": "BabyRu78",
-   "tier": "BabyRu78",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
    "slug": "lil-double-0-200",
@@ -211,6 +169,46 @@
    "slug": "1900rugrat-california-girls-remix",
    "title": "California Girls Remix",
    "artist": "1900Rugrat, -",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "babyface-ray-bossman-dlow-count-money-feat-bossman-dlow",
+   "title": "Count Money (feat. Bossman Dlow)",
+   "artist": "Babyface Ray, BossMan Dlow",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "bak-jay-fbg-murda-d-to-da-murda",
+   "title": "D To Da Murda",
+   "artist": "BAK Jay, FBG Murda",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "juice-wrld-denial-3-demo",
+   "title": "DENIAL </3 (demo)",
+   "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "bigxthaplug-dream",
+   "title": "Dream",
+   "artist": "BigXthaPlug",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
+   "title": "First One (feat. YTB Fatt)",
+   "artist": "VonOff1700, YTB Fatt",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
