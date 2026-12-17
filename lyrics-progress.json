@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 02:01 CST",
- "updated_epoch": 1797494476,
- "library_songs": 2139,
+ "updated": "2026-12-17 02:06 CST",
+ "updated_epoch": 1797494804,
+ "library_songs": 2140,
  "total": 979,
- "done": 831,
- "open": 148,
+ "done": 832,
+ "open": 147,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 67,
+  "has_lyrics_needs_sync": 66,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 628,
-   "open": 123
+   "done": 629,
+   "open": 122
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "grailed-sexual-healing",
+   "when": "Dec 17 02:01"
+  },
   {
    "slug": "rio-da-yung-og-yung-ogee",
    "when": "Dec 17 01:59"
@@ -85,10 +89,6 @@
   {
    "slug": "tkk-tony-i-like-opp-h0es-too",
    "when": "Dec 15 14:40"
-  },
-  {
-   "slug": "loser-theorem-the-only-thing-that-women-and-death-have-in-common-is-that-i-want-them-but-i-m-scared-of-them-stripped",
-   "when": "Dec 15 14:33"
   }
  ],
  "transcribing_now": [],
@@ -206,9 +206,9 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
-   "title": "First One (feat. YTB Fatt)",
-   "artist": "VonOff1700, YTB Fatt",
+   "slug": "juice-wrld-emotional-overdose-extended",
+   "title": "Emotional Overdose EXTENDED",
+   "artist": "Juice WRLD",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
