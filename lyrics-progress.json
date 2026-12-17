@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 02:56 CST",
- "updated_epoch": 1797497782,
- "library_songs": 2194,
+ "updated": "2026-12-17 03:09 CST",
+ "updated_epoch": 1797498582,
+ "library_songs": 2201,
  "total": 1030,
- "done": 886,
- "open": 144,
+ "done": 892,
+ "open": 138,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 63,
+  "has_lyrics_needs_sync": 57,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 683,
-   "open": 119
+   "done": 689,
+   "open": 113
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,30 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "babychiefdoit-live-by-the-gun",
+   "when": "Dec 17 03:07"
+  },
+  {
+   "slug": "babytron-caveman",
+   "when": "Dec 17 03:03"
+  },
+  {
+   "slug": "sugarhill-ddot-crashouts",
+   "when": "Dec 17 03:01"
+  },
+  {
+   "slug": "babytron-2-man",
+   "when": "Dec 17 03:00"
+  },
+  {
+   "slug": "rmc-mike-braggin-rights",
+   "when": "Dec 17 02:58"
+  },
+  {
+   "slug": "dee-watkins-fresh-off-a-lick",
+   "when": "Dec 17 02:57"
+  },
   {
    "slug": "tay-k-the-race",
    "when": "Dec 17 02:51"
@@ -64,30 +88,6 @@
   },
   {
    "slug": "g-herbo-reason",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "oj-da-juiceman-make-tha-trap-say-aye",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "adam-sandler-ode-to-my-car",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "quando-rondo-abg",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "quando-rondo-they-see",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "ddg-tight-end",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "rio-da-yung-og-dumb-n-dumber-flo",
    "when": "Dec 17 02:51"
   }
  ],
@@ -158,6 +158,14 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
+   "slug": "babytron-bol-bol",
+   "title": "Bol-Bol",
+   "artist": "BabyTron",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
    "slug": "babyrisk-boys-don-t-cry",
    "title": "Boys Don't Cry",
    "artist": "BabyRisk",
@@ -169,6 +177,14 @@
    "slug": "1900rugrat-california-girls-remix",
    "title": "California Girls Remix",
    "artist": "1900Rugrat, -",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "dababy-can-t-keep-keisha",
+   "title": "Can't Keep Keisha",
+   "artist": "DaBaby",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
@@ -196,22 +212,6 @@
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
-   "title": "First One (feat. YTB Fatt)",
-   "artist": "VonOff1700, YTB Fatt",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-forever",
-   "title": "Forever",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "2 of 3 passes in \u2014 more transcription queued"
   }
  ]
 }
