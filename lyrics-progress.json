@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 03:11 CST",
- "updated_epoch": 1797498664,
- "library_songs": 2201,
+ "updated": "2026-12-17 03:24 CST",
+ "updated_epoch": 1797499448,
+ "library_songs": 2203,
  "total": 1030,
- "done": 893,
- "open": 137,
+ "done": 895,
+ "open": 135,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 56,
+  "has_lyrics_needs_sync": 54,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 690,
-   "open": 112
+   "done": 692,
+   "open": 110
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,14 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "babychiefdoit-a-bad-mamajama",
+   "when": "Dec 17 03:19"
+  },
+  {
+   "slug": "bak-jay-rat-k",
+   "when": "Dec 17 03:17"
+  },
   {
    "slug": "bak-jay-what-s-wrong-wit-em",
    "when": "Dec 17 03:09"
@@ -80,14 +88,6 @@
   },
   {
    "slug": "lil-baby-dead-fresh",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "blocboy-jb-look-alive",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "nino-paid-tomorrow-will-be-better",
    "when": "Dec 17 02:51"
   }
  ],
@@ -174,6 +174,14 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
+   "slug": "babytron-bumpstockboyz",
+   "title": "BumpStockBoyz",
+   "artist": "BabyTron",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
    "slug": "1900rugrat-california-girls-remix",
    "title": "California Girls Remix",
    "artist": "1900Rugrat, -",
@@ -200,14 +208,6 @@
   {
    "slug": "juice-wrld-denial-3-demo",
    "title": "DENIAL </3 (demo)",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-emotional-overdose-extended",
-   "title": "Emotional Overdose EXTENDED",
    "artist": "Juice WRLD",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
