@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 01:52 CST",
- "updated_epoch": 1797493943,
- "library_songs": 2136,
+ "updated": "2026-12-17 01:55 CST",
+ "updated_epoch": 1797494144,
+ "library_songs": 2137,
  "total": 979,
- "done": 828,
- "open": 151,
+ "done": 829,
+ "open": 150,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 70,
+  "has_lyrics_needs_sync": 69,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 625,
-   "open": 126
+   "done": 626,
+   "open": 125
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "peysoh-az-chike-thuggin-not-clubbin",
+   "when": "Dec 17 01:55"
+  },
   {
    "slug": "babyru78-wake-up",
    "when": "Dec 16 11:10"
@@ -84,10 +88,6 @@
   },
   {
    "slug": "bak-jay-bumm",
-   "when": "Dec 15 13:42"
-  },
-  {
-   "slug": "bak-jay-who-tf",
    "when": "Dec 15 13:42"
   }
  ],
