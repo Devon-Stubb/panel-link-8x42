@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 11:05 CST",
- "updated_epoch": 1797527141,
- "library_songs": 2209,
+ "updated": "2026-12-17 11:10 CST",
+ "updated_epoch": 1797527443,
+ "library_songs": 2211,
  "total": 1030,
- "done": 901,
- "open": 129,
+ "done": 902,
+ "open": 128,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 48,
+  "has_lyrics_needs_sync": 47,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 698,
-   "open": 104
+   "done": 699,
+   "open": 103
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "1900rugrat-lift-yourself-freestyle",
+   "when": "Dec 17 11:07"
+  },
   {
    "slug": "vonoff1700-vonno-da-fox",
    "when": "Dec 17 10:51"
@@ -85,10 +89,6 @@
   {
    "slug": "babytron-2-man",
    "when": "Dec 17 03:00"
-  },
-  {
-   "slug": "rmc-mike-braggin-rights",
-   "when": "Dec 17 02:58"
   }
  ],
  "transcribing_now": [],
