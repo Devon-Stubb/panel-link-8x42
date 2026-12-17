@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 02:46 CST",
- "updated_epoch": 1797497210,
- "library_songs": 2140,
- "total": 979,
- "done": 832,
- "open": 147,
+ "updated": "2026-12-17 02:51 CST",
+ "updated_epoch": 1797497497,
+ "library_songs": 2194,
+ "total": 1030,
+ "done": 886,
+ "open": 144,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 66,
+  "has_lyrics_needs_sync": 63,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 629,
-   "open": 122
+   "done": 683,
+   "open": 119
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -35,60 +35,60 @@
  },
  "finished_recently": [
   {
-   "slug": "grailed-sexual-healing",
-   "when": "Dec 17 02:01"
+   "slug": "tay-k-the-race",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "rio-da-yung-og-yung-ogee",
-   "when": "Dec 17 01:59"
+   "slug": "yelawolf-trunk-muzik",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "frisco-babychiefdoit-hot-out",
-   "when": "Dec 17 01:58"
+   "slug": "gucci-mane-my-kitchen",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "peysoh-az-chike-thuggin-not-clubbin",
-   "when": "Dec 17 01:55"
+   "slug": "45gbaby-rider",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "babyru78-wake-up",
-   "when": "Dec 16 11:10"
+   "slug": "lil-baby-dead-fresh",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "ddg-skilla-baby-gta-feat-skilla-baby",
-   "when": "Dec 16 11:03"
+   "slug": "blocboy-jb-look-alive",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "9lokknine-kill-kill",
-   "when": "Dec 16 11:02"
+   "slug": "nino-paid-tomorrow-will-be-better",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "money-man-rio-da-yung-og-cardio",
-   "when": "Dec 16 11:00"
+   "slug": "g-herbo-reason",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "icewear-vezzo-lil-baby-know-the-difference-feat-lil-baby",
-   "when": "Dec 16 10:57"
+   "slug": "oj-da-juiceman-make-tha-trap-say-aye",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "maf-teeski-vonoff1700-3am-in-the-raq",
-   "when": "Dec 16 10:54"
+   "slug": "adam-sandler-ode-to-my-car",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "rio-da-yung-og-rmc-mike-me-and-mike",
-   "when": "Dec 16 10:49"
+   "slug": "quando-rondo-abg",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "slimstackalott-by-my-lone",
-   "when": "Dec 15 15:55"
+   "slug": "quando-rondo-they-see",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "tkk-tony-zhg-juwop-gangsta-ratz",
-   "when": "Dec 15 14:47"
+   "slug": "ddg-tight-end",
+   "when": "Dec 17 02:51"
   },
   {
-   "slug": "tkk-tony-i-like-opp-h0es-too",
-   "when": "Dec 15 14:40"
+   "slug": "rio-da-yung-og-dumb-n-dumber-flo",
+   "when": "Dec 17 02:51"
   }
  ],
  "transcribing_now": [],
@@ -174,14 +174,6 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "babyface-ray-bossman-dlow-count-money-feat-bossman-dlow",
-   "title": "Count Money (feat. Bossman Dlow)",
-   "artist": "Babyface Ray, BossMan Dlow",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
    "slug": "bak-jay-fbg-murda-d-to-da-murda",
    "title": "D To Da Murda",
    "artist": "BAK Jay, FBG Murda",
@@ -198,20 +190,28 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "bigxthaplug-dream",
-   "title": "Dream",
-   "artist": "BigXthaPlug",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
    "slug": "juice-wrld-emotional-overdose-extended",
    "title": "Emotional Overdose EXTENDED",
    "artist": "Juice WRLD",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
+   "title": "First One (feat. YTB Fatt)",
+   "artist": "VonOff1700, YTB Fatt",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "juice-wrld-forever",
+   "title": "Forever",
+   "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "2 of 3 passes in \u2014 more transcription queued"
   }
  ]
 }
