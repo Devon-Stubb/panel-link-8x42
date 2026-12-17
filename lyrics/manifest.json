@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T09:38:04Z",
- "count": 2199,
+ "generated_at": "2026-12-17T17:11:26Z",
+ "count": 2205,
  "songs": [
   {
    "title": "CARNIVAL",
@@ -127,6 +127,20 @@
    "file": "1900rugrat-hunxho-headhuncho-amir-hard-feat-hunxho-headhuncho-amir.lrc",
    "kind": "synced",
    "sha": "38a3823071474b2d251a527f5b8f702093311b5cd13e32e11addb67044429b90"
+  },
+  {
+   "title": "Lift Yourself Freestyle",
+   "artist": "1900Rugrat",
+   "file": "1900rugrat-lift-yourself-freestyle.lrc",
+   "kind": "synced",
+   "sha": "d30ca0c6358e9a4fb4c7dc455b45427e19bca93c5dab5552457fd2fa53ddb6cf"
+  },
+  {
+   "title": "Lift Yourself Freestyle",
+   "artist": "1900Rugrat",
+   "file": "1900rugrat-lift-yourself-freestyle.txt",
+   "kind": "plain",
+   "sha": "0eb7be1a40d478bd3c84715354241db08d9e944cfe0d5a8c1ce01e21bed7a32b"
   },
   {
    "title": "Pissed Me Off",
@@ -1884,6 +1898,13 @@
    "file": "babytron-bol-bol.txt",
    "kind": "plain",
    "sha": "6c90b3d21b2bed038137d767c0552aebd1512942c19d82ca649466a8c0f38866"
+  },
+  {
+   "title": "BumpStockBoyz",
+   "artist": "BabyTron",
+   "file": "babytron-bumpstockboyz.lrc",
+   "kind": "synced",
+   "sha": "02ac775a27a17bd75067819f3dfa4f29c346e77e801fc984c26ad9ae6a93d53b"
   },
   {
    "title": "BumpStockBoyz",
@@ -6315,6 +6336,13 @@
    "file": "kenny-muney-lowkey.txt",
    "kind": "plain",
    "sha": "296f464cb5a9e4e7872eb0c437aacd53a85d94840cd70bd566aa157de6c59955"
+  },
+  {
+   "title": "Retawdid Fa Real",
+   "artist": "Kevin Gates",
+   "file": "kevin-gates-retawdid-fa-real.lrc",
+   "kind": "synced",
+   "sha": "122b109846caccb8f9ad5a1fb5f9fc9e47b43569f4fbb6acb86d85b9a880d259"
   },
   {
    "title": "Retawdid Fa Real",
@@ -12549,6 +12577,13 @@
   {
    "title": "Black Force Music",
    "artist": "Skilla Baby",
+   "file": "skilla-baby-black-force-music.lrc",
+   "kind": "synced",
+   "sha": "8a681b04deec947f1dabb1d18943a31f7f93a2506e27d387255d2576adf7b7f9"
+  },
+  {
+   "title": "Black Force Music",
+   "artist": "Skilla Baby",
    "file": "skilla-baby-black-force-music.txt",
    "kind": "plain",
    "sha": "7575079f751d092bbd0f93afd8ddbd799d79d610d0bf135a4a6886d8fb514540"
@@ -14400,6 +14435,13 @@
    "file": "vonoff1700-u-know-dat.lrc",
    "kind": "synced",
    "sha": "8403ba9871e9392d88a519e529f2c0e26cc8a1142f6be0b909cd6edaa3caa310"
+  },
+  {
+   "title": "Vonno Da Fox",
+   "artist": "VonOff1700",
+   "file": "vonoff1700-vonno-da-fox.lrc",
+   "kind": "synced",
+   "sha": "99ad6269cee80431e12e105cd1eaa68930f6815077338989507f958b77f1348a"
   },
   {
    "title": "Vonno Da Fox",
