@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 03:24 CST",
- "updated_epoch": 1797499448,
- "library_songs": 2203,
+ "updated": "2026-12-17 03:38 CST",
+ "updated_epoch": 1797500309,
+ "library_songs": 2205,
  "total": 1030,
- "done": 895,
- "open": 135,
+ "done": 897,
+ "open": 133,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 54,
+  "has_lyrics_needs_sync": 52,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 692,
-   "open": 110
+   "done": 694,
+   "open": 108
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,14 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "babyrisk-boys-don-t-cry",
+   "when": "Dec 17 03:30"
+  },
+  {
+   "slug": "0kmateo-bandz",
+   "when": "Dec 17 03:24"
+  },
   {
    "slug": "babychiefdoit-a-bad-mamajama",
    "when": "Dec 17 03:19"
@@ -81,14 +89,6 @@
   {
    "slug": "gucci-mane-my-kitchen",
    "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "45gbaby-rider",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "lil-baby-dead-fresh",
-   "when": "Dec 17 02:51"
   }
  ],
  "transcribing_now": [],
@@ -134,14 +134,6 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "0kmateo-bandz",
-   "title": "Bandz",
-   "artist": "0kmateo",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
    "slug": "lil-double-0-big-head",
    "title": "Big Head",
    "artist": "Lil Double 0",
@@ -161,14 +153,6 @@
    "slug": "babytron-bol-bol",
    "title": "Bol-Bol",
    "artist": "BabyTron",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "babyrisk-boys-don-t-cry",
-   "title": "Boys Don't Cry",
-   "artist": "BabyRisk",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
@@ -209,6 +193,22 @@
    "slug": "juice-wrld-denial-3-demo",
    "title": "DENIAL </3 (demo)",
    "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "juice-wrld-emotional-overdose-extended",
+   "title": "Emotional Overdose EXTENDED",
+   "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
+   "title": "First One (feat. YTB Fatt)",
+   "artist": "VonOff1700, YTB Fatt",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
