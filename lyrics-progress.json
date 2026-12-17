@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 01:55 CST",
- "updated_epoch": 1797494144,
- "library_songs": 2137,
+ "updated": "2026-12-17 02:01 CST",
+ "updated_epoch": 1797494476,
+ "library_songs": 2139,
  "total": 979,
- "done": 829,
- "open": 150,
+ "done": 831,
+ "open": 148,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 69,
+  "has_lyrics_needs_sync": 67,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 626,
-   "open": 125
+   "done": 628,
+   "open": 123
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,14 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "rio-da-yung-og-yung-ogee",
+   "when": "Dec 17 01:59"
+  },
+  {
+   "slug": "frisco-babychiefdoit-hot-out",
+   "when": "Dec 17 01:58"
+  },
   {
    "slug": "peysoh-az-chike-thuggin-not-clubbin",
    "when": "Dec 17 01:55"
@@ -81,14 +89,6 @@
   {
    "slug": "loser-theorem-the-only-thing-that-women-and-death-have-in-common-is-that-i-want-them-but-i-m-scared-of-them-stripped",
    "when": "Dec 15 14:33"
-  },
-  {
-   "slug": "vonoff1700-jillaoff1500-blazo-flylife-ikey-toss-of-the-city-feat-jillaoff1500-blazo-flylife-ikey",
-   "when": "Dec 15 13:42"
-  },
-  {
-   "slug": "bak-jay-bumm",
-   "when": "Dec 15 13:42"
   }
  ],
  "transcribing_now": [],
