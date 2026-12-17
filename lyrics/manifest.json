@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T17:26:18Z",
- "count": 2116,
+ "generated_at": "2026-12-17T08:12:03Z",
+ "count": 2134,
  "songs": [
   {
    "title": "CARNIVAL",
@@ -652,6 +652,13 @@
    "file": "9lokknine-i-don-t-need-no-help.txt",
    "kind": "plain",
    "sha": "ae15af34b8f64c4dd8d474bdfb788a0c1f8f90ae6b8159b3a7929dc2154396cd"
+  },
+  {
+   "title": "Kill Kill",
+   "artist": "9lokknine",
+   "file": "9lokknine-kill-kill.lrc",
+   "kind": "synced",
+   "sha": "f92aea829a9d9aba85ecfdf705d1a9e787813ca177b482352de8fd05f48f239e"
   },
   {
    "title": "Kill Kill",
@@ -1739,6 +1746,13 @@
    "sha": "5ce3d90898949a1867a8802cb5b55b238fe8e0e720b461217ae942762662850e"
   },
   {
+   "title": "Wake Up",
+   "artist": "BabyRu78",
+   "file": "babyru78-wake-up.lrc",
+   "kind": "synced",
+   "sha": "abc365987b01017d41c36ce47ea585b4125fbd088f7a159aa09e0413cb61322e"
+  },
+  {
    "title": "Wallet Chains",
    "artist": "BabyRu78",
    "file": "babyru78-wallet-chains.lrc",
@@ -1919,6 +1933,13 @@
    "file": "bak-jay-backend.lrc",
    "kind": "synced",
    "sha": "01f0cdaa67756cc1aafa20d154de1944f631c8689dcf3d7e6afa2cf06b9487a1"
+  },
+  {
+   "title": "BUMM",
+   "artist": "BAK Jay",
+   "file": "bak-jay-bumm.lrc",
+   "kind": "synced",
+   "sha": "b0e7ec1c68763681ee8d94dff9384790ca2c18175164f4a9cb89d0f19b2dee9b"
   },
   {
    "title": "Come Down 2 It",
@@ -2164,6 +2185,13 @@
    "file": "bak-jay-what-s-wrong-wit-em.txt",
    "kind": "plain",
    "sha": "b18ed3eba2197369f9a9f58611bb8d48e4c875dd5447ad3dc245a05f279015b1"
+  },
+  {
+   "title": "Who TF",
+   "artist": "BAK Jay",
+   "file": "bak-jay-who-tf.lrc",
+   "kind": "synced",
+   "sha": "ea7c9760fdb88701e1c452bc223dbe8583a9eb6aa5c95ce5f354e9a1efae7699"
   },
   {
    "title": "Nobody (feat. YTB Fatt)",
@@ -3545,6 +3573,13 @@
    "sha": "e85021c5e0a6efb15eef1fff02676121f79d7da77325b0d5692d3e9a9fcf7eac"
   },
   {
+   "title": "gta (feat. Skilla Baby)",
+   "artist": "DDG, Skilla Baby",
+   "file": "ddg-skilla-baby-gta-feat-skilla-baby.lrc",
+   "kind": "synced",
+   "sha": "ac0c05fe3734694926c02c38c6d742fe0969d70d22b17fabf9852ef55dd84648"
+  },
+  {
    "title": "Tight End",
    "artist": "DDG",
    "file": "ddg-tight-end.txt",
@@ -4205,6 +4240,13 @@
   {
    "title": "Hot Out",
    "artist": "Frisco, BabyChiefDoit",
+   "file": "frisco-babychiefdoit-hot-out.lrc",
+   "kind": "synced",
+   "sha": "0ffe0ace3f0c2b58db6fba4da372d5b554365e1d3fcbc84a11beba617ee9cedd"
+  },
+  {
+   "title": "Hot Out",
+   "artist": "Frisco, BabyChiefDoit",
    "file": "frisco-hot-out.txt",
    "kind": "plain",
    "sha": "86d26d24631f55f33b68a2841679c3a3020d68dfeb1645da02cdc2f5833852df"
@@ -4602,6 +4644,13 @@
    "sha": "178c2533ba9a963827edfc6800f59a65a6e87a67cdc3ef7c275ae606f547be94"
   },
   {
+   "title": "Sexual Healing",
+   "artist": "Grailed",
+   "file": "grailed-sexual-healing.lrc",
+   "kind": "synced",
+   "sha": "8c4006fd4daca25e43db3c2919132ba1b628e0dce24aad6154b2a918ed92fa0b"
+  },
+  {
    "title": "What I'm On",
    "artist": "Greenlightt, Jdot Breezy",
    "file": "greenlightt-jdot-breezy-what-i-m-on.lrc",
@@ -4971,6 +5020,13 @@
    "file": "icewear-vezzo-know-the-difference.txt",
    "kind": "plain",
    "sha": "cd002c7cad5b62a3b63ad753a932fe4e1dee103c81966a6cb7a3e860c51ad756"
+  },
+  {
+   "title": "Know The Difference (feat. Lil Baby)",
+   "artist": "Icewear Vezzo, Lil Baby",
+   "file": "icewear-vezzo-lil-baby-know-the-difference-feat-lil-baby.lrc",
+   "kind": "synced",
+   "sha": "ba1819bdd692f89d58adab4466aa6bc71226afd2775e65538445ff57f52dbf77"
   },
   {
    "title": "Motion (feat. Babyface Ray) - Remix",
@@ -8396,6 +8452,13 @@
    "sha": "9c3522fab76f3d9427794e471ab3bb17d1f382e5165668a2def28a13f3ddb51e"
   },
   {
+   "title": "the only thing that women and death have in common is that i want them but i’m scared of them - stripped",
+   "artist": "loser_theorem",
+   "file": "loser-theorem-the-only-thing-that-women-and-death-have-in-common-is-that-i-want-them-but-i-m-scared-of-them-stripped.lrc",
+   "kind": "synced",
+   "sha": "6aee30323c3a350a4c48cba55ad76fdebb165cf7680d0e93767422adb45210d6"
+  },
+  {
    "title": "you were my favorite distraction - demo",
    "artist": "loser_theorem",
    "file": "loser-theorem-you-were-my-favorite-distraction-demo.lrc",
@@ -8632,6 +8695,13 @@
    "file": "maf-teeski-tips-on-how-to-catch-a-murder.lrc",
    "kind": "synced",
    "sha": "99c4cf850dc290ae4dcfda5360f6d7d224366f04c18ab09a41b254627f997806"
+  },
+  {
+   "title": "3AM IN THE RAQ",
+   "artist": "MAF Teeski, VonOff1700",
+   "file": "maf-teeski-vonoff1700-3am-in-the-raq.lrc",
+   "kind": "synced",
+   "sha": "59af1c62850db3d1650ba76e47527092375f2db2e4b1fb5a17b0521e65a3f35b"
   },
   {
    "title": "Yea Yea",
@@ -9171,6 +9241,13 @@
    "file": "money-man-llc.lrc",
    "kind": "synced",
    "sha": "3fddd04e5ccca421b88b502429297d8df67469921cab2bc3d076ecd5e81e4894"
+  },
+  {
+   "title": "Cardio",
+   "artist": "Money Man, Rio Da Yung Og",
+   "file": "money-man-rio-da-yung-og-cardio.lrc",
+   "kind": "synced",
+   "sha": "4b57c3daf664b0c500b17849bbcce6b6933c1267a269940d9e99f2a2e4ed3798"
   },
   {
    "title": "Undertaker",
@@ -10123,6 +10200,13 @@
    "file": "peezy-build-a-bear.lrc",
    "kind": "synced",
    "sha": "d12059b5eeec27ee84a22aefcc186f754e64fc0597f5b05138561b5ecd1ea15a"
+  },
+  {
+   "title": "THUGGIN NOT CLUBBIN",
+   "artist": "Peysoh, AZ Chike",
+   "file": "peysoh-az-chike-thuggin-not-clubbin.lrc",
+   "kind": "synced",
+   "sha": "357734b01c37f1a776c679ae2e215c3e9ea33fc24a5e41592ac5a6761a1ba790"
   },
   {
    "title": "THUGGIN NOT CLUBBIN",
@@ -11350,6 +11434,13 @@
    "sha": "5baaef06af4699d74eb621ff8829d9f46bbf7fd2a9924322dc74204f0b6e83a0"
   },
   {
+   "title": "Me And Mike",
+   "artist": "Rio Da Yung Og, Rmc Mike",
+   "file": "rio-da-yung-og-rmc-mike-me-and-mike.lrc",
+   "kind": "synced",
+   "sha": "a320150dd79b8b06d82bda15aa6c6821633b09e3b71b0007183748db75298140"
+  },
+  {
    "title": "Mike Voice (feat. RMC Mike)",
    "artist": "Rio Da Yung Og, Rmc Mike",
    "file": "rio-da-yung-og-rmc-mike-mike-voice-feat-rmc-mike.lrc",
@@ -11502,6 +11593,13 @@
    "file": "rio-da-yung-og-yn-jay-babyfxce-e-the-big-3.lrc",
    "kind": "synced",
    "sha": "ce61b5497ac20bff770df0f56ab58af4378e3e36146350ca4d418a4a275e7e5c"
+  },
+  {
+   "title": "Yung OGee",
+   "artist": "Rio Da Yung Og",
+   "file": "rio-da-yung-og-yung-ogee.lrc",
+   "kind": "synced",
+   "sha": "551e5641c0380743c902f5c6af506ea06a2ca7dbb4cf91248bc26b9d155ffd36"
   },
   {
    "title": "Yung OGee",
@@ -12323,6 +12421,13 @@
    "sha": "b279839d457fa3f525a20844b407a7b0a968fd841baa960dddee4ce1e4dd3ee4"
   },
   {
+   "title": "By My Lone.",
+   "artist": "SlimStackAlott",
+   "file": "slimstackalott-by-my-lone.lrc",
+   "kind": "synced",
+   "sha": "46f5967e3b2b27b2204d20d4e079dc58e5d0e0a50b73144e01a38c7c6a2094a6"
+  },
+  {
    "title": "Baked Chicken",
    "artist": "So Supa",
    "file": "so-supa-baked-chicken.lrc",
@@ -12755,6 +12860,20 @@
    "file": "this-one-life-beginning-of-the-downfall.lrc",
    "kind": "synced",
    "sha": "f7be8322b7ac42ceb51e0fb2796e596b71a64ad5833c22ff0b7ffdb5e2844f60"
+  },
+  {
+   "title": "I like opp h0es too",
+   "artist": "TKK Tony",
+   "file": "tkk-tony-i-like-opp-h0es-too.lrc",
+   "kind": "synced",
+   "sha": "a3c22b62e6ad46f5d6f9a9fb974b11aecece0d54a249a22a19df4ba6f10ea873"
+  },
+  {
+   "title": "Gangsta ratz",
+   "artist": "TKK Tony, Zhg Juwop",
+   "file": "tkk-tony-zhg-juwop-gangsta-ratz.lrc",
+   "kind": "synced",
+   "sha": "d4c7c30cfd039d30c511c502c9fe7e35f5ad2f68d552d17109335f2eca8f687e"
   },
   {
    "title": "MILLION DOLLAR BABY (VHS)",
@@ -13630,6 +13749,13 @@
    "file": "vonoff1700-jillaoff1500-automatic-feat-jillaoff1500.lrc",
    "kind": "synced",
    "sha": "e377c94f9fa1c3152225cc84c8bc7edad03399ec433389384cddb4958780d376"
+  },
+  {
+   "title": "Toss Of The City (feat. JillaOff1500, Blazo & Flylife Ikey)",
+   "artist": "VonOff1700, JillaOff1500, Blazo, Flylife ikey",
+   "file": "vonoff1700-jillaoff1500-blazo-flylife-ikey-toss-of-the-city-feat-jillaoff1500-blazo-flylife-ikey.lrc",
+   "kind": "synced",
+   "sha": "ed2ca6a722a94ef12de12bb75b81b42a5db1a2a0f408309ea007f78326897f41"
   },
   {
    "title": "Just Listen",
