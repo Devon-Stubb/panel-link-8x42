@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17 10:40 CST",
- "updated_epoch": 1797525638,
- "library_songs": 2205,
+ "updated": "2026-12-17 10:45 CST",
+ "updated_epoch": 1797525937,
+ "library_songs": 2206,
  "total": 1030,
- "done": 897,
- "open": 133,
+ "done": 898,
+ "open": 132,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 52,
+  "has_lyrics_needs_sync": 51,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 694,
-   "open": 108
+   "done": 695,
+   "open": 107
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "kevin-gates-retawdid-fa-real",
+   "when": "Dec 17 10:41"
+  },
   {
    "slug": "babyrisk-boys-don-t-cry",
    "when": "Dec 17 03:30"
@@ -84,10 +88,6 @@
   },
   {
    "slug": "yelawolf-trunk-muzik",
-   "when": "Dec 17 02:51"
-  },
-  {
-   "slug": "gucci-mane-my-kitchen",
    "when": "Dec 17 02:51"
   }
  ],
