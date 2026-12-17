@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T08:12:03Z",
- "count": 2134,
+ "generated_at": "2026-12-17T09:38:04Z",
+ "count": 2199,
  "songs": [
   {
    "title": "CARNIVAL",
@@ -15,6 +15,13 @@
    "file": "-dead.lrc",
    "kind": "synced",
    "sha": "e7c1843551e465a441432103a70071f4724b3f2bea4417fa6b44da8df1d28cbd"
+  },
+  {
+   "title": "Bandz",
+   "artist": "0kmateo",
+   "file": "0kmateo-bandz.lrc",
+   "kind": "synced",
+   "sha": "918ef372e2c656ca41f62908c49b5f69b5d51982e194d25a0d3da2da4cbed41f"
   },
   {
    "title": "Bandz",
@@ -281,6 +288,13 @@
    "file": "21-savage-rip-luv.lrc",
    "kind": "synced",
    "sha": "9324f08f4d2c2935cc3e3531af97a0eef2bf175ee3e80d0bbb33fe1bbbf2b52e"
+  },
+  {
+   "title": "Runnin",
+   "artist": "21 Savage, Metro Boomin",
+   "file": "21-savage-runnin.lrc",
+   "kind": "synced",
+   "sha": "0ae03748f370b28444888bfdb75796274c62b981a8d6c9b0fa33d94d5cc94692"
   },
   {
    "title": "Runnin",
@@ -586,6 +600,13 @@
   {
    "title": "Rider - Remix",
    "artist": "45Gbaby, Chicken P",
+   "file": "45gbaby-rider.lrc",
+   "kind": "synced",
+   "sha": "b89f3dc0cca91d9d8a86b3f8457d7e556cda51d6f58fa48ac63d8a6ccfd62556"
+  },
+  {
+   "title": "Rider - Remix",
+   "artist": "45Gbaby, Chicken P",
    "file": "45gbaby-rider.txt",
    "kind": "plain",
    "sha": "9f254871b8fde35937de813b053ccc758a2ee1629faa51c2221fac313c7c007b"
@@ -666,6 +687,13 @@
    "file": "9lokknine-kill-kill.txt",
    "kind": "plain",
    "sha": "cc817ce3202d273513e1df7e0f41c627b8a947d7b11727b5fa68f96adfe35dfd"
+  },
+  {
+   "title": "Run On Sentence",
+   "artist": "9lokknine",
+   "file": "9lokknine-run-on-sentence.lrc",
+   "kind": "synced",
+   "sha": "3547d71f9bcfb93ae466e96fb9d6b96acfe90d0c9d1dcbcb78789dc6ea726e27"
   },
   {
    "title": "Run On Sentence",
@@ -834,6 +862,13 @@
    "file": "action-pack-30-pack.lrc",
    "kind": "synced",
    "sha": "3ff73cc2b9395ba661ca0ccbe9ebd141463224dff81f4e5a7f0b78171615f51f"
+  },
+  {
+   "title": "Ode to My Car",
+   "artist": "Adam Sandler",
+   "file": "adam-sandler-ode-to-my-car.lrc",
+   "kind": "synced",
+   "sha": "84121d11208cfbccb7056c96ca3c88d4387b9d391beafb600e79f32edb0a137c"
   },
   {
    "title": "Ode to My Car",
@@ -1097,6 +1132,13 @@
   {
    "title": "A Bad Mamajama",
    "artist": "BabyChiefDoit",
+   "file": "babychiefdoit-a-bad-mamajama.lrc",
+   "kind": "synced",
+   "sha": "33982582e86566640dac136e91ee86a96038a08f66f897d2f84068c6aebafaf0"
+  },
+  {
+   "title": "A Bad Mamajama",
+   "artist": "BabyChiefDoit",
    "file": "babychiefdoit-a-bad-mamajama.txt",
    "kind": "plain",
    "sha": "1e57b1c21a3f5bef8443da42d6db880f140f9576e72655eee70c1c8f58df4259"
@@ -1177,6 +1219,13 @@
    "file": "babychiefdoit-laugh-now-cry-later.lrc",
    "kind": "synced",
    "sha": "dcd3bb85e0097d8104abb8fc0a18ba81865d237fa07665ce6f11de21d117278e"
+  },
+  {
+   "title": "Live By The Gun",
+   "artist": "BabyChiefDoit",
+   "file": "babychiefdoit-live-by-the-gun.lrc",
+   "kind": "synced",
+   "sha": "e50396dae29f6c3181b79d446c9589005617aacb15b3bd8e038ceb9b685bf8ce"
   },
   {
    "title": "Live By The Gun",
@@ -1265,6 +1314,13 @@
   {
    "title": "Count Money (feat. Bossman Dlow)",
    "artist": "Babyface Ray, BossMan Dlow",
+   "file": "babyface-ray-count-money.lrc",
+   "kind": "synced",
+   "sha": "3d6a947f3431a249733a06d47ef6dce7fde165ff5772e0982e99266b83cd1b8e"
+  },
+  {
+   "title": "Count Money (feat. Bossman Dlow)",
+   "artist": "Babyface Ray, BossMan Dlow",
    "file": "babyface-ray-count-money.txt",
    "kind": "plain",
    "sha": "3ef845dbf25b5b8bd8c9b075b8816d4a83ca75bc417cbe204e6546d967a3a02e"
@@ -1317,6 +1373,13 @@
    "file": "babyfxce-e-rotel.lrc",
    "kind": "synced",
    "sha": "6d3359da4df7e91ffdf436477649cdbedc15c99e3d89f7aa786d01edeeffc11e"
+  },
+  {
+   "title": "Boys Don't Cry",
+   "artist": "BabyRisk",
+   "file": "babyrisk-boys-don-t-cry.lrc",
+   "kind": "synced",
+   "sha": "c5487742c80e9d2921c0d91cac461f3a6f673203378646496bf000a49cbe8e0c"
   },
   {
    "title": "Boys Don't Cry",
@@ -1797,6 +1860,13 @@
   {
    "title": "2-Man",
    "artist": "BabyTron, VonOff1700",
+   "file": "babytron-2-man.lrc",
+   "kind": "synced",
+   "sha": "66fc7a670e8091e33c79b03742d69cea3c85d56ab8a10fe34053a9adbc14440e"
+  },
+  {
+   "title": "2-Man",
+   "artist": "BabyTron, VonOff1700",
    "file": "babytron-2-man.txt",
    "kind": "plain",
    "sha": "b04e26c0ba8e8625255b025ef46310e670c469df5522cadeffc43dc3a5dbdf53"
@@ -1821,6 +1891,13 @@
    "file": "babytron-bumpstockboyz.txt",
    "kind": "plain",
    "sha": "f8f9130c97a142cbcb212ba9c7b7825c6600f0270a45e3a1f47ad443968895af"
+  },
+  {
+   "title": "Caveman",
+   "artist": "BabyTron",
+   "file": "babytron-caveman.lrc",
+   "kind": "synced",
+   "sha": "57ba8e0387455a9085a7951027006524d57a45d2d620f68f2af3b85d0f1555fe"
   },
   {
    "title": "Caveman",
@@ -2112,6 +2189,13 @@
   {
    "title": "Rat K",
    "artist": "BAK Jay",
+   "file": "bak-jay-rat-k.lrc",
+   "kind": "synced",
+   "sha": "d19d3e4fd307f1a5e91af2b2eb442ea12d56d621846608cd050d95399d75e60c"
+  },
+  {
+   "title": "Rat K",
+   "artist": "BAK Jay",
    "file": "bak-jay-rat-k.txt",
    "kind": "plain",
    "sha": "f163f2fcdd4da0d268b53c38ebc3fcb69366416d879e83a1cfd1f4ec81038b40"
@@ -2178,6 +2262,13 @@
    "file": "bak-jay-wassam.lrc",
    "kind": "synced",
    "sha": "da6095722ab6c03032d8ddf7e0c688c430572cf2f517ba162bc8fccacc3bf0ed"
+  },
+  {
+   "title": "What's Wrong Wit' Em",
+   "artist": "BAK Jay",
+   "file": "bak-jay-what-s-wrong-wit-em.lrc",
+   "kind": "synced",
+   "sha": "80a63a7702d05ba15eb684f67418fa543f92680793c98c9b557da71dc8f698dd"
   },
   {
    "title": "What's Wrong Wit' Em",
@@ -2504,6 +2595,13 @@
   {
    "title": "Dream",
    "artist": "BigXthaPlug",
+   "file": "bigxthaplug-dream.lrc",
+   "kind": "synced",
+   "sha": "e5b3f572c40e47f85e3b51fcda19a469d4803ae546bfc3a37e61198fe965af17"
+  },
+  {
+   "title": "Dream",
+   "artist": "BigXthaPlug",
    "file": "bigxthaplug-dream.txt",
    "kind": "plain",
    "sha": "dc9a70c98da46647e95019b57189c484f634c48766b2d659f6fb49b580d0d374"
@@ -2581,6 +2679,13 @@
   {
    "title": "Look Alive (feat. Drake)",
    "artist": "BlocBoy JB, Drake",
+   "file": "blocboy-jb-look-alive.lrc",
+   "kind": "synced",
+   "sha": "b4269c192ae97319d94c1c03d7bd5e7e96315b8285d190af5c7cd45b371ac928"
+  },
+  {
+   "title": "Look Alive (feat. Drake)",
+   "artist": "BlocBoy JB, Drake",
    "file": "blocboy-jb-look-alive.txt",
    "kind": "plain",
    "sha": "a43bb44ebf67bf7ddc0a3ba32a3f0172dc77fdfaae1f3d29d2e72cb10224b82d"
@@ -2651,6 +2756,13 @@
   {
    "title": "Meat This",
    "artist": "Blueface, DDG",
+   "file": "blueface-meat-this.lrc",
+   "kind": "synced",
+   "sha": "2a93d2ccd185aff1038f907164d37222580153750fe945cba9d81d29e171921a"
+  },
+  {
+   "title": "Meat This",
+   "artist": "Blueface, DDG",
    "file": "blueface-meat-this.txt",
    "kind": "plain",
    "sha": "8322ec91ba578c29b0d8f2069760692e6cd3748836e107a848fc84b737b976be"
@@ -2696,6 +2808,13 @@
    "file": "bossman-dlow-finesse.txt",
    "kind": "plain",
    "sha": "44209a49e1f978b134046d92a678b081aae2cd9fcb73f0be2b401473efec49f9"
+  },
+  {
+   "title": "Heating Up",
+   "artist": "BossMan Dlow",
+   "file": "bossman-dlow-heating-up.lrc",
+   "kind": "synced",
+   "sha": "26539f50613d3b5458680adf34fc0f8c832d0557d9525fce0cbf378c651dcdec"
   },
   {
    "title": "Heating Up",
@@ -2812,6 +2931,13 @@
   {
    "title": "Top Notch",
    "artist": "BossMan Dlow",
+   "file": "bossman-dlow-top-notch.lrc",
+   "kind": "synced",
+   "sha": "abd0ce3b79a0373291109c7170872fe309c5c8ede8b836982f2546b0c60551c3"
+  },
+  {
+   "title": "Top Notch",
+   "artist": "BossMan Dlow",
    "file": "bossman-dlow-top-notch.txt",
    "kind": "plain",
    "sha": "7825ea13d5486ef066943445f07e8e758fa58e10d79162592b63cc4f478167a4"
@@ -2920,6 +3046,13 @@
    "file": "chief-keef-in-love-with-the-gwop.lrc",
    "kind": "synced",
    "sha": "489f74aba3bbe50c0ded1cbfe107cd87adb2f1aaad5a214c91d56c1614d080e3"
+  },
+  {
+   "title": "It Ain't My Fault",
+   "artist": "Chief Keef",
+   "file": "chief-keef-it-ain-t-my-fault.lrc",
+   "kind": "synced",
+   "sha": "eee1eac31adfadb24610cdd6235704ca2c7fe26b716810c8a27f132bede98f79"
   },
   {
    "title": "It Ain't My Fault",
@@ -3323,6 +3456,13 @@
   {
    "title": "2Tone",
    "artist": "Cootie, YoungBoy Never Broke Again",
+   "file": "cootie-2tone.lrc",
+   "kind": "synced",
+   "sha": "fd37702120e06d3ad3199adedfdf5df91fadcfd642a90a095eb0a9d798b0c870"
+  },
+  {
+   "title": "2Tone",
+   "artist": "Cootie, YoungBoy Never Broke Again",
    "file": "cootie-2tone.txt",
    "kind": "plain",
    "sha": "c4f8af794bf66ece9fe565d432aaef8771e4b7aacc5b4c6fcffd6a02eac563d8"
@@ -3354,6 +3494,13 @@
    "file": "dababy-bestie.lrc",
    "kind": "synced",
    "sha": "9356968e941f36d1d188b3304c8e75ed031bd8614d12bc1c4f65c78eb445c37e"
+  },
+  {
+   "title": "BLAME IT ON BABY",
+   "artist": "DaBaby",
+   "file": "dababy-blame-it-on-baby.lrc",
+   "kind": "synced",
+   "sha": "f25c95650f8ac00fd0d93b220f50398516e905b0f3351fea7926c39902939940"
   },
   {
    "title": "BLAME IT ON BABY",
@@ -3582,6 +3729,13 @@
   {
    "title": "Tight End",
    "artist": "DDG",
+   "file": "ddg-tight-end.lrc",
+   "kind": "synced",
+   "sha": "8321c9e479fe517043d2d5e8bfc832076be84b73e8767f3a80526b4f00dd32f2"
+  },
+  {
+   "title": "Tight End",
+   "artist": "DDG",
    "file": "ddg-tight-end.txt",
    "kind": "plain",
    "sha": "ac8f4ef1252ac1c9590868f398454a5b37ee89026add6837f7a9e1e37d4bf14d"
@@ -3662,6 +3816,13 @@
    "file": "dee-watkins-bad-ass-jit.lrc",
    "kind": "synced",
    "sha": "64ed60d8397e7986e8ea4fc3323afb4f93921d6a8ef9f86949864e3466acc938"
+  },
+  {
+   "title": "Fresh Off a Lick",
+   "artist": "Dee Watkins",
+   "file": "dee-watkins-fresh-off-a-lick.lrc",
+   "kind": "synced",
+   "sha": "a9cc53a0d2de840e72a6b8bc5865644f757718bf5019a00e683a45e44dc69954"
   },
   {
    "title": "Fresh Off a Lick",
@@ -3771,6 +3932,13 @@
   {
    "title": "PABLO",
    "artist": "DONDA, Kanye West, Ye",
+   "file": "donda-pablo.lrc",
+   "kind": "synced",
+   "sha": "20c31be16acec686003ed10a37fc601af8eef425c54853e42c809ca79449da90"
+  },
+  {
+   "title": "PABLO",
+   "artist": "DONDA, Kanye West, Ye",
    "file": "donda-pablo.txt",
    "kind": "plain",
    "sha": "221d652659eb2cd691c0bd44716694bc4b6aefb6f9bcba3a90fcb4da455be14f"
@@ -3872,6 +4040,13 @@
    "file": "drake-jimmy-cooks.lrc",
    "kind": "synced",
    "sha": "aca46ec7c3b99437ca6b15e391fbb11692ab2faf930dd23e629b249ec27f0b29"
+  },
+  {
+   "title": "Knife Talk (with 21 Savage ft. Project Pat)",
+   "artist": "Drake, 21 Savage, Project Pat",
+   "file": "drake-knife-talk.lrc",
+   "kind": "synced",
+   "sha": "7e66fc6f8a8ef47e51b5f5a1da79c61765143c2ab6e58ef53f144c397383de87"
   },
   {
    "title": "Knife Talk (with 21 Savage ft. Project Pat)",
@@ -3984,6 +4159,13 @@
    "file": "eric-bellinger-fetty-wap-2-chainz-valet-feat-fetty-wap-and-2-chainz.lrc",
    "kind": "synced",
    "sha": "e39a4d90984c264331257c6b1106b074e6328eaad9a671ccdce6d7eaf7534303"
+  },
+  {
+   "title": "5500 Degrees (feat. Lil Baby, 42 Dugg & Rylo Rodriguez)",
+   "artist": "EST Gee, Lil Baby, 42 Dugg, Rylo Rodriguez",
+   "file": "est-gee-5500-degrees.lrc",
+   "kind": "synced",
+   "sha": "e134de9966c691734988dc48ff5f93cb7dee3ecf599be644f51872179dc6fe8a"
   },
   {
    "title": "5500 Degrees (feat. Lil Baby, 42 Dugg & Rylo Rodriguez)",
@@ -4513,6 +4695,13 @@
   {
    "title": "FoReal",
    "artist": "G Herbo, Southside",
+   "file": "g-herbo-foreal.lrc",
+   "kind": "synced",
+   "sha": "131be824618a3ce6ec7d729b6ea3f5f8d1c2509f59ffc0e8d17c3f05d9d89099"
+  },
+  {
+   "title": "FoReal",
+   "artist": "G Herbo, Southside",
    "file": "g-herbo-foreal.txt",
    "kind": "plain",
    "sha": "70cf55462a55095bac9eaae2f977104a42590b34f8646930cccdc3f561cc7632"
@@ -4572,6 +4761,13 @@
    "file": "g-herbo-ptsd.lrc",
    "kind": "synced",
    "sha": "e404a34709b98425ff6f19d6b577a9279af52224f607c9e6e30b8e3eadf4a83b"
+  },
+  {
+   "title": "Reason",
+   "artist": "G Herbo",
+   "file": "g-herbo-reason.lrc",
+   "kind": "synced",
+   "sha": "bf6e8e7ad0b31a75611bbb6b112e1ba7345b125ce50966f6fed2d747576fa16e"
   },
   {
    "title": "Reason",
@@ -4744,6 +4940,13 @@
   {
    "title": "My Kitchen",
    "artist": "Gucci Mane",
+   "file": "gucci-mane-my-kitchen.lrc",
+   "kind": "synced",
+   "sha": "ed6be1fce2ce82f22f7e8be736a0dfb25534c882a4ef5b5762bf135349db99e3"
+  },
+  {
+   "title": "My Kitchen",
+   "artist": "Gucci Mane",
    "file": "gucci-mane-my-kitchen.txt",
    "kind": "plain",
    "sha": "a5c710985576075fd97f02bd1cecb8b7d8b3cd75310314f6594522dc77f94f6b"
@@ -4849,9 +5052,23 @@
   {
    "title": "Goat Talk 2",
    "artist": "Hotboii, Polo G",
+   "file": "hotboii-goat-talk-2.lrc",
+   "kind": "synced",
+   "sha": "4b4916a290a22a5925252a994003b5e7c1bd70bc1fd1ada4bc6c4aefb978a78b"
+  },
+  {
+   "title": "Goat Talk 2",
+   "artist": "Hotboii, Polo G",
    "file": "hotboii-goat-talk-2.txt",
    "kind": "plain",
    "sha": "3c0bb2e7790bb932fe3c48c2cdefb31d82bf36b6a4c646e9a458a0dd2e19d7e5"
+  },
+  {
+   "title": "I Really (feat. 42 Dugg & Moneybagg Yo)",
+   "artist": "Hotboii, 42 Dugg, Moneybagg Yo",
+   "file": "hotboii-i-really.lrc",
+   "kind": "synced",
+   "sha": "89c05b4965886ebc0ccf0046b5b9b9ef7b428bb61c40ac2681e4760a58233d1d"
   },
   {
    "title": "I Really (feat. 42 Dugg & Moneybagg Yo)",
@@ -5003,6 +5220,13 @@
   {
    "title": "Oh Shhh...(with Travis Scott)",
    "artist": "Ice Spice, Travis Scott",
+   "file": "ice-spice-oh-shhh.lrc",
+   "kind": "synced",
+   "sha": "843efba09d1bbe1e0122337e9e205c25cf27d742ab46e68c3938718da4b37e4b"
+  },
+  {
+   "title": "Oh Shhh...(with Travis Scott)",
+   "artist": "Ice Spice, Travis Scott",
    "file": "ice-spice-oh-shhh.txt",
    "kind": "plain",
    "sha": "8e9db14d939a4bf34413a59058e3c1143421bed2f63bd493d481f687a1ef75ca"
@@ -5027,6 +5251,13 @@
    "file": "icewear-vezzo-lil-baby-know-the-difference-feat-lil-baby.lrc",
    "kind": "synced",
    "sha": "ba1819bdd692f89d58adab4466aa6bc71226afd2775e65538445ff57f52dbf77"
+  },
+  {
+   "title": "Motion (feat. Babyface Ray) - Remix",
+   "artist": "Icewear Vezzo, Babyface Ray",
+   "file": "icewear-vezzo-motion.lrc",
+   "kind": "synced",
+   "sha": "67d14bacd0ce16e814489437c0739fd88ebc797f08ccada9b042be36cb84e6d2"
   },
   {
    "title": "Motion (feat. Babyface Ray) - Remix",
@@ -5325,6 +5556,13 @@
   {
    "title": "All Life Long",
    "artist": "Juice WRLD",
+   "file": "juice-wrld-all-life-long.lrc",
+   "kind": "synced",
+   "sha": "fbc2e3c6b8e8a4e2875b859a18258a222b2aaba3600f078aadaea9bcbfc2a5e9"
+  },
+  {
+   "title": "All Life Long",
+   "artist": "Juice WRLD",
    "file": "juice-wrld-all-life-long.txt",
    "kind": "plain",
    "sha": "8ccc5a002e28c66e08e4b6d5194b67170e73676f468a637062151f0d526a30e6"
@@ -5524,6 +5762,13 @@
    "file": "juice-wrld-flaws-and-sins.lrc",
    "kind": "synced",
    "sha": "6d33d5703bdbc256d99645e5c07fe52b08406037c932ffeb8988e1511de43712"
+  },
+  {
+   "title": "Floor It",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-floor-it.lrc",
+   "kind": "synced",
+   "sha": "a007eba8da770eda10cb8394818b3b7cce1088cfe6914465fad60dc1f380d112"
   },
   {
    "title": "Floor It",
@@ -5734,6 +5979,13 @@
    "file": "juice-wrld-no-good.lrc",
    "kind": "synced",
    "sha": "86e5912f60262dfd45047305e12cc035eac1e02db1266f3d4716a3244b882d67"
+  },
+  {
+   "title": "ON GOD (feat. Young Thug)",
+   "artist": "Juice WRLD, Young Thug",
+   "file": "juice-wrld-on-god.lrc",
+   "kind": "synced",
+   "sha": "af6bf950d9d27657d37120cd284ced8cb49e9e343d50ab1453d2c4ffc2dcfad5"
   },
   {
    "title": "ON GOD (feat. Young Thug)",
@@ -5955,6 +6207,13 @@
   {
    "title": "World Tour (Aquafina)",
    "artist": "Juice WRLD",
+   "file": "juice-wrld-world-tour.lrc",
+   "kind": "synced",
+   "sha": "c1b8f9ad36ca3f4196a336256b89b8a8d385e4bc4304d4205fd19df2af656f2f"
+  },
+  {
+   "title": "World Tour (Aquafina)",
+   "artist": "Juice WRLD",
    "file": "juice-wrld-world-tour.txt",
    "kind": "plain",
    "sha": "4b41a4b7141aef3298d7001bfa4cf67382eef8e1683f57ac642c21c871cdb078"
@@ -6158,6 +6417,13 @@
   {
    "title": "World Domination",
    "artist": "King Hendrick$",
+   "file": "king-hendrick-world-domination.lrc",
+   "kind": "synced",
+   "sha": "68412853434d30a787bef639226aa440a37b2db7585d73ad8099dccaaac2bafc"
+  },
+  {
+   "title": "World Domination",
+   "artist": "King Hendrick$",
    "file": "king-hendrick-world-domination.txt",
    "kind": "plain",
    "sha": "5b69873109967db17144065dcd9d72b335c90af2289c6449dbab7483419401c1"
@@ -6308,6 +6574,13 @@
    "file": "king-von-ride.lrc",
    "kind": "synced",
    "sha": "837c82d5bfc20ee115e0436dd1c7dc318ea4caa3f5a8ed233ca076e3d007a894"
+  },
+  {
+   "title": "Rollin (feat. YNW Melly)",
+   "artist": "King Von, YNW Melly",
+   "file": "king-von-rollin.lrc",
+   "kind": "synced",
+   "sha": "c403b9f4d59873ce6081a05c36ae93a67899fd6dd049e9b23664cad452f124bc"
   },
   {
    "title": "Rollin (feat. YNW Melly)",
@@ -6914,6 +7187,13 @@
   {
    "title": "Dead Fresh",
    "artist": "Lil Baby",
+   "file": "lil-baby-dead-fresh.lrc",
+   "kind": "synced",
+   "sha": "9338f85dd663b71fb1e6c3042fbab37d3896ad7d2150d5308dd9c1eda9e1bd94"
+  },
+  {
+   "title": "Dead Fresh",
+   "artist": "Lil Baby",
    "file": "lil-baby-dead-fresh.txt",
    "kind": "plain",
    "sha": "81f79df5a18022010edf1b675567d103fcd25b185e6c6592cd72e1d5054a048a"
@@ -7036,6 +7316,13 @@
    "file": "lil-baby-i-am.lrc",
    "kind": "synced",
    "sha": "9c440688370a1cc360d6267ff489b9a78d13780aff4b545fa01e631c83b24a92"
+  },
+  {
+   "title": "If You Want To",
+   "artist": "Lil Baby, Lil Durk",
+   "file": "lil-baby-if-you-want-to.lrc",
+   "kind": "synced",
+   "sha": "6de5af0a64c2875b3cce08d7a41b230e142903e2c384fa0d689acd8e7a234a99"
   },
   {
    "title": "If You Want To",
@@ -7250,6 +7537,13 @@
   {
    "title": "U-Digg (feat. 42 Dugg & Veeze)",
    "artist": "Lil Baby, 42 Dugg, Veeze",
+   "file": "lil-baby-u-digg.lrc",
+   "kind": "synced",
+   "sha": "e73fa2f44b0a43f2e8d4fdfec2fd5070d1671757da5055d955c1d2ce99f36837"
+  },
+  {
+   "title": "U-Digg (feat. 42 Dugg & Veeze)",
+   "artist": "Lil Baby, 42 Dugg, Veeze",
    "file": "lil-baby-u-digg.txt",
    "kind": "plain",
    "sha": "8613236e15bc8c199dd8ac99ca22ea2bff03dec46f899cfe271c8ea273310e81"
@@ -7316,6 +7610,13 @@
    "file": "lil-double-0-percocet-stripper-joint.txt",
    "kind": "plain",
    "sha": "643ed74bd769fca43cd2caf4f79f3176513f8480c1086a0f47d4f583d0831f11"
+  },
+  {
+   "title": "U Sellin Dope (with Future)",
+   "artist": "Lil Double 0, Future",
+   "file": "lil-double-0-u-sellin-dope.lrc",
+   "kind": "synced",
+   "sha": "6fd0f6eb520517e9b17007fd06d4f1e8869136e61cc61974af1439778885bbf1"
   },
   {
    "title": "U Sellin Dope (with Future)",
@@ -7957,6 +8258,13 @@
   {
    "title": "Ransom (with Juice WRLD) - Remix",
    "artist": "Lil Tecca, Juice WRLD",
+   "file": "lil-tecca-ransom.lrc",
+   "kind": "synced",
+   "sha": "1c0aaabfc1b6aa5159cc3d6f5e72df3113ba425107ccb8b9ce549903abcaff66"
+  },
+  {
+   "title": "Ransom (with Juice WRLD) - Remix",
+   "artist": "Lil Tecca, Juice WRLD",
    "file": "lil-tecca-ransom.txt",
    "kind": "plain",
    "sha": "0e415d027d46f1b8bd6047d2e3a90db9362f0e2f4f46620cba42d0b8e46db666"
@@ -8296,6 +8604,13 @@
    "file": "lil-yachty-a-cold-sunday.lrc",
    "kind": "synced",
    "sha": "e2b7d32ee981672767198f65bf8788feccb886cb1fccfc3abe14b5b43ec9013f"
+  },
+  {
+   "title": "Coffin",
+   "artist": "Lil Yachty",
+   "file": "lil-yachty-coffin.lrc",
+   "kind": "synced",
+   "sha": "a2404b5f3d08a67edc9782596977ddbe777e89b71493e67dd27fbe8d31838578"
   },
   {
    "title": "Coffin",
@@ -8800,6 +9115,13 @@
    "file": "metro-boomin-too-many-nights.lrc",
    "kind": "synced",
    "sha": "7aa5f1bd1c8886a53e8425d6213c6371c7dc79f3319195b948d7f1459423fc9e"
+  },
+  {
+   "title": "Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]",
+   "artist": "Metro Boomin, 21 Savage, Mustafa",
+   "file": "metro-boomin-walk-em-down-dont-kill-civilians.lrc",
+   "kind": "synced",
+   "sha": "5b54810a2214c337fe1b1afd4c83c627bef916e5e5e6695c5c5f300758ba00b2"
   },
   {
    "title": "Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]",
@@ -9770,6 +10092,13 @@
   {
    "title": "Tomorrow Will Be Better",
    "artist": "Nino Paid",
+   "file": "nino-paid-tomorrow-will-be-better.lrc",
+   "kind": "synced",
+   "sha": "77b39a42bf446c2dbd191a9c11c0e911d6fde4cf068ad693315bbae8ecab23ab"
+  },
+  {
+   "title": "Tomorrow Will Be Better",
+   "artist": "Nino Paid",
    "file": "nino-paid-tomorrow-will-be-better.txt",
    "kind": "plain",
    "sha": "4eea39e7e37393f0fba2b8cd77e284353fc4550557ae484b31e92cd36b2976a9"
@@ -9854,6 +10183,13 @@
   {
    "title": "Gang Baby",
    "artist": "NLE Choppa",
+   "file": "nle-choppa-gang-baby.lrc",
+   "kind": "synced",
+   "sha": "2734d152faa85bfc97499e8f9e1a7057e2e718332123dd0451ff91da02f6cf80"
+  },
+  {
+   "title": "Gang Baby",
+   "artist": "NLE Choppa",
    "file": "nle-choppa-gang-baby.txt",
    "kind": "plain",
    "sha": "dcedd78df596df86822ddb504ba258023f11a998bc7c2d743be39d5f5f55906e"
@@ -9878,6 +10214,13 @@
    "file": "nle-choppa-jumpin.lrc",
    "kind": "synced",
    "sha": "93e9ccf0d3375e5919851d9e95bc23f4dfea20f62910f40abb22c092e0795e7f"
+  },
+  {
+   "title": "Lick Me Baby",
+   "artist": "NLE Choppa",
+   "file": "nle-choppa-lick-me-baby.lrc",
+   "kind": "synced",
+   "sha": "9afb9e5aa512579a4b37c4aa46c50d77aec489773261587eee01f859f4f295ae"
   },
   {
    "title": "Lick Me Baby",
@@ -9920,6 +10263,13 @@
    "file": "nle-choppa-shotta-flow-3.lrc",
    "kind": "synced",
    "sha": "b5587cc6b9ff0e029d8b08e3c4bae7bb055f5ce78f289af224e22cde4cedc97e"
+  },
+  {
+   "title": "Shotta Flow 4 (feat. Chief Keef)",
+   "artist": "NLE Choppa, Chief Keef",
+   "file": "nle-choppa-shotta-flow-4.lrc",
+   "kind": "synced",
+   "sha": "b4a0ac73209a3f1d8280311eeb17b44e3ae4c367be71b63ae0aa3b48a0d4b501"
   },
   {
    "title": "Shotta Flow 4 (feat. Chief Keef)",
@@ -10039,6 +10389,13 @@
    "file": "ohgeesy-geekaleek.lrc",
    "kind": "synced",
    "sha": "8bb6b9572fe95c9d73b874e9ff5cb168a079be6e4fa809aff27a60a73c1749f7"
+  },
+  {
+   "title": "Make tha Trap Say Aye (feat. Gucci Mane)",
+   "artist": "OJ Da Juiceman, Gucci Mane",
+   "file": "oj-da-juiceman-make-tha-trap-say-aye.lrc",
+   "kind": "synced",
+   "sha": "51469be779307e64bead1091d5701f2432a6d89f7755d82464d4c14c1eddeb36"
   },
   {
    "title": "Make tha Trap Say Aye (feat. Gucci Mane)",
@@ -10904,6 +11261,13 @@
   {
    "title": "Baby",
    "artist": "Quality Control, Lil Baby, DaBaby",
+   "file": "quality-control-baby.lrc",
+   "kind": "synced",
+   "sha": "19ce5d19ec46540376c4a52ac262cf5d93dcadfd6e740adf37883c0951d899bf"
+  },
+  {
+   "title": "Baby",
+   "artist": "Quality Control, Lil Baby, DaBaby",
    "file": "quality-control-baby.txt",
    "kind": "plain",
    "sha": "5b1dd2d8f8da1065f469b917e873af023d5096f2ba1d7d8e5a3788c66803e566"
@@ -10932,9 +11296,23 @@
   {
    "title": "ABG",
    "artist": "Quando Rondo",
+   "file": "quando-rondo-abg.lrc",
+   "kind": "synced",
+   "sha": "2cd7820bf7c5cf4951920395b07f61d62aa6129d71901efafa2fbc9714ef3eaa"
+  },
+  {
+   "title": "ABG",
+   "artist": "Quando Rondo",
    "file": "quando-rondo-abg.txt",
    "kind": "plain",
    "sha": "cc1a145cf5a6e474c72ce9e0b6849c4813426bf88010eea9220930e05a5563d3"
+  },
+  {
+   "title": "They See",
+   "artist": "Quando Rondo",
+   "file": "quando-rondo-they-see.lrc",
+   "kind": "synced",
+   "sha": "5445189ed259f8b2f5b65cad74dade4b11674c1869b60b606b3a1e86303b1120"
   },
   {
    "title": "They See",
@@ -11229,6 +11607,13 @@
    "file": "rio-da-yung-og-dope-fein-friday.lrc",
    "kind": "synced",
    "sha": "f4a5465a3527a5bca28b32b286b8893b7ea5e300df4b6a65054740fa7090e73e"
+  },
+  {
+   "title": "Dumb N Dumber Flo",
+   "artist": "Rio Da Yung Og, Rmc Mike",
+   "file": "rio-da-yung-og-dumb-n-dumber-flo.lrc",
+   "kind": "synced",
+   "sha": "6568abcab056062a518e2c6a2949d2a4d4388d756ced31c4fc55aaddf746fa18"
   },
   {
    "title": "Dumb N Dumber Flo",
@@ -11639,6 +12024,13 @@
   {
    "title": "Braggin Rights (feat. VonOff1700, YN Jay & Baby Money)",
    "artist": "Rmc Mike, Rio Da Yung Og, VonOff1700, YN Jay, Baby Money",
+   "file": "rmc-mike-braggin-rights.lrc",
+   "kind": "synced",
+   "sha": "27c2163bea7eb4912125987f64e45060b01782b757f96dee9d5bbb13b9e70c8e"
+  },
+  {
+   "title": "Braggin Rights (feat. VonOff1700, YN Jay & Baby Money)",
+   "artist": "Rmc Mike, Rio Da Yung Og, VonOff1700, YN Jay, Baby Money",
    "file": "rmc-mike-braggin-rights.txt",
    "kind": "plain",
    "sha": "38b55d86646e7424af57d68ab8a95596ccd2ad2dffea1107910e6296264d623d"
@@ -12020,6 +12412,13 @@
    "file": "sauce-walka-peso-peso-ogdberry-4-pints.lrc",
    "kind": "synced",
    "sha": "02d03dab5e6a1f3d6fb8bdbda3923748d3b24fe5bc8f00b5afbbadb52bbd6b67"
+  },
+  {
+   "title": "Rules (feat. Bossman Dlow)",
+   "artist": "Sauce Walka, BossMan Dlow",
+   "file": "sauce-walka-rules.lrc",
+   "kind": "synced",
+   "sha": "98538cb9e4bbc0011e5396a15947b78d50f1cb6377f3ffebcec8d8d0a28459e7"
   },
   {
    "title": "Rules (feat. Bossman Dlow)",
@@ -12528,6 +12927,13 @@
   {
    "title": "Crashouts (feat. BabyChiefDoit & Baby Kia)",
    "artist": "Sugarhill Ddot, BabyChiefDoit, Baby Kia",
+   "file": "sugarhill-ddot-crashouts.lrc",
+   "kind": "synced",
+   "sha": "dd288cd6a54be6862dfa46a8caa9273bc35cae8ef4cae05af7b18ab1793eaf8f"
+  },
+  {
+   "title": "Crashouts (feat. BabyChiefDoit & Baby Kia)",
+   "artist": "Sugarhill Ddot, BabyChiefDoit, Baby Kia",
    "file": "sugarhill-ddot-crashouts.txt",
    "kind": "plain",
    "sha": "89f869e70751c7a9f7babfe5990633a35c6424c4bcdb6b698e14412ef58b1ec3"
@@ -12628,7 +13034,14 @@
    "artist": "Tay-K, 21 Savage, Young Nudy",
    "file": "tay-k-the-race.lrc",
    "kind": "synced",
-   "sha": "b3f4267433868801047ea3829727b5f86c77e01ea4738d856529a3121c31ad82"
+   "sha": "667261bd15e94a411794b447eccf6fbbc97dc349f441af5b397062f0b38e1ef5"
+  },
+  {
+   "title": "The Race - Remix",
+   "artist": "Tay-K, 21 Savage, Young Nudy",
+   "file": "tay-k-the-race.txt",
+   "kind": "plain",
+   "sha": "2f4d0990bc3f9817593c31e8c8f95032cbaf5823bd90829b4589034317e24e09"
   },
   {
    "title": "First Day Out",
@@ -12647,6 +13060,13 @@
   {
    "title": "Gorgeous",
    "artist": "Tee Grizzley, Skilla Baby",
+   "file": "tee-grizzley-gorgeous.lrc",
+   "kind": "synced",
+   "sha": "c57d464cb10a962d9e8cad54dade901bc0e51672e229aa13aba2740758b109bc"
+  },
+  {
+   "title": "Gorgeous",
+   "artist": "Tee Grizzley, Skilla Baby",
    "file": "tee-grizzley-gorgeous.txt",
    "kind": "plain",
    "sha": "1091aad54549e61d3ee8ed4146e73d0502e225977a9c673d1f6a7a62881a88b6"
@@ -12657,6 +13077,13 @@
    "file": "tee-grizzley-grand-theft-auto-vi-ikyfl-from-gtavi-the-album.lrc",
    "kind": "synced",
    "sha": "62c121459d325de8b6c2bb2db50d1acee979fdc41b3c05659caf9bb44979cd09"
+  },
+  {
+   "title": "Robbery Part Two",
+   "artist": "Tee Grizzley",
+   "file": "tee-grizzley-robbery-part-two.lrc",
+   "kind": "synced",
+   "sha": "d6a6911b4bf96bfafebc40d82fdaf8b976fdd205f7c7cb459a615fffae6ceb0c"
   },
   {
    "title": "Robbery Part Two",
@@ -13501,6 +13928,13 @@
   {
    "title": "DARK BROTHERHOOD (feat. Lil Baby)",
    "artist": "Trippie Redd, Lil Baby",
+   "file": "trippie-redd-dark-brotherhood.lrc",
+   "kind": "synced",
+   "sha": "5c336d807e020d1cfc1df28d3fd7ffcf011c8b3877c8601947fb4a9d17a686d3"
+  },
+  {
+   "title": "DARK BROTHERHOOD (feat. Lil Baby)",
+   "artist": "Trippie Redd, Lil Baby",
    "file": "trippie-redd-dark-brotherhood.txt",
    "kind": "plain",
    "sha": "5c205b1585d15058386bce47c02d42100768b3c992d8604b0d7447b774552678"
@@ -14138,6 +14572,13 @@
   {
    "title": "Trunk Muzik",
    "artist": "Yelawolf",
+   "file": "yelawolf-trunk-muzik.lrc",
+   "kind": "synced",
+   "sha": "e4a6e08e8dbeb4d22d9ae035474bbff979fcdbde03d16417accb70a8e2005858"
+  },
+  {
+   "title": "Trunk Muzik",
+   "artist": "Yelawolf",
    "file": "yelawolf-trunk-muzik.txt",
    "kind": "plain",
    "sha": "1e01e4730fada3ce25e0929cd0861937a21474f73983effdab58f3cef2c433ec"
@@ -14404,6 +14845,13 @@
   {
    "title": "Top Off",
    "artist": "YNW Melly, YNW BSlime, YNW SmokeDaLoc",
+   "file": "ynw-melly-top-off.lrc",
+   "kind": "synced",
+   "sha": "57d3978a861aa7648538aebccaaf506bc0eb9bb8f321529288863a4496c99d9f"
+  },
+  {
+   "title": "Top Off",
+   "artist": "YNW Melly, YNW BSlime, YNW SmokeDaLoc",
    "file": "ynw-melly-top-off.txt",
    "kind": "plain",
    "sha": "9671ef0ba578daa414cd087d4c38952a9174988bb3d05303cc286c44a1870d4b"
@@ -14561,6 +15009,13 @@
    "file": "youngboy-never-broke-again-bring-the-hook.lrc",
    "kind": "synced",
    "sha": "546d24405b221206ebeb8aefdd359b8f9668183f0d44f56ce443f9f8a5303f85"
+  },
+  {
+   "title": "Diamond Teeth Samurai",
+   "artist": "YoungBoy Never Broke Again",
+   "file": "youngboy-never-broke-again-diamond-teeth-samurai.lrc",
+   "kind": "synced",
+   "sha": "9876761a658db3dcacec4c6667dc2997623a19484f714c0bd16304dca4d5688d"
   },
   {
    "title": "Diamond Teeth Samurai",
