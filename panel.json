@@ -1,43 +1,43 @@
 {
  "v": 1,
- "generated_at": "2026-11-22T14:43:45Z",
+ "generated_at": "2026-12-17T14:43:16Z",
  "brief": {
-  "date": "2026-11-22",
-  "generated_at": "2026-11-22T14:43:45Z",
-  "headline": "Sunday Nov 22 — quiet Sunday, Thanksgiving week ahead, Trippie show in 13 days",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:43:16Z",
+  "headline": "Thursday Dec 17 — Workday item due today, DoorDash reminder tomorrow",
   "highlights": [
    {
-    "kind": "calendar",
-    "title": "Trippie Redd in Springfield on Sat Dec 5",
-    "detail": "With TopOppGen at The Regency Live — evening show"
+    "kind": "task",
+    "title": "Workday acknowledgement due today, Thu Dec 17",
+    "detail": "Overdue acknowledgement; completion still unconfirmed"
    },
    {
     "kind": "calendar",
-    "title": "Daily concerts check today at noon",
-    "detail": "Checking St. Louis, Evansville, Nashville, Joliet and upcoming Chicago shows"
-   },
-   {
-    "kind": "fyi",
-    "title": "Thanksgiving week posts run through Tue Nov 24",
-    "detail": "Public Nuisance posts continue across the store channels through Tuesday"
+    "title": "Glasses availability check today, Thu Dec 17",
+    "detail": "Weekly check for Muse on your glasses"
    },
    {
     "kind": "task",
-    "title": "PS5 Rent One follow-up on Mon Nov 23",
-    "detail": "Store closed Sunday — confirmation and delivery scheduling resumes Monday"
+    "title": "DoorDash address reminder Fri Dec 18",
+    "detail": "Address due by Jan 1 for the tax form"
    },
    {
     "kind": "fyi",
-    "title": "Muse on glasses weekly check Thu Nov 26",
-    "detail": "Watching for a confirmed live date for the Gen 2 glasses"
+    "title": "Screen protector estimated by Dec 23",
+    "detail": "Matte protector in transit and delayed"
+   },
+   {
+    "kind": "task",
+    "title": "SIU bill past its Dec 10 due date",
+    "detail": "Registration stays blocked until the balance is addressed or a plan is set up"
    }
   ],
-  "decide_count": 12
+  "decide_count": 16
  },
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-11-22T14:43:45Z",
+  "reported_at": "2026-12-17T14:43:16Z",
   "source": "peanut"
  }
 }
