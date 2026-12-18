@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18 09:45 CST",
- "updated_epoch": 1797608732,
- "library_songs": 2322,
+ "updated": "2026-12-18 13:50 CST",
+ "updated_epoch": 1797623453,
+ "library_songs": 2324,
  "total": 1030,
- "done": 903,
- "open": 127,
+ "done": 904,
+ "open": 126,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 46,
+  "has_lyrics_needs_sync": 45,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 700,
-   "open": 102
+   "done": 701,
+   "open": 101
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "babychiefdoit-yeyeezytunechiweezy",
+   "when": "Dec 18 10:54"
+  },
   {
    "slug": "rob49-peezy-let-me-know-with-peezy",
    "when": "Dec 18 03:39"
@@ -85,10 +89,6 @@
   {
    "slug": "babytron-caveman",
    "when": "Dec 17 03:03"
-  },
-  {
-   "slug": "sugarhill-ddot-crashouts",
-   "when": "Dec 17 03:01"
   }
  ],
  "transcribing_now": [],
