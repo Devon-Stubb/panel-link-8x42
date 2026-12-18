@@ -1,35 +1,35 @@
 {
  "v": 1,
- "generated_at": "2026-12-17T14:43:16Z",
+ "generated_at": "2026-12-18T14:43:30Z",
  "brief": {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:43:16Z",
-  "headline": "Thursday Dec 17 — Workday item due today, DoorDash reminder tomorrow",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:43:30Z",
+  "headline": "Friday Dec 18 — labels to print and drop today, DoorDash reminder this morning",
   "highlights": [
    {
     "kind": "task",
-    "title": "Workday acknowledgement due today, Thu Dec 17",
-    "detail": "Overdue acknowledgement; completion still unconfirmed"
-   },
-   {
-    "kind": "calendar",
-    "title": "Glasses availability check today, Thu Dec 17",
-    "detail": "Weekly check for Muse on your glasses"
+    "title": "Print and drop the three international labels today",
+    "detail": "All bought last night; Germany order has a noon fulfill-by today, Fri Dec 18"
    },
    {
     "kind": "task",
-    "title": "DoorDash address reminder Fri Dec 18",
+    "title": "DoorDash address reminder today, Fri Dec 18",
     "detail": "Address due by Jan 1 for the tax form"
+   },
+   {
+    "kind": "task",
+    "title": "Front brake pads in stock for pickup today",
+    "detail": "Ceramic sets available locally today; another set arrives Sat Dec 19"
+   },
+   {
+    "kind": "task",
+    "title": "Workday acknowledgement overdue",
+    "detail": "Dec 17 completion ask has passed; completion still unconfirmed"
    },
    {
     "kind": "fyi",
     "title": "Screen protector estimated by Dec 23",
-    "detail": "Matte protector in transit and delayed"
-   },
-   {
-    "kind": "task",
-    "title": "SIU bill past its Dec 10 due date",
-    "detail": "Registration stays blocked until the balance is addressed or a plan is set up"
+    "detail": "Matte protector in transit and delayed; case already picked up"
    }
   ],
   "decide_count": 16
@@ -37,7 +37,7 @@
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-17T14:43:16Z",
+  "reported_at": "2026-12-18T14:43:30Z",
   "source": "peanut"
  }
 }
