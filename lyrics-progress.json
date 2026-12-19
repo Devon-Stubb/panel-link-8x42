@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-19 14:50 CST",
- "updated_epoch": 1797713439,
- "library_songs": 2345,
+ "updated": "2026-12-19 14:55 CST",
+ "updated_epoch": 1797713748,
+ "library_songs": 2346,
  "total": 1051,
- "done": 921,
- "open": 130,
+ "done": 922,
+ "open": 129,
  "by_status": {
   "no_lyrics_yet": 0,
   "has_lyrics_needs_sync": 43,
-  "transcribing": 6,
+  "transcribing": 5,
   "blocked_on_audio": 73
  },
  "tiers": {
   "TopOppGen": {
-   "done": 56,
-   "open": 4
+   "done": 57,
+   "open": 3
   },
   "Rest of playlist": {
    "done": 715,
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "topoppgen-over-whelming",
+   "when": "Dec 19 14:53"
+  },
   {
    "slug": "ynw-melly-save-me-unreleased",
    "when": "Dec 19 13:42"
@@ -85,25 +89,13 @@
   {
    "slug": "ytb-fatt-free-smurk-big-eddie-and-cam",
    "when": "Dec 19 08:10"
-  },
-  {
-   "slug": "polo-g-no-recruits",
-   "when": "Dec 19 08:10"
   }
  ],
  "transcribing_now": [
   "topoppgen hoping unreleased",
-  "topoppgen over whelming"
+  "whotfmixedts paranoid x candyshop"
  ],
  "in_progress": [
-  {
-   "slug": "topoppgen-over-whelming",
-   "title": "Over Whelming",
-   "artist": "TopOppGen",
-   "tier": "TopOppGen",
-   "stage": "Finishing \u2014 checking lines & timing",
-   "detail": "Passes in: enh, raw, small"
-  },
   {
    "slug": "topoppgen-wassup",
    "title": "Wassup",
@@ -212,6 +204,14 @@
    "slug": "dababy-can-t-keep-keisha",
    "title": "Can't Keep Keisha",
    "artist": "DaBaby",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "juice-wrld-denial-3-demo",
+   "title": "DENIAL </3 (demo)",
+   "artist": "Juice WRLD",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
