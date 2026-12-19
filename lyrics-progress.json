@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-19 08:44 CST",
- "updated_epoch": 1797691442,
- "library_songs": 2329,
+ "updated": "2026-12-19 14:04 CST",
+ "updated_epoch": 1797710690,
+ "library_songs": 2345,
  "total": 1051,
- "done": 909,
- "open": 142,
+ "done": 921,
+ "open": 130,
  "by_status": {
-  "no_lyrics_yet": 15,
-  "has_lyrics_needs_sync": 46,
-  "transcribing": 0,
+  "no_lyrics_yet": 0,
+  "has_lyrics_needs_sync": 43,
+  "transcribing": 6,
   "blocked_on_audio": 73
  },
  "tiers": {
   "TopOppGen": {
-   "done": 53,
-   "open": 7
+   "done": 56,
+   "open": 4
   },
   "BabyRu78": {
    "done": 70,
    "open": 20
   },
   "Rest of playlist": {
-   "done": 706,
-   "open": 110
+   "done": 715,
+   "open": 101
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -35,56 +35,114 @@
  },
  "finished_recently": [
   {
+   "slug": "ynw-melly-save-me-unreleased",
+   "when": "Dec 19 13:42"
+  },
+  {
+   "slug": "topoppgen-bonded-trauma-163s-version",
+   "when": "Dec 19 13:33"
+  },
+  {
+   "slug": "rio-da-yung-og-rusty-trigger",
+   "when": "Dec 19 13:33"
+  },
+  {
+   "slug": "rio-da-yung-og-rio-x-tlc-no-scrubs",
+   "when": "Dec 19 12:21"
+  },
+  {
+   "slug": "big30-no-vouch-full-version",
+   "when": "Dec 19 12:10"
+  },
+  {
+   "slug": "lil-uzi-vert-shells-only",
+   "when": "Dec 19 11:57"
+  },
+  {
+   "slug": "g-herbo-ofng",
+   "when": "Dec 19 10:55"
+  },
+  {
+   "slug": "bak-jay-fbg-murda-d-to-da-murda",
+   "when": "Dec 19 10:55"
+  },
+  {
+   "slug": "rio-da-yung-og-different-addy",
+   "when": "Dec 19 10:55"
+  },
+  {
+   "slug": "topoppgen-let-me-hear-it",
+   "when": "Dec 19 10:50"
+  },
+  {
+   "slug": "topoppgen-my-lil-fish",
+   "when": "Dec 19 10:50"
+  },
+  {
+   "slug": "juice-wrld-fire-in-my-lungs",
+   "when": "Dec 19 10:08"
+  },
+  {
    "slug": "ytb-fatt-free-smurk-big-eddie-and-cam",
    "when": "Dec 19 08:10"
   },
   {
    "slug": "polo-g-no-recruits",
    "when": "Dec 19 08:10"
-  },
-  {
-   "slug": "ynw-melly-lovey-dovey",
-   "when": "Dec 19 08:10"
-  },
-  {
-   "slug": "lil-mabu-mr-take-ya-btch",
-   "when": "Dec 19 08:10"
-  },
-  {
-   "slug": "hitkidd-shabooya",
-   "when": "Dec 19 08:10"
-  },
-  {
-   "slug": "babychiefdoit-yeyeezytunechiweezy",
-   "when": "Dec 18 10:54"
-  },
-  {
-   "slug": "rob49-peezy-let-me-know-with-peezy",
-   "when": "Dec 18 03:39"
-  },
-  {
-   "slug": "1900rugrat-lift-yourself-freestyle",
-   "when": "Dec 17 11:07"
-  },
-  {
-   "slug": "vonoff1700-vonno-da-fox",
-   "when": "Dec 17 10:51"
-  },
-  {
-   "slug": "babytron-bumpstockboyz",
-   "when": "Dec 17 10:47"
-  },
-  {
-   "slug": "skilla-baby-black-force-music",
-   "when": "Dec 17 10:46"
-  },
-  {
-   "slug": "kevin-gates-retawdid-fa-real",
-   "when": "Dec 17 10:41"
   }
  ],
- "transcribing_now": [],
+ "transcribing_now": [
+  "whotfmixedts shit talkin pt 2 x biggie"
+ ],
  "in_progress": [
+  {
+   "slug": "whotfmixedts-shit-talkin-pt-2-x-biggie",
+   "title": "Shit Talkin' Pt. 2 X Biggie",
+   "artist": "whotfmixedts",
+   "tier": "Rest of playlist",
+   "stage": "Transcribing now",
+   "detail": "pass.py \u00b7 enh pass \u00b7 running 00:29"
+  },
+  {
+   "slug": "topoppgen-over-whelming",
+   "title": "Over Whelming",
+   "artist": "TopOppGen",
+   "tier": "TopOppGen",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
+  },
+  {
+   "slug": "topoppgen-wassup",
+   "title": "Wassup",
+   "artist": "TopOppGen",
+   "tier": "TopOppGen",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
+  },
+  {
+   "slug": "topoppgen-crocodile",
+   "title": "crocodile",
+   "artist": "TopOppGen",
+   "tier": "TopOppGen",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
+  },
+  {
+   "slug": "topoppgen-hoping-unreleased",
+   "title": "hoping (unreleased)",
+   "artist": "TopOppGen",
+   "tier": "TopOppGen",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
+  },
+  {
+   "slug": "whotfmixedts-paranoid-x-candyshop",
+   "title": "Paranoid X Candyshop",
+   "artist": "whotfmixedts",
+   "tier": "Rest of playlist",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
+  },
   {
    "slug": "krispylife-kidd-certified-motion",
    "title": "Certified Motion",
@@ -153,54 +211,6 @@
    "slug": "dababy-can-t-keep-keisha",
    "title": "Can't Keep Keisha",
    "artist": "DaBaby",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "bak-jay-fbg-murda-d-to-da-murda",
-   "title": "D To Da Murda",
-   "artist": "BAK Jay, FBG Murda",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-denial-3-demo",
-   "title": "DENIAL </3 (demo)",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-emotional-overdose-extended",
-   "title": "Emotional Overdose EXTENDED",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
-   "title": "First One (feat. YTB Fatt)",
-   "artist": "VonOff1700, YTB Fatt",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-forever",
-   "title": "Forever",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "2 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "key-glock-going-hard-bonus",
-   "title": "Going Hard (Bonus)",
-   "artist": "Key Glock",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
