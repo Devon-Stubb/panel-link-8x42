@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19 08:10 CST",
- "updated_epoch": 1797689440,
+ "updated": "2026-12-19 08:17 CST",
+ "updated_epoch": 1797689860,
  "library_songs": 2329,
  "total": 1051,
- "done": 904,
- "open": 147,
+ "done": 909,
+ "open": 142,
  "by_status": {
-  "no_lyrics_yet": 21,
-  "has_lyrics_needs_sync": 45,
+  "no_lyrics_yet": 15,
+  "has_lyrics_needs_sync": 46,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -21,8 +21,8 @@
    "open": 20
   },
   "Rest of playlist": {
-   "done": 701,
-   "open": 115
+   "done": 706,
+   "open": 110
   },
   "AZIEDOESNTEXIST": {
    "done": 21,
@@ -34,6 +34,26 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "ytb-fatt-free-smurk-big-eddie-and-cam",
+   "when": "Dec 19 08:10"
+  },
+  {
+   "slug": "polo-g-no-recruits",
+   "when": "Dec 19 08:10"
+  },
+  {
+   "slug": "ynw-melly-lovey-dovey",
+   "when": "Dec 19 08:10"
+  },
+  {
+   "slug": "lil-mabu-mr-take-ya-btch",
+   "when": "Dec 19 08:10"
+  },
+  {
+   "slug": "hitkidd-shabooya",
+   "when": "Dec 19 08:10"
+  },
   {
    "slug": "babychiefdoit-yeyeezytunechiweezy",
    "when": "Dec 18 10:54"
