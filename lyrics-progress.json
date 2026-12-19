@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19 14:55 CST",
- "updated_epoch": 1797713748,
- "library_songs": 2346,
+ "updated": "2026-12-19 16:03 CST",
+ "updated_epoch": 1797717793,
+ "library_songs": 2361,
  "total": 1051,
- "done": 922,
- "open": 129,
+ "done": 935,
+ "open": 116,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 43,
-  "transcribing": 5,
+  "has_lyrics_needs_sync": 32,
+  "transcribing": 3,
   "blocked_on_audio": 73
  },
  "tiers": {
@@ -17,8 +17,8 @@
    "open": 3
   },
   "Rest of playlist": {
-   "done": 715,
-   "open": 101
+   "done": 728,
+   "open": 88
   },
   "BabyRu78": {
    "done": 70,
@@ -35,65 +35,64 @@
  },
  "finished_recently": [
   {
+   "slug": "vonoff1700-maf-teeski-nolimit-faro-swing-it-feat-maf-teeski-big-opp",
+   "when": "Dec 19 16:02"
+  },
+  {
+   "slug": "dababy-can-t-keep-keisha",
+   "when": "Dec 19 16:02"
+  },
+  {
+   "slug": "bak-jay-right-now",
+   "when": "Dec 19 15:57"
+  },
+  {
+   "slug": "popwrld-telepathy-pt-2",
+   "when": "Dec 19 15:57"
+  },
+  {
+   "slug": "skilla-baby-nocap-wifey-feat-nocap",
+   "when": "Dec 19 15:57"
+  },
+  {
+   "slug": "krispylife-kidd-ysr-gramz-hooty-hoo",
+   "when": "Dec 19 15:57"
+  },
+  {
+   "slug": "babychiefdoit-bad-guys-jiggy-jiggy",
+   "when": "Dec 19 15:57"
+  },
+  {
+   "slug": "babytron-bol-bol",
+   "when": "Dec 19 15:54"
+  },
+  {
+   "slug": "bak-jay-3am-in-the-yams",
+   "when": "Dec 19 15:41"
+  },
+  {
+   "slug": "skilla-baby-man-down",
+   "when": "Dec 19 15:40"
+  },
+  {
+   "slug": "1900rugrat-california-girls-remix",
+   "when": "Dec 19 15:38"
+  },
+  {
+   "slug": "whotfmixedts-shit-talkin-pt-2-x-biggie",
+   "when": "Dec 19 15:09"
+  },
+  {
+   "slug": "whotfmixedts-paranoid-x-candyshop",
+   "when": "Dec 19 15:03"
+  },
+  {
    "slug": "topoppgen-over-whelming",
    "when": "Dec 19 14:53"
-  },
-  {
-   "slug": "ynw-melly-save-me-unreleased",
-   "when": "Dec 19 13:42"
-  },
-  {
-   "slug": "topoppgen-bonded-trauma-163s-version",
-   "when": "Dec 19 13:33"
-  },
-  {
-   "slug": "rio-da-yung-og-rusty-trigger",
-   "when": "Dec 19 13:33"
-  },
-  {
-   "slug": "rio-da-yung-og-rio-x-tlc-no-scrubs",
-   "when": "Dec 19 12:21"
-  },
-  {
-   "slug": "big30-no-vouch-full-version",
-   "when": "Dec 19 12:10"
-  },
-  {
-   "slug": "lil-uzi-vert-shells-only",
-   "when": "Dec 19 11:57"
-  },
-  {
-   "slug": "g-herbo-ofng",
-   "when": "Dec 19 10:55"
-  },
-  {
-   "slug": "bak-jay-fbg-murda-d-to-da-murda",
-   "when": "Dec 19 10:55"
-  },
-  {
-   "slug": "rio-da-yung-og-different-addy",
-   "when": "Dec 19 10:55"
-  },
-  {
-   "slug": "topoppgen-let-me-hear-it",
-   "when": "Dec 19 10:50"
-  },
-  {
-   "slug": "topoppgen-my-lil-fish",
-   "when": "Dec 19 10:50"
-  },
-  {
-   "slug": "juice-wrld-fire-in-my-lungs",
-   "when": "Dec 19 10:08"
-  },
-  {
-   "slug": "ytb-fatt-free-smurk-big-eddie-and-cam",
-   "when": "Dec 19 08:10"
   }
  ],
  "transcribing_now": [
-  "topoppgen hoping unreleased",
-  "whotfmixedts paranoid x candyshop"
+  "topoppgen wassup"
  ],
  "in_progress": [
   {
@@ -117,22 +116,6 @@
    "title": "hoping (unreleased)",
    "artist": "TopOppGen",
    "tier": "TopOppGen",
-   "stage": "Finishing \u2014 checking lines & timing",
-   "detail": "Passes in: enh, raw, small"
-  },
-  {
-   "slug": "whotfmixedts-paranoid-x-candyshop",
-   "title": "Paranoid X Candyshop",
-   "artist": "whotfmixedts",
-   "tier": "Rest of playlist",
-   "stage": "Finishing \u2014 checking lines & timing",
-   "detail": "Passes in: enh, raw, small"
-  },
-  {
-   "slug": "whotfmixedts-shit-talkin-pt-2-x-biggie",
-   "title": "Shit Talkin' Pt. 2 X Biggie",
-   "artist": "whotfmixedts",
-   "tier": "Rest of playlist",
    "stage": "Finishing \u2014 checking lines & timing",
    "detail": "Passes in: enh, raw, small"
   },
@@ -161,22 +144,6 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "bak-jay-1900rugrat-fbg-murda-3am-in-the-yams-feat-1900rugrat",
-   "title": "3AM In The Yams (feat. 1900Rugrat)",
-   "artist": "BAK Jay, 1900Rugrat, FBG Murda",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "babychiefdoit-bad-guys-jiggy-jiggy",
-   "title": "Bad Guys (Jiggy Jiggy)",
-   "artist": "BabyChiefDoit",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
    "slug": "lil-double-0-big-head",
    "title": "Big Head",
    "artist": "Lil Double 0",
@@ -185,33 +152,65 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "babytron-bol-bol",
-   "title": "Bol-Bol",
-   "artist": "BabyTron",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "1900rugrat-california-girls-remix",
-   "title": "California Girls Remix",
-   "artist": "1900Rugrat, -",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "dababy-can-t-keep-keisha",
-   "title": "Can't Keep Keisha",
-   "artist": "DaBaby",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
    "slug": "juice-wrld-denial-3-demo",
    "title": "DENIAL </3 (demo)",
    "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "juice-wrld-emotional-overdose-extended",
+   "title": "Emotional Overdose EXTENDED",
+   "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
+   "title": "First One (feat. YTB Fatt)",
+   "artist": "VonOff1700, YTB Fatt",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "juice-wrld-forever",
+   "title": "Forever",
+   "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "2 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "key-glock-going-hard-bonus",
+   "title": "Going Hard (Bonus)",
+   "artist": "Key Glock",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "rio-da-yung-og-how-to-run",
+   "title": "How To Run",
+   "artist": "Rio Da Yung Og",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "loser-theorem-natalie",
+   "title": "Natalie",
+   "artist": "loser_theorem",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "paygotti-no-chicken",
+   "title": "No Chicken",
+   "artist": "PayGotti",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
