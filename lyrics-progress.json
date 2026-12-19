@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19 14:04 CST",
- "updated_epoch": 1797710690,
+ "updated": "2026-12-19 14:38 CST",
+ "updated_epoch": 1797712706,
  "library_songs": 2345,
  "total": 1051,
  "done": 921,
@@ -91,18 +91,8 @@
    "when": "Dec 19 08:10"
   }
  ],
- "transcribing_now": [
-  "whotfmixedts shit talkin pt 2 x biggie"
- ],
+ "transcribing_now": [],
  "in_progress": [
-  {
-   "slug": "whotfmixedts-shit-talkin-pt-2-x-biggie",
-   "title": "Shit Talkin' Pt. 2 X Biggie",
-   "artist": "whotfmixedts",
-   "tier": "Rest of playlist",
-   "stage": "Transcribing now",
-   "detail": "pass.py \u00b7 enh pass \u00b7 running 00:29"
-  },
   {
    "slug": "topoppgen-over-whelming",
    "title": "Over Whelming",
@@ -138,6 +128,14 @@
   {
    "slug": "whotfmixedts-paranoid-x-candyshop",
    "title": "Paranoid X Candyshop",
+   "artist": "whotfmixedts",
+   "tier": "Rest of playlist",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
+  },
+  {
+   "slug": "whotfmixedts-shit-talkin-pt-2-x-biggie",
+   "title": "Shit Talkin' Pt. 2 X Biggie",
    "artist": "whotfmixedts",
    "tier": "Rest of playlist",
    "stage": "Finishing \u2014 checking lines & timing",
