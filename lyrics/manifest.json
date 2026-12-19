@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T14:17:37Z",
- "count": 2329,
+ "generated_at": "2026-12-19T20:41:57Z",
+ "count": 2345,
  "songs": [
   {
    "title": "CARNIVAL",
@@ -2215,6 +2215,20 @@
    "sha": "67018a623d591255aa2c707cd77481079aa34c79d58074f945042a2930f9531c"
   },
   {
+   "title": "D To Da Murda",
+   "artist": "BAK Jay, FBG Murda",
+   "file": "bak-jay-fbg-murda-d-to-da-murda.lrc",
+   "kind": "synced",
+   "sha": "c095d680be4399000c3921ca278ac178b6705b9b7bb32fe3b4e686763ba59193"
+  },
+  {
+   "title": "D To Da Murda",
+   "artist": "BAK Jay, FBG Murda",
+   "file": "bak-jay-fbg-murda-d-to-da-murda.txt",
+   "kind": "plain",
+   "sha": "4c99d0d8792979739a4585712ab6fff8346d91da92fe654f0ac60fc30db37d96"
+  },
+  {
    "title": "Feeling Good",
    "artist": "BAK Jay",
    "file": "bak-jay-feeling-good.lrc",
@@ -2717,6 +2731,13 @@
    "file": "big30-neighborhood-heroes.lrc",
    "kind": "synced",
    "sha": "addb28830a70ac740d2346416075bb0a35c367e71e1792237b55aa5cdbf148ef"
+  },
+  {
+   "title": "No Vouch (Full Version)",
+   "artist": "BIG30",
+   "file": "big30-no-vouch-full-version.lrc",
+   "kind": "synced",
+   "sha": "dafe23934ac55c385aebaf91065986f43c0d802f7d58ab26e965e7584eab407e"
   },
   {
    "title": "Opp Pacc",
@@ -5010,9 +5031,16 @@
   {
    "title": "OFNG",
    "artist": "G Herbo",
+   "file": "g-herbo-ofng.lrc",
+   "kind": "synced",
+   "sha": "d4e244519c0bffa0b39435dce6341fa43f0e1ff56aadcdbfe41b55a6c349f4c5"
+  },
+  {
+   "title": "OFNG",
+   "artist": "G Herbo",
    "file": "g-herbo-ofng.txt",
    "kind": "plain",
-   "sha": "142a3ef76effd258e83b4094adc3aae7a61f53574ccbfce96841de6251d35bae"
+   "sha": "8a270efd3f243ce1c71f09d3569a787552c75ba72eaec571a808b59298a400f9"
   },
   {
    "title": "PTSD",
@@ -6077,6 +6105,13 @@
    "file": "juice-wrld-everlasting-love.lrc",
    "kind": "synced",
    "sha": "a4814a46062ff3c02f3015f7b861581f48b4b834bf9ed26e3aba3068e8ef6e19"
+  },
+  {
+   "title": "Fire In My Lungs",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-fire-in-my-lungs.lrc",
+   "kind": "synced",
+   "sha": "860da5dfd04ba121a31593a5de5ef5f08ccf6a5a16902bec600b575faffc33e0"
   },
   {
    "title": "Flaws And Sins",
@@ -8919,6 +8954,13 @@
    "file": "lil-uzi-vert-sanguine-paradise.lrc",
    "kind": "synced",
    "sha": "347677d93b80007a6cc4c2172fa3bcfba3125cedb294378fc026d785d3b7e208"
+  },
+  {
+   "title": "Shells only",
+   "artist": "Lil Uzi Vert",
+   "file": "lil-uzi-vert-shells-only.lrc",
+   "kind": "synced",
+   "sha": "255cb9caf977f93eb8afe2d562f093b80f7bf5b284d8b1d9ce6337ed72765488"
   },
   {
    "title": "Space High",
@@ -12288,6 +12330,20 @@
    "sha": "d71241eaa75c173d9fb2783e0f17f20c1d69ef5c8501ab41ce29822e88cfe8b3"
   },
   {
+   "title": "Different Addy",
+   "artist": "Rio Da Yung OG",
+   "file": "rio-da-yung-og-different-addy.lrc",
+   "kind": "synced",
+   "sha": "77408795654120c380d56cddac06675c3dff7f7dc395791edc6b805cb6731335"
+  },
+  {
+   "title": "Different Addy",
+   "artist": "Rio Da Yung OG",
+   "file": "rio-da-yung-og-different-addy.txt",
+   "kind": "plain",
+   "sha": "3d0980e1f628732b8344aa92f3fbd369e06d5035167f2afd09d83a6fe36eb077"
+  },
+  {
    "title": "Do Dat",
    "artist": "Rio Da Yung Og",
    "file": "rio-da-yung-og-do-dat.lrc",
@@ -12498,6 +12554,13 @@
    "sha": "0066d828c54a276d1032db530f5d3dee3ee1caa08acd9c1e49915a78be6024c8"
   },
   {
+   "title": "RIO X TLC NO SCRUBS",
+   "artist": "Rio Da Yung OG",
+   "file": "rio-da-yung-og-rio-x-tlc-no-scrubs.lrc",
+   "kind": "synced",
+   "sha": "d6f397ddfeb90a801448aaf4953a13ea30e7a5028b35a9d11f45ce00e34dd6d1"
+  },
+  {
    "title": "8 Ounces",
    "artist": "Rio Da Yung Og, Rmc Mike",
    "file": "rio-da-yung-og-rmc-mike-8-ounces.lrc",
@@ -12580,6 +12643,13 @@
    "file": "rio-da-yung-og-rmc-mike-testers-feat-rmc-mike.lrc",
    "kind": "synced",
    "sha": "528a699142895dcef7e2f8d0d37389fd7ff993884601039042ba172a7e16ed81"
+  },
+  {
+   "title": "Rusty Trigger",
+   "artist": "Rio Da Yung OG",
+   "file": "rio-da-yung-og-rusty-trigger.lrc",
+   "kind": "synced",
+   "sha": "cacfb838b2c9689d74a0c28a54526c0268563e0c6da6e4fcc2062f7f28d1c92f"
   },
   {
    "title": "S.O.T.B.",
@@ -14150,6 +14220,13 @@
    "sha": "eec59b51e220de4a6cc3048b17c224c2ba5b2589eaa8ae95099af923b71e8140"
   },
   {
+   "title": "Bonded Trauma (163s version)",
+   "artist": "TopOppGen",
+   "file": "topoppgen-bonded-trauma-163s-version.lrc",
+   "kind": "synced",
+   "sha": "c926574547aa3cb98228b133bc8341be8c7dc3122524e589b035881e4d56c3cd"
+  },
+  {
    "title": "Bonded Trauma",
    "artist": "TopOppGen",
    "file": "topoppgen-bonded-trauma.lrc",
@@ -14388,6 +14465,20 @@
    "sha": "978cfc87e352f391023ea03817fd7ff445fe310e64ab7c73d6090d82eb4dc953"
   },
   {
+   "title": "Let Me Hear It",
+   "artist": "TopOppGen",
+   "file": "topoppgen-let-me-hear-it.lrc",
+   "kind": "synced",
+   "sha": "4ddfb19278824b33855de9f49407a9bc7189390603a874994d68c7f0700ae04f"
+  },
+  {
+   "title": "Let Me Hear It",
+   "artist": "TopOppGen",
+   "file": "topoppgen-let-me-hear-it.txt",
+   "kind": "plain",
+   "sha": "15cd3b3b8914be00d128f0dba07ba97276292dfbaa4df96a2b5d862140ac1ee0"
+  },
+  {
    "title": "lotus",
    "artist": "TopOppGen",
    "file": "topoppgen-lotus.lrc",
@@ -14435,6 +14526,20 @@
    "file": "topoppgen-middle-school.txt",
    "kind": "plain",
    "sha": "48c95b31a16f992e97217778448e5d4ce86681e7114dc555306fb3a8e0a27637"
+  },
+  {
+   "title": "My Lil Fish",
+   "artist": "TopOppGen",
+   "file": "topoppgen-my-lil-fish.lrc",
+   "kind": "synced",
+   "sha": "7ffd2729d4345669bbe951f85479aac47d0447b25c6f2ab8fbb823907f1ac32f"
+  },
+  {
+   "title": "My Lil Fish",
+   "artist": "TopOppGen",
+   "file": "topoppgen-my-lil-fish.txt",
+   "kind": "plain",
+   "sha": "f447cc14e2270212cb35569d49ed4e1c58eea826eaf1c34917f13604c0ff04ac"
   },
   {
    "title": "numb",
@@ -15674,6 +15779,13 @@
    "file": "ynw-melly-no-heart.lrc",
    "kind": "synced",
    "sha": "41e6b918148196fd905a2c78cd54963d6ca5c6d2f920c9e11e7ce897450b5576"
+  },
+  {
+   "title": "Save Me (unreleased)",
+   "artist": "YNW Melly",
+   "file": "ynw-melly-save-me-unreleased.lrc",
+   "kind": "synced",
+   "sha": "a96aa474baf777b7a71eccf05b096fc6b7b47af4051608552fad6d5240410ff9"
   },
   {
    "title": "Save Me",
