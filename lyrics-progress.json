@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20 10:40 CST",
- "updated_epoch": 1797784839,
- "library_songs": 2374,
+ "updated": "2026-12-20 11:22 CST",
+ "updated_epoch": 1797787346,
+ "library_songs": 2378,
  "total": 1051,
- "done": 949,
- "open": 102,
+ "done": 951,
+ "open": 100,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 28,
+  "has_lyrics_needs_sync": 26,
   "transcribing": 1,
   "blocked_on_audio": 73
  },
@@ -17,8 +17,8 @@
    "open": 0
   },
   "Rest of playlist": {
-   "done": 739,
-   "open": 77
+   "done": 741,
+   "open": 75
   },
   "BabyRu78": {
    "done": 70,
@@ -34,6 +34,14 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "fwc-big-key-fwc-cashgang-flamed-up-feat-fwc-cashgang",
+   "when": "Dec 20 11:01"
+  },
+  {
+   "slug": "yn-jay-rio-da-yung-og-louie-ray-distrokid-feat-rio-da-yung-og-louie-ray",
+   "when": "Dec 20 11:01"
+  },
   {
    "slug": "jdot-breezy-dope-slangin",
    "when": "Dec 19 18:52"
@@ -81,14 +89,6 @@
   {
    "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
    "when": "Dec 19 16:14"
-  },
-  {
-   "slug": "dcg-brothers-2rare-on-the-ground-feat-2rare",
-   "when": "Dec 19 16:14"
-  },
-  {
-   "slug": "topoppgen-hoping-unreleased",
-   "when": "Dec 19 16:03"
   }
  ],
  "transcribing_now": [],
@@ -139,7 +139,7 @@
    "artist": "Juice WRLD",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
+   "detail": "2 of 3 passes in \u2014 more transcription queued"
   },
   {
    "slug": "juice-wrld-emotional-overdose-extended",
