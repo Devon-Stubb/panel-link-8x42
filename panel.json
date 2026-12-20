@@ -1,20 +1,15 @@
 {
  "v": 1,
- "generated_at": "2026-12-19T14:43:01Z",
+ "generated_at": "2026-12-20T14:43:33Z",
  "brief": {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T14:43:01Z",
-  "headline": "Saturday Dec 19 — lyrics feed refreshed this morning, quiet weekend ahead",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T14:43:33Z",
+  "headline": "Sunday Dec 20 — quiet Sunday, brake order re-placed, design drop tomorrow",
   "highlights": [
-   {
-    "kind": "fyi",
-    "title": "Lyrics feed published this morning",
-    "detail": "Feed verified at 2,329 songs after this morning's push, Sat Dec 19"
-   },
    {
     "kind": "calendar",
     "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Sat Dec 19 at noon"
+    "detail": "Daily check runs Sun Dec 20 at noon"
    },
    {
     "kind": "calendar",
@@ -23,11 +18,16 @@
    },
    {
     "kind": "fyi",
+    "title": "Brake order re-placed early today",
+    "detail": "Replacement order placed Sun Dec 20; first-order cancellation still unconfirmed"
+   },
+   {
+    "kind": "fyi",
     "title": "Screen protector estimated by Dec 23",
     "detail": "Matte protector still in transit and delayed; case already picked up"
    },
    {
-    "kind": "task",
+    "kind": "calendar",
     "title": "Glasses availability check Dec 24",
     "detail": "Weekly check Thu Dec 24; Illinois exclusion still in place at last check"
    }
@@ -37,7 +37,7 @@
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-19T14:43:01Z",
+  "reported_at": "2026-12-20T14:43:33Z",
   "source": "peanut"
  }
 }
