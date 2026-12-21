@@ -1,25 +1,20 @@
 {
  "v": 1,
- "generated_at": "2026-12-20T14:43:33Z",
+ "generated_at": "2026-12-21T14:44:13Z",
  "brief": {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T14:43:33Z",
-  "headline": "Sunday Dec 20 — quiet Sunday, brake order re-placed, design drop tomorrow",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T14:44:13Z",
+  "headline": "Monday Dec 21 — design drop at 10 AM, concerts check at noon, protector due Dec 23",
   "highlights": [
    {
     "kind": "calendar",
-    "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Sun Dec 20 at noon"
+    "title": "Monday design drop at 10 AM",
+    "detail": "Weekly store design drop lands Mon Dec 21; confirmation still pending"
    },
    {
     "kind": "calendar",
-    "title": "Monday design drop at 10 AM",
-    "detail": "Weekly store design drop lands Mon Dec 21"
-   },
-   {
-    "kind": "fyi",
-    "title": "Brake order re-placed early today",
-    "detail": "Replacement order placed Sun Dec 20; first-order cancellation still unconfirmed"
+    "title": "Nearby concerts check today at noon",
+    "detail": "Daily check runs Mon Dec 21 at noon"
    },
    {
     "kind": "fyi",
@@ -30,14 +25,19 @@
     "kind": "calendar",
     "title": "Glasses availability check Dec 24",
     "detail": "Weekly check Thu Dec 24; Illinois exclusion still in place at last check"
+   },
+   {
+    "kind": "fyi",
+    "title": "Brake orders still unconfirmed",
+    "detail": "Replacement order placed Sun Dec 20; first-order cancellation still unconfirmed"
    }
   ],
-  "decide_count": 17
+  "decide_count": 14
  },
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-20T14:43:33Z",
+  "reported_at": "2026-12-21T14:44:13Z",
   "source": "peanut"
  }
 }
