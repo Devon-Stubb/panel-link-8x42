@@ -1,20 +1,15 @@
 {
  "v": 1,
- "generated_at": "2026-12-21T14:44:13Z",
+ "generated_at": "2026-12-22T14:43:35Z",
  "brief": {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T14:44:13Z",
-  "headline": "Monday Dec 21 — design drop at 10 AM, concerts check at noon, protector due Dec 23",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T14:43:35Z",
+  "headline": "Tuesday Dec 22 — concerts check at noon, protector due tomorrow, glasses check Dec 24",
   "highlights": [
    {
     "kind": "calendar",
-    "title": "Monday design drop at 10 AM",
-    "detail": "Weekly store design drop lands Mon Dec 21; confirmation still pending"
-   },
-   {
-    "kind": "calendar",
     "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Mon Dec 21 at noon"
+    "detail": "Daily check runs Tue Dec 22 at noon"
    },
    {
     "kind": "fyi",
@@ -28,16 +23,21 @@
    },
    {
     "kind": "fyi",
+    "title": "New syrup-store orders arrived",
+    "detail": "Several orders came in Dec 21-22; label needs still unconfirmed"
+   },
+   {
+    "kind": "fyi",
     "title": "Brake orders still unconfirmed",
     "detail": "Replacement order placed Sun Dec 20; first-order cancellation still unconfirmed"
    }
   ],
-  "decide_count": 14
+  "decide_count": 15
  },
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-21T14:44:13Z",
+  "reported_at": "2026-12-22T14:43:35Z",
   "source": "peanut"
  }
 }
