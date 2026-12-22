@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20 22:29 CST",
- "updated_epoch": 1797827370,
- "library_songs": 2378,
+ "updated": "2026-12-21 23:13 CST",
+ "updated_epoch": 1797916434,
+ "library_songs": 2380,
  "total": 1051,
- "done": 951,
- "open": 100,
+ "done": 952,
+ "open": 99,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 26,
+  "has_lyrics_needs_sync": 25,
   "transcribing": 1,
   "blocked_on_audio": 73
  },
@@ -17,8 +17,8 @@
    "open": 0
   },
   "Rest of playlist": {
-   "done": 741,
-   "open": 75
+   "done": 742,
+   "open": 74
   },
   "BabyRu78": {
    "done": 70,
@@ -35,64 +35,28 @@
  },
  "finished_recently": [
   {
+   "slug": "rio-da-yung-og-how-to-run",
+   "when": "Dec 21 10:47"
+  },
+  {
    "slug": "fwc-big-key-fwc-cashgang-flamed-up-feat-fwc-cashgang",
    "when": "Dec 20 11:01"
   },
   {
    "slug": "yn-jay-rio-da-yung-og-louie-ray-distrokid-feat-rio-da-yung-og-louie-ray",
    "when": "Dec 20 11:01"
-  },
-  {
-   "slug": "jdot-breezy-dope-slangin",
-   "when": "Dec 19 18:52"
-  },
-  {
-   "slug": "gallery-provence-rio-da-yung-og-da-ghetto",
-   "when": "Dec 19 18:03"
-  },
-  {
-   "slug": "juice-wrld-boss-of-me",
-   "when": "Dec 19 17:48"
-  },
-  {
-   "slug": "juice-wrld-tag",
-   "when": "Dec 19 17:25"
-  },
-  {
-   "slug": "rio-da-yung-og-grindhard-e-rmc-mike-lost-a-person",
-   "when": "Dec 19 17:16"
-  },
-  {
-   "slug": "juice-wrld-quitter-session",
-   "when": "Dec 19 17:02"
-  },
-  {
-   "slug": "rio-da-yung-og-oz-of-crack",
-   "when": "Dec 19 16:59"
-  },
-  {
-   "slug": "rio-da-yung-og-grindhard-e-rmc-mike-alot-to-say",
-   "when": "Dec 19 16:53"
-  },
-  {
-   "slug": "landstrip-chip-g-herbo-babyface-ray-og-parker-trophies",
-   "when": "Dec 19 16:47"
-  },
-  {
-   "slug": "topoppgen-crocodile",
-   "when": "Dec 19 16:22"
-  },
-  {
-   "slug": "topoppgen-wassup",
-   "when": "Dec 19 16:15"
-  },
-  {
-   "slug": "vonoff1700-ytb-fatt-first-one-feat-ytb-fatt",
-   "when": "Dec 19 16:14"
   }
  ],
  "transcribing_now": [],
  "in_progress": [
+  {
+   "slug": "juice-wrld-denial-3-demo",
+   "title": "DENIAL </3 (demo)",
+   "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Finishing \u2014 checking lines & timing",
+   "detail": "Passes in: enh, raw, small"
+  },
   {
    "slug": "krispylife-kidd-certified-motion",
    "title": "Certified Motion",
@@ -134,14 +98,6 @@
    "detail": "2 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "juice-wrld-denial-3-demo",
-   "title": "DENIAL </3 (demo)",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "2 of 3 passes in \u2014 more transcription queued"
-  },
-  {
    "slug": "juice-wrld-emotional-overdose-extended",
    "title": "Emotional Overdose EXTENDED",
    "artist": "Juice WRLD",
@@ -161,14 +117,6 @@
    "slug": "key-glock-going-hard-bonus",
    "title": "Going Hard (Bonus)",
    "artist": "Key Glock",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "rio-da-yung-og-how-to-run",
-   "title": "How To Run",
-   "artist": "Rio Da Yung Og",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
@@ -209,6 +157,14 @@
    "slug": "rio-da-yung-og-a-t-oz-of-crack-a-t-mixxx",
    "title": "Oz of Crack - A.T. mixxx",
    "artist": "Rio Da Yung Og, A.T.",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "nlmb-150-herbo-red-light-freestyle-feat-herbo",
+   "title": "Red Light Freestyle (feat. Herbo)",
+   "artist": "NLMB 150, Herbo",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
