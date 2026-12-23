@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22 02:29 CST",
- "updated_epoch": 1797928180,
- "library_songs": 2380,
+ "updated": "2026-12-23 02:15 CST",
+ "updated_epoch": 1798013721,
+ "library_songs": 2385,
  "total": 1051,
- "done": 952,
- "open": 99,
+ "done": 955,
+ "open": 96,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 25,
-  "transcribing": 1,
+  "has_lyrics_needs_sync": 23,
+  "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
@@ -17,8 +17,8 @@
    "open": 0
   },
   "Rest of playlist": {
-   "done": 742,
-   "open": 74
+   "done": 745,
+   "open": 71
   },
   "BabyRu78": {
    "done": 70,
@@ -35,28 +35,24 @@
  },
  "finished_recently": [
   {
+   "slug": "rio-da-yung-og-crash-dummy",
+   "when": "Dec 22 11:07"
+  },
+  {
+   "slug": "key-glock-going-hard",
+   "when": "Dec 22 10:50"
+  },
+  {
+   "slug": "juice-wrld-denial-3-demo",
+   "when": "Dec 22 10:50"
+  },
+  {
    "slug": "rio-da-yung-og-how-to-run",
    "when": "Dec 21 10:47"
-  },
-  {
-   "slug": "fwc-big-key-fwc-cashgang-flamed-up-feat-fwc-cashgang",
-   "when": "Dec 20 11:01"
-  },
-  {
-   "slug": "yn-jay-rio-da-yung-og-louie-ray-distrokid-feat-rio-da-yung-og-louie-ray",
-   "when": "Dec 20 11:01"
   }
  ],
  "transcribing_now": [],
  "in_progress": [
-  {
-   "slug": "juice-wrld-denial-3-demo",
-   "title": "DENIAL </3 (demo)",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Finishing \u2014 checking lines & timing",
-   "detail": "Passes in: enh, raw, small"
-  },
   {
    "slug": "krispylife-kidd-certified-motion",
    "title": "Certified Motion",
@@ -90,14 +86,6 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "rio-da-yung-og-crash-dummy",
-   "title": "Crash Dummy",
-   "artist": "Rio Da Yung Og",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "2 of 3 passes in \u2014 more transcription queued"
-  },
-  {
    "slug": "juice-wrld-emotional-overdose-extended",
    "title": "Emotional Overdose EXTENDED",
    "artist": "Juice WRLD",
@@ -112,14 +100,6 @@
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "2 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "key-glock-going-hard-bonus",
-   "title": "Going Hard (Bonus)",
-   "artist": "Key Glock",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
    "slug": "loser-theorem-natalie",
@@ -165,6 +145,30 @@
    "slug": "nlmb-150-herbo-red-light-freestyle-feat-herbo",
    "title": "Red Light Freestyle (feat. Herbo)",
    "artist": "NLMB 150, Herbo",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "gucci-mane-ridiculous",
+   "title": "Ridiculous",
+   "artist": "Gucci Mane",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "donut999-rockstar-girl",
+   "title": "Rockstar Girl",
+   "artist": "Donut999",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "baby-smoove-sleep-walking",
+   "title": "Sleep Walking",
+   "artist": "Baby Smoove",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
