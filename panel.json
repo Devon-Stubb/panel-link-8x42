@@ -1,20 +1,20 @@
 {
  "v": 1,
- "generated_at": "2026-12-22T14:43:35Z",
+ "generated_at": "2026-12-23T14:43:01Z",
  "brief": {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:43:35Z",
-  "headline": "Tuesday Dec 22 — concerts check at noon, protector due tomorrow, glasses check Dec 24",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:43:01Z",
+  "headline": "Wednesday Dec 23 — concerts check at noon, protector due today, Christmas in two days",
   "highlights": [
    {
     "kind": "calendar",
     "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Tue Dec 22 at noon"
+    "detail": "Daily check runs Wed Dec 23 at noon"
    },
    {
     "kind": "fyi",
-    "title": "Screen protector estimated by Dec 23",
-    "detail": "Matte protector still in transit and delayed; case already picked up"
+    "title": "Screen protector due today",
+    "detail": "Matte protector estimated to arrive by Wed Dec 23; case already picked up"
    },
    {
     "kind": "calendar",
@@ -24,7 +24,7 @@
    {
     "kind": "fyi",
     "title": "New syrup-store orders arrived",
-    "detail": "Several orders came in Dec 21-22; label needs still unconfirmed"
+    "detail": "More orders came in Dec 22; label needs still unconfirmed"
    },
    {
     "kind": "fyi",
@@ -32,12 +32,12 @@
     "detail": "Replacement order placed Sun Dec 20; first-order cancellation still unconfirmed"
    }
   ],
-  "decide_count": 15
+  "decide_count": 13
  },
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-22T14:43:35Z",
+  "reported_at": "2026-12-23T14:43:01Z",
   "source": "peanut"
  }
 }
