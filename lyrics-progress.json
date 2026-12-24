@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-24 04:00 CST",
- "updated_epoch": 1798106438,
+ "updated": "2026-12-24 14:20 CST",
+ "updated_epoch": 1798143632,
  "library_songs": 2388,
- "total": 1051,
+ "total": 1052,
  "done": 957,
- "open": 94,
+ "open": 95,
  "by_status": {
-  "no_lyrics_yet": 0,
+  "no_lyrics_yet": 1,
   "has_lyrics_needs_sync": 21,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
+  "Rest of playlist": {
+   "done": 747,
+   "open": 70
+  },
   "TopOppGen": {
    "done": 60,
    "open": 0
-  },
-  "Rest of playlist": {
-   "done": 747,
-   "open": 69
   },
   "BabyRu78": {
    "done": 70,
@@ -41,18 +41,6 @@
   {
    "slug": "designerdon-steve-nash-wassup",
    "when": "Dec 23 10:45"
-  },
-  {
-   "slug": "rio-da-yung-og-crash-dummy",
-   "when": "Dec 22 11:07"
-  },
-  {
-   "slug": "key-glock-going-hard",
-   "when": "Dec 22 10:50"
-  },
-  {
-   "slug": "juice-wrld-denial-3-demo",
-   "when": "Dec 22 10:50"
   }
  ],
  "transcribing_now": [],
