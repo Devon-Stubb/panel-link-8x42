@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23 02:25 CST",
- "updated_epoch": 1798014341,
- "library_songs": 2385,
+ "updated": "2026-12-23 22:04 CST",
+ "updated_epoch": 1798085051,
+ "library_songs": 2388,
  "total": 1051,
- "done": 955,
- "open": 96,
+ "done": 957,
+ "open": 94,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 23,
+  "has_lyrics_needs_sync": 21,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
@@ -17,8 +17,8 @@
    "open": 0
   },
   "Rest of playlist": {
-   "done": 745,
-   "open": 71
+   "done": 747,
+   "open": 69
   },
   "BabyRu78": {
    "done": 70,
@@ -35,6 +35,14 @@
  },
  "finished_recently": [
   {
+   "slug": "lil-double-0-percocet-stripper-joint",
+   "when": "Dec 23 10:45"
+  },
+  {
+   "slug": "designerdon-steve-nash-wassup",
+   "when": "Dec 23 10:45"
+  },
+  {
    "slug": "rio-da-yung-og-crash-dummy",
    "when": "Dec 22 11:07"
   },
@@ -45,10 +53,6 @@
   {
    "slug": "juice-wrld-denial-3-demo",
    "when": "Dec 22 10:50"
-  },
-  {
-   "slug": "rio-da-yung-og-how-to-run",
-   "when": "Dec 21 10:47"
   }
  ],
  "transcribing_now": [],
