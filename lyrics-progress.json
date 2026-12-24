@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24 14:35 CST",
- "updated_epoch": 1798144548,
- "library_songs": 2388,
+ "updated": "2026-12-24 15:45 CST",
+ "updated_epoch": 1798148734,
+ "library_songs": 2389,
  "total": 1052,
- "done": 957,
- "open": 95,
+ "done": 958,
+ "open": 94,
  "by_status": {
-  "no_lyrics_yet": 1,
+  "no_lyrics_yet": 0,
   "has_lyrics_needs_sync": 21,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 747,
-   "open": 70
+   "done": 748,
+   "open": 69
   },
   "TopOppGen": {
    "done": 60,
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "juice-wrld-i-had-to",
+   "when": "Dec 24 15:27"
+  },
   {
    "slug": "lil-double-0-percocet-stripper-joint",
    "when": "Dec 23 10:45"
