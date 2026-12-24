@@ -1,35 +1,35 @@
 {
  "v": 1,
- "generated_at": "2026-12-23T14:43:01Z",
+ "generated_at": "2026-12-24T14:43:15Z",
  "brief": {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:43:01Z",
-  "headline": "Wednesday Dec 23 — concerts check at noon, protector due today, Christmas in two days",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T14:43:15Z",
+  "headline": "Thursday Dec 24 — Christmas Eve, glasses and concerts checks today, Christmas tomorrow",
   "highlights": [
    {
     "kind": "calendar",
-    "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Wed Dec 23 at noon"
-   },
-   {
-    "kind": "fyi",
-    "title": "Screen protector due today",
-    "detail": "Matte protector estimated to arrive by Wed Dec 23; case already picked up"
+    "title": "Christmas tomorrow",
+    "detail": "Christmas Day is Fri Dec 25"
    },
    {
     "kind": "calendar",
-    "title": "Glasses availability check Dec 24",
+    "title": "Glasses availability check today",
     "detail": "Weekly check Thu Dec 24; Illinois exclusion still in place at last check"
    },
    {
-    "kind": "fyi",
-    "title": "New syrup-store orders arrived",
-    "detail": "More orders came in Dec 22; label needs still unconfirmed"
+    "kind": "calendar",
+    "title": "Nearby concerts check today at noon",
+    "detail": "Daily check runs Thu Dec 24 at noon"
    },
    {
     "kind": "fyi",
-    "title": "Brake orders still unconfirmed",
-    "detail": "Replacement order placed Sun Dec 20; first-order cancellation still unconfirmed"
+    "title": "MCU watch-through: Hulk is next",
+    "detail": "Iron Man checked off; The Incredible Hulk is next in release order"
+   },
+   {
+    "kind": "fyi",
+    "title": "Steam wishlist sale through Jan 4",
+    "detail": "A wishlist game stays on sale through Mon Jan 4"
    }
   ],
   "decide_count": 13
@@ -37,7 +37,7 @@
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-23T14:43:01Z",
+  "reported_at": "2026-12-24T14:43:15Z",
   "source": "peanut"
  }
 }
