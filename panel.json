@@ -1,30 +1,30 @@
 {
  "v": 1,
- "generated_at": "2026-12-24T14:43:15Z",
+ "generated_at": "2026-12-25T14:43:36Z",
  "brief": {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T14:43:15Z",
-  "headline": "Thursday Dec 24 — Christmas Eve, glasses and concerts checks today, Christmas tomorrow",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:43:36Z",
+  "headline": "Friday Dec 25 — Christmas Day, concerts check at noon, lyrics feed updated",
   "highlights": [
    {
     "kind": "calendar",
-    "title": "Christmas tomorrow",
+    "title": "Christmas Day today",
     "detail": "Christmas Day is Fri Dec 25"
    },
    {
     "kind": "calendar",
-    "title": "Glasses availability check today",
-    "detail": "Weekly check Thu Dec 24; Illinois exclusion still in place at last check"
+    "title": "Nearby concerts check today at noon",
+    "detail": "Daily check runs Fri Dec 25 at noon"
    },
    {
     "kind": "calendar",
-    "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Thu Dec 24 at noon"
+    "title": "Glasses availability check Thu Dec 31",
+    "detail": "Next weekly check Thu Dec 31; Illinois exclusion still in place"
    },
    {
     "kind": "fyi",
-    "title": "MCU watch-through: Hulk is next",
-    "detail": "Iron Man checked off; The Incredible Hulk is next in release order"
+    "title": "Lyrics feed updated Dec 24",
+    "detail": "Feed verified live at 2,389 songs after the Dec 24 publish"
    },
    {
     "kind": "fyi",
@@ -37,7 +37,7 @@
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-24T14:43:15Z",
+  "reported_at": "2026-12-25T14:43:36Z",
   "source": "peanut"
  }
 }
