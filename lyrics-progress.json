@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25 10:05 CST",
- "updated_epoch": 1798214749,
- "library_songs": 2389,
+ "updated": "2026-12-25 15:08 CST",
+ "updated_epoch": 1798232924,
+ "library_songs": 2392,
  "total": 1052,
- "done": 958,
- "open": 94,
+ "done": 960,
+ "open": 92,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 21,
+  "has_lyrics_needs_sync": 19,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 748,
-   "open": 69
+   "done": 750,
+   "open": 67
   },
   "TopOppGen": {
    "done": 60,
@@ -35,16 +35,16 @@
  },
  "finished_recently": [
   {
+   "slug": "loser-theorem-natalie",
+   "when": "Dec 25 11:00"
+  },
+  {
+   "slug": "baby-smoove-sleep-walking",
+   "when": "Dec 25 11:00"
+  },
+  {
    "slug": "juice-wrld-i-had-to",
    "when": "Dec 24 15:27"
-  },
-  {
-   "slug": "lil-double-0-percocet-stripper-joint",
-   "when": "Dec 23 10:45"
-  },
-  {
-   "slug": "designerdon-steve-nash-wassup",
-   "when": "Dec 23 10:45"
   }
  ],
  "transcribing_now": [],
@@ -96,14 +96,6 @@
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "2 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "loser-theorem-natalie",
-   "title": "Natalie",
-   "artist": "loser_theorem",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
    "slug": "paygotti-no-chicken",
@@ -162,9 +154,17 @@
    "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
-   "slug": "baby-smoove-sleep-walking",
-   "title": "Sleep Walking",
-   "artist": "Baby Smoove",
+   "slug": "maf-teeski-g-herbo-throw-feat-g-herbo",
+   "title": "Throw (feat. G Herbo)",
+   "artist": "MAF Teeski, G Herbo",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
+  },
+  {
+   "slug": "juice-wrld-bottle-og",
+   "title": "bottle og",
+   "artist": "Juice WRLD",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
