@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T20:06:19Z",
- "count": 2388,
+ "generated_at": "2026-12-25T00:10:23Z",
+ "count": 2389,
  "songs": [
   {
    "title": "CARNIVAL",
@@ -6315,6 +6315,13 @@
    "file": "juice-wrld-hypnotic-og.lrc",
    "kind": "synced",
    "sha": "a509e100a12ea1042e87cb3e837de698ac22a53a96da4b25925174e0140d2b40"
+  },
+  {
+   "title": "I Had To",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-i-had-to.lrc",
+   "kind": "synced",
+   "sha": "ca1b6880600939d213ea63fbd2ecef0003bee4179565faa99d643b1b70210f60"
   },
   {
    "title": "I'll Be Fine",
