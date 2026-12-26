@@ -1,20 +1,20 @@
 {
  "v": 1,
- "generated_at": "2026-12-25T14:43:36Z",
+ "generated_at": "2026-12-26T17:49:54Z",
  "brief": {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T14:43:36Z",
-  "headline": "Friday Dec 25 — Christmas Day, concerts check at noon, lyrics feed updated",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T17:49:54Z",
+  "headline": "Saturday Dec 26 — home Wi-Fi reconnected, concerts check at noon",
   "highlights": [
    {
     "kind": "calendar",
-    "title": "Christmas Day today",
-    "detail": "Christmas Day is Fri Dec 25"
+    "title": "Nearby concerts check today at noon",
+    "detail": "Daily check runs Sat Dec 26 at noon"
    },
    {
-    "kind": "calendar",
-    "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Fri Dec 25 at noon"
+    "kind": "home",
+    "title": "Home devices back on new Wi-Fi",
+    "detail": "Speaker, cameras, lights, vacuum and AC reconnected Dec 26"
    },
    {
     "kind": "calendar",
@@ -23,8 +23,8 @@
    },
    {
     "kind": "fyi",
-    "title": "Lyrics feed updated Dec 24",
-    "detail": "Feed verified live at 2,389 songs after the Dec 24 publish"
+    "title": "Lyrics library updated Dec 25",
+    "detail": "Queue at 960 done; two new songs finished Dec 25"
    },
    {
     "kind": "fyi",
@@ -37,7 +37,7 @@
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-25T14:43:36Z",
+  "reported_at": "2026-12-26T17:49:54Z",
   "source": "peanut"
  }
 }
