@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T00:10:23Z",
- "count": 2389,
+ "generated_at": "2026-12-26T17:50:00Z",
+ "count": 2402,
  "songs": [
   {
    "title": "CARNIVAL",
@@ -1198,6 +1198,13 @@
    "file": "baby-smoove-overtime.lrc",
    "kind": "synced",
    "sha": "0c7592b7d34525491e7a95a76be08657ad51d758ac4fee63f86dcbfe0265ffad"
+  },
+  {
+   "title": "Sleep Walking",
+   "artist": "Baby Smoove",
+   "file": "baby-smoove-sleep-walking.lrc",
+   "kind": "synced",
+   "sha": "6cdc1a1e10fddc01db97cfd1226ee6e3555b631bd5d508e9ef9f7c1622f0c693"
   },
   {
    "title": "Sleep Walking",
@@ -6254,6 +6261,20 @@
    "sha": "11cf8749632eaa0befa0692d6de3ff8c197c5ed64c025223f49c69b1b11a42e7"
   },
   {
+   "title": "Forever",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-forever.lrc",
+   "kind": "synced",
+   "sha": "ecfa36b56236a74edbf9f45debb23f1e25a24ad6ab0518c5adf77a4c5db08a43"
+  },
+  {
+   "title": "Forever",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-forever.txt",
+   "kind": "plain",
+   "sha": "d36620665dff5e2212f7a1d5a8781a2adea46149666c8d191d5fa58d9b677d03"
+  },
+  {
    "title": "From My Window",
    "artist": "Juice WRLD",
    "file": "juice-wrld-from-my-window.lrc",
@@ -6455,6 +6476,20 @@
    "file": "juice-wrld-monsters-in-my-basement.lrc",
    "kind": "synced",
    "sha": "e8ad214b587297f9888bd345b15aa3e031e0ae676a793e603160cfc81e542ff8"
+  },
+  {
+   "title": "MOVES [PROD. SIDEPCE & NICK MIRA]",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-moves-prod-sidepce-nick-mira.lrc",
+   "kind": "synced",
+   "sha": "c0b73d419fe13dbf0bceaa6751e77ec0b641456b4a4c1b59bbc6e284295a9fe4"
+  },
+  {
+   "title": "MOVES [PROD. SIDEPCE & NICK MIRA]",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-moves-prod-sidepce-nick-mira.txt",
+   "kind": "plain",
+   "sha": "d5435d17cf59d264c403f3502a4465240c0e9e05b30aa4aa7a36173a6b6e115c"
   },
   {
    "title": "My Fault </3 [prod. nick mira]",
@@ -8172,6 +8207,20 @@
    "sha": "3158953cce932901a73ec65f491147c989338b3cf0661641f8ba850e6bdc9159"
   },
   {
+   "title": "200",
+   "artist": "Lil Double 0",
+   "file": "lil-double-0-200.lrc",
+   "kind": "synced",
+   "sha": "b905e735e73e45e1222224ee7af3051c7c86e52fa4e7ab9762afb33561876b5f"
+  },
+  {
+   "title": "200",
+   "artist": "Lil Double 0",
+   "file": "lil-double-0-200.txt",
+   "kind": "plain",
+   "sha": "5130bcdeb64616eea8b055706ca73b98dc3f08bbb2eafa8452462c6042c253fe"
+  },
+  {
    "title": "Been Solid",
    "artist": "Lil Double 0",
    "file": "lil-double-0-been-solid.lrc",
@@ -8181,9 +8230,16 @@
   {
    "title": "Big Head",
    "artist": "Lil Double 0",
+   "file": "lil-double-0-big-head.lrc",
+   "kind": "synced",
+   "sha": "5f474255fd6c1592209bffc809a369bc4312788ac33e1d26f05c944e4b2a66f3"
+  },
+  {
+   "title": "Big Head",
+   "artist": "Lil Double 0",
    "file": "lil-double-0-big-head.txt",
    "kind": "plain",
-   "sha": "38ede64ab5f7d0eb6d734defbfb55aa4308b1bcc381e797f6fffa2efc7605bcd"
+   "sha": "e2d13b7e13ea1d657f0214a7cf7794058010ee87217b8635ad834a81962df71f"
   },
   {
    "title": "Message",
@@ -9439,6 +9495,20 @@
    "sha": "4fa920f8db043146556b8cccefba45831785ca118fe7575fee1d58f8a989e934"
   },
   {
+   "title": "Natalie",
+   "artist": "loser_theorem",
+   "file": "loser-theorem-natalie.lrc",
+   "kind": "synced",
+   "sha": "140299e38d233fe71042fd8e5e92d62557028df7da88ed99f5860b849819112d"
+  },
+  {
+   "title": "Natalie",
+   "artist": "loser_theorem",
+   "file": "loser-theorem-natalie.txt",
+   "kind": "plain",
+   "sha": "a8c13429ef2b8cd0346086d4fec6b8bcd235722f467312cedcd5e2f6f59b2420"
+  },
+  {
    "title": "no mom i’m not depressed get out of my room - stripped",
    "artist": "loser_theorem",
    "file": "loser-theorem-no-mom-im-not-depressed-get-out-of-my-room-stripped.lrc",
@@ -9647,6 +9717,20 @@
    "file": "maf-teeski-free-kd.lrc",
    "kind": "synced",
    "sha": "ee142547101de07b650dd45379f9a6040fd6ca7b643cf2ab10d9c7fc28c609db"
+  },
+  {
+   "title": "Throw (feat. G Herbo)",
+   "artist": "MAF Teeski, G Herbo",
+   "file": "maf-teeski-g-herbo-throw-feat-g-herbo.lrc",
+   "kind": "synced",
+   "sha": "b8c7a7098101cdeff2eaea38189ef7f9f864c324f6f6f6e4f4f4ca775d4b4fbf"
+  },
+  {
+   "title": "Throw (feat. G Herbo)",
+   "artist": "MAF Teeski, G Herbo",
+   "file": "maf-teeski-g-herbo-throw-feat-g-herbo.txt",
+   "kind": "plain",
+   "sha": "0a5da97aa2095657d2aee56ebea06c95b8c6a4dd1a6d113b41ba8c025d4a0211"
   },
   {
    "title": "Gucci",
@@ -11373,9 +11457,16 @@
   {
    "title": "No Chicken",
    "artist": "PayGotti",
+   "file": "paygotti-no-chicken.lrc",
+   "kind": "synced",
+   "sha": "a22d3ec74a7a9432f1e9fd666339e04849b991734eed158062a37f1c9da71307"
+  },
+  {
+   "title": "No Chicken",
+   "artist": "PayGotti",
    "file": "paygotti-no-chicken.txt",
    "kind": "plain",
-   "sha": "e2ca2771fc7c542bcdeeb6065a6e872ff2f2d263a19005b55f63311c0a8f1fa9"
+   "sha": "e6d486714783c7772f84cb7e6339dd083c568ff66119022372f452ab6040ca66"
   },
   {
    "title": "Not Ah Diss",
