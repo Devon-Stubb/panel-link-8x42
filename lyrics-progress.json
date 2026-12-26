@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26 00:21 UTC",
- "updated_epoch": 1798244508,
+ "updated": "2026-12-25 19:12 CST",
+ "updated_epoch": 1798247526,
  "library_songs": 2392,
  "total": 1052,
  "done": 960,
@@ -36,15 +36,15 @@
  "finished_recently": [
   {
    "slug": "loser-theorem-natalie",
-   "when": "Dec 25 17:00"
+   "when": "Dec 25 11:00"
   },
   {
    "slug": "baby-smoove-sleep-walking",
-   "when": "Dec 25 17:00"
+   "when": "Dec 25 11:00"
   },
   {
    "slug": "juice-wrld-i-had-to",
-   "when": "Dec 24 21:27"
+   "when": "Dec 24 15:27"
   }
  ],
  "transcribing_now": [],
