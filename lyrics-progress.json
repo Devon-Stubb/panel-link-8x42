@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26 03:51 CST",
- "updated_epoch": 1798278680,
- "library_songs": 2392,
+ "updated": "2026-12-26 11:49 CST",
+ "updated_epoch": 1798307382,
+ "library_songs": 2402,
  "total": 1052,
- "done": 960,
- "open": 92,
+ "done": 966,
+ "open": 86,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 19,
+  "has_lyrics_needs_sync": 13,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 750,
-   "open": 67
+   "done": 756,
+   "open": 61
   },
   "TopOppGen": {
    "done": 60,
@@ -34,6 +34,30 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "juice-wrld-forever",
+   "when": "Dec 26 11:03"
+  },
+  {
+   "slug": "paygotti-no-chicken",
+   "when": "Dec 26 11:02"
+  },
+  {
+   "slug": "lil-double-0-big-head",
+   "when": "Dec 26 11:02"
+  },
+  {
+   "slug": "maf-teeski-g-herbo-throw-feat-g-herbo",
+   "when": "Dec 26 11:02"
+  },
+  {
+   "slug": "lil-double-0-200",
+   "when": "Dec 26 11:02"
+  },
+  {
+   "slug": "juice-wrld-moves-prod-sidepce-nick-mira",
+   "when": "Dec 26 11:02"
+  },
   {
    "slug": "loser-theorem-natalie",
    "when": "Dec 25 11:00"
@@ -66,41 +90,9 @@
    "detail": "Re-checking specific lines against the audio"
   },
   {
-   "slug": "lil-double-0-200",
-   "title": "200",
-   "artist": "Lil Double 0",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "lil-double-0-big-head",
-   "title": "Big Head",
-   "artist": "Lil Double 0",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
    "slug": "juice-wrld-emotional-overdose-extended",
    "title": "Emotional Overdose EXTENDED",
    "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-forever",
-   "title": "Forever",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "2 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "paygotti-no-chicken",
-   "title": "No Chicken",
-   "artist": "PayGotti",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
@@ -149,14 +141,6 @@
    "slug": "donut999-rockstar-girl",
    "title": "Rockstar Girl",
    "artist": "Donut999",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "maf-teeski-g-herbo-throw-feat-g-herbo",
-   "title": "Throw (feat. G Herbo)",
-   "artist": "MAF Teeski, G Herbo",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
