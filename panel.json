@@ -1,20 +1,20 @@
 {
  "v": 1,
- "generated_at": "2026-12-27T14:43:52Z",
+ "generated_at": "2026-12-28T14:43:08Z",
  "brief": {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T14:43:52Z",
-  "headline": "Sunday Dec 27 — quiet day, concerts check at noon, lyrics feed live",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T14:43:08Z",
+  "headline": "Monday Dec 28 — quiet start, concerts check at noon, lyrics feed live",
   "highlights": [
    {
     "kind": "calendar",
     "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Sun Dec 27 at noon"
+    "detail": "Daily check runs Mon Dec 28 at noon"
    },
    {
     "kind": "fyi",
-    "title": "Lyrics feed live at 2,402 songs",
-    "detail": "Pushed and verified Dec 26; queue at 966 done"
+    "title": "Lyrics feed live, new track staged",
+    "detail": "Live feed at 2,402 songs; queue at 967 done"
    },
    {
     "kind": "home",
@@ -37,7 +37,7 @@
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-27T14:43:52Z",
+  "reported_at": "2026-12-28T14:43:08Z",
   "source": "peanut"
  }
 }
