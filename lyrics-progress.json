@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27 04:11 CST",
- "updated_epoch": 1798366261,
- "library_songs": 2402,
+ "updated": "2026-12-27 15:55 CST",
+ "updated_epoch": 1798408546,
+ "library_songs": 2403,
  "total": 1052,
- "done": 966,
- "open": 86,
+ "done": 967,
+ "open": 85,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 13,
+  "has_lyrics_needs_sync": 12,
   "transcribing": 0,
   "blocked_on_audio": 73
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 756,
-   "open": 61
+   "done": 757,
+   "open": 60
   },
   "TopOppGen": {
    "done": 60,
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "gucci-mane-ridiculous",
+   "when": "Dec 27 10:55"
+  },
   {
    "slug": "juice-wrld-forever",
    "when": "Dec 26 11:03"
@@ -57,14 +61,6 @@
   {
    "slug": "juice-wrld-moves-prod-sidepce-nick-mira",
    "when": "Dec 26 11:02"
-  },
-  {
-   "slug": "loser-theorem-natalie",
-   "when": "Dec 25 11:00"
-  },
-  {
-   "slug": "baby-smoove-sleep-walking",
-   "when": "Dec 25 11:00"
   }
  ],
  "transcribing_now": [],
@@ -121,14 +117,6 @@
    "slug": "nlmb-150-herbo-red-light-freestyle-feat-herbo",
    "title": "Red Light Freestyle (feat. Herbo)",
    "artist": "NLMB 150, Herbo",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "gucci-mane-ridiculous",
-   "title": "Ridiculous",
-   "artist": "Gucci Mane",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
