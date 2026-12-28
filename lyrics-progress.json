@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-28 02:52 CST",
- "updated_epoch": 1798447927,
- "library_songs": 2403,
+ "updated": "2026-12-28 13:01 CST",
+ "updated_epoch": 1798484490,
+ "library_songs": 2407,
  "total": 1052,
- "done": 967,
- "open": 85,
+ "done": 969,
+ "open": 83,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 12,
+  "has_lyrics_needs_sync": 11,
   "transcribing": 0,
-  "blocked_on_audio": 73
+  "blocked_on_audio": 72
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 757,
-   "open": 60
+   "done": 758,
+   "open": 59
   },
   "TopOppGen": {
    "done": 60,
@@ -29,38 +29,22 @@
    "open": 0
   },
   "Gen circle (Klouxt/Cj Wick/lady2x/We Heart Gen)": {
-   "done": 59,
-   "open": 5
+   "done": 60,
+   "open": 4
   }
  },
  "finished_recently": [
   {
+   "slug": "klouxt-sippin-syrup",
+   "when": "Dec 28 11:00"
+  },
+  {
+   "slug": "juice-wrld-sad-smile-og",
+   "when": "Dec 28 11:00"
+  },
+  {
    "slug": "gucci-mane-ridiculous",
    "when": "Dec 27 10:55"
-  },
-  {
-   "slug": "juice-wrld-forever",
-   "when": "Dec 26 11:03"
-  },
-  {
-   "slug": "paygotti-no-chicken",
-   "when": "Dec 26 11:02"
-  },
-  {
-   "slug": "lil-double-0-big-head",
-   "when": "Dec 26 11:02"
-  },
-  {
-   "slug": "maf-teeski-g-herbo-throw-feat-g-herbo",
-   "when": "Dec 26 11:02"
-  },
-  {
-   "slug": "lil-double-0-200",
-   "when": "Dec 26 11:02"
-  },
-  {
-   "slug": "juice-wrld-moves-prod-sidepce-nick-mira",
-   "when": "Dec 26 11:02"
   }
  ],
  "transcribing_now": [],
@@ -80,6 +64,14 @@
    "tier": "Rest of playlist",
    "stage": "Fix in progress",
    "detail": "Re-checking specific lines against the audio"
+  },
+  {
+   "slug": "juice-wrld-734-15-min-version",
+   "title": "734 (15 min version)",
+   "artist": "Juice WRLD",
+   "tier": "Rest of playlist",
+   "stage": "Transcription paused",
+   "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
    "slug": "juice-wrld-emotional-overdose-extended",
