@@ -1,15 +1,20 @@
 {
  "v": 1,
- "generated_at": "2026-12-26T17:49:54Z",
+ "generated_at": "2026-12-27T14:43:52Z",
  "brief": {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T17:49:54Z",
-  "headline": "Saturday Dec 26 — home Wi-Fi reconnected, concerts check at noon",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:43:52Z",
+  "headline": "Sunday Dec 27 — quiet day, concerts check at noon, lyrics feed live",
   "highlights": [
    {
     "kind": "calendar",
     "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Sat Dec 26 at noon"
+    "detail": "Daily check runs Sun Dec 27 at noon"
+   },
+   {
+    "kind": "fyi",
+    "title": "Lyrics feed live at 2,402 songs",
+    "detail": "Pushed and verified Dec 26; queue at 966 done"
    },
    {
     "kind": "home",
@@ -23,21 +28,16 @@
    },
    {
     "kind": "fyi",
-    "title": "Lyrics library updated Dec 25",
-    "detail": "Queue at 960 done; two new songs finished Dec 25"
-   },
-   {
-    "kind": "fyi",
     "title": "Steam wishlist sale through Jan 4",
     "detail": "A wishlist game stays on sale through Mon Jan 4"
    }
   ],
-  "decide_count": 13
+  "decide_count": 12
  },
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-26T17:49:54Z",
+  "reported_at": "2026-12-27T14:43:52Z",
   "source": "peanut"
  }
 }
