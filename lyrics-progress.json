@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 15:20 CST",
- "updated_epoch": 1798579240,
+ "updated": "2026-12-29 15:25 CST",
+ "updated_epoch": 1798579539,
  "library_songs": 2411,
  "total": 1052,
  "done": 971,
@@ -53,6 +53,14 @@
  ],
  "transcribing_now": [],
  "in_progress": [
+  {
+   "slug": "topoppgen-lledo",
+   "title": "Topoppgen Lledo",
+   "artist": "",
+   "tier": "",
+   "stage": "Transcribing now",
+   "detail": "pass.py \u00b7 raw pass \u00b7 running 02:46"
+  },
   {
    "slug": "krispylife-kidd-certified-motion",
    "title": "Certified Motion",
