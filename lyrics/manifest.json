@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T17:50:00Z",
- "count": 2402,
+ "generated_at": "2026-12-29T21:59:12Z",
+ "count": 2419,
  "songs": [
   {
    "title": "CARNIVAL",
@@ -2873,6 +2873,20 @@
    "sha": "8f16e540daf434dac8c566b10b06d0804b386865ad8d29298f08a2f5135acda7"
   },
   {
+   "title": "Lovely",
+   "artist": "Billie Eilish, Juice WRLD, Khalid",
+   "file": "billie-eilish-juice-wrld-khalid-lovely.lrc",
+   "kind": "synced",
+   "sha": "01f98f9ea0ec127a218136f6d8f0a4a96fa774e084df41d8049b620431caf6cd"
+  },
+  {
+   "title": "Lovely",
+   "artist": "Billie Eilish, Juice WRLD, Khalid",
+   "file": "billie-eilish-juice-wrld-khalid-lovely.txt",
+   "kind": "plain",
+   "sha": "c242753713562deb5426bd3997fe31b67dc61a636cc3f3c3c9bfdc4e01df254e"
+  },
+  {
    "title": "OD",
    "artist": "biz",
    "file": "biz-od.lrc",
@@ -5360,9 +5374,16 @@
   {
    "title": "Ridiculous",
    "artist": "Gucci Mane",
+   "file": "gucci-mane-ridiculous.lrc",
+   "kind": "synced",
+   "sha": "d86a9a78fb0cdd318c43714a650179236c0d989ea8c86e2ddfef0c7205c4a915"
+  },
+  {
+   "title": "Ridiculous",
+   "artist": "Gucci Mane",
    "file": "gucci-mane-ridiculous.txt",
    "kind": "plain",
-   "sha": "0cff60b3a2cd03baa18c243225b93f20ee1acf98bde673cd76de06a551700f91"
+   "sha": "6506a1e726075e5d7565beb94b35ac9f16aac6230ee20357c95ca2148ccbe4ef"
   },
   {
    "title": "Rumors (feat. Lil Durk)",
@@ -6212,6 +6233,20 @@
    "sha": "7dedd99dc27606838d9c5025700a3da929751de1de5aa53a3aa536d3a9aad958"
   },
   {
+   "title": "Emotional Overdose EXTENDED",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-emotional-overdose-extended.lrc",
+   "kind": "synced",
+   "sha": "588742bac556c2a4b6e66bf6e0f2b35a0b916936cb364e8084110cb880f0e63a"
+  },
+  {
+   "title": "Emotional Overdose EXTENDED",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-emotional-overdose-extended.txt",
+   "kind": "plain",
+   "sha": "2c85029df2c0126b5e8275dd93de8f5f9e387582ea1a7a718f298c12823f5e88"
+  },
+  {
    "title": "Empty Out Your Pockets",
    "artist": "Juice WRLD",
    "file": "juice-wrld-empty-out-your-pockets.lrc",
@@ -6644,6 +6679,20 @@
    "file": "juice-wrld-run.lrc",
    "kind": "synced",
    "sha": "7341acf1d32d63eed95603543bf3bec041a20beda1e16f1ded9eb5387bffa1ef"
+  },
+  {
+   "title": "Sad/Smile OG Version, Juice WRLD, Juice WRLD only. Smile Remix.",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-sad-smile-og.lrc",
+   "kind": "synced",
+   "sha": "4918706140487e920ae4be7a504f473dc6dec568b550cd5c619f0eaeb74aec43"
+  },
+  {
+   "title": "Sad/Smile OG Version, Juice WRLD, Juice WRLD only. Smile Remix.",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-sad-smile-og.txt",
+   "kind": "plain",
+   "sha": "2448e8d40825dc5b3e2614660f19a4f2f7ebefabef0bdadccd594b9589bb10c4"
   },
   {
    "title": "Scared Of Love",
@@ -7302,6 +7351,20 @@
    "file": "klouxt-perc-day.lrc",
    "kind": "synced",
    "sha": "1fa2265ce750ed3d7638c8ce02fd1a9638608ad546203fb2513daffe13a08ec0"
+  },
+  {
+   "title": "sippin syrup",
+   "artist": "Klouxt",
+   "file": "klouxt-sippin-syrup.lrc",
+   "kind": "synced",
+   "sha": "b222122d803aaf5a03e3b2080f7b7f6fe264699f23ea49f72a5414163ceef396"
+  },
+  {
+   "title": "sippin syrup",
+   "artist": "Klouxt",
+   "file": "klouxt-sippin-syrup.txt",
+   "kind": "plain",
+   "sha": "21940e30531e51267152188c574f7f0ff9d7c2a146923ef8f7b500ba8904b99c"
   },
   {
    "title": "Whip out Fye",
@@ -14787,6 +14850,20 @@
    "sha": "1a70ee17f3433c52efc1b2fd525a8738e22f6baee25eabbe137d3aa34d1ee01e"
   },
   {
+   "title": "imagesofu (YAMS)",
+   "artist": "TopOppGen",
+   "file": "topoppgen-imagesofu-yams.lrc",
+   "kind": "synced",
+   "sha": "d3deda74d0c381eecf5977f45bd2ff7a9a695d3ccb767b435c545b8bd5581422"
+  },
+  {
+   "title": "imagesofu (YAMS)",
+   "artist": "TopOppGen",
+   "file": "topoppgen-imagesofu-yams.txt",
+   "kind": "plain",
+   "sha": "6afda14fcd8fe434377357a7a48d3156167dcf594410753d0080b29449af570a"
+  },
+  {
    "title": "JUMP INA CROWD",
    "artist": "TopOppGen",
    "file": "topoppgen-jump-ina-crowd.lrc",
@@ -14820,6 +14897,20 @@
    "file": "topoppgen-let-me-hear-it.txt",
    "kind": "plain",
    "sha": "15cd3b3b8914be00d128f0dba07ba97276292dfbaa4df96a2b5d862140ac1ee0"
+  },
+  {
+   "title": "LLEDO",
+   "artist": "TopOppGen, BabyDrill",
+   "file": "topoppgen-lledo.lrc",
+   "kind": "synced",
+   "sha": "cd94128a6194eb73b832cc304297680ac68b91d1ee2f3fd19ecaa194dc588ef3"
+  },
+  {
+   "title": "LLEDO",
+   "artist": "TopOppGen, BabyDrill",
+   "file": "topoppgen-lledo.txt",
+   "kind": "plain",
+   "sha": "d346c3d776c734c3930465a5584c8bc021ce8dee46f4d21e6b250690889e74d4"
   },
   {
    "title": "lotus",
@@ -15032,6 +15123,20 @@
    "sha": "bfb7ff2cff9c9577a222ba0be5deb358b6d8265c7a4788173c3aee90c9860686"
   },
   {
+   "title": "take that risk",
+   "artist": "TopOppGen",
+   "file": "topoppgen-take-that-risk.lrc",
+   "kind": "synced",
+   "sha": "380a4eb8bb4f5d8ef14e07741d91484abc1fc5ce44d1f12203e103dd770ca436"
+  },
+  {
+   "title": "take that risk",
+   "artist": "TopOppGen",
+   "file": "topoppgen-take-that-risk.txt",
+   "kind": "plain",
+   "sha": "87382e0af4a3566e51d22f4fa596705c3617cc77f952b411918c7897a50d8086"
+  },
+  {
    "title": "To Me She a 10",
    "artist": "TopOppGen",
    "file": "topoppgen-to-me-she-a-10.lrc",
@@ -15100,6 +15205,20 @@
    "file": "topoppgen-wywdt.lrc",
    "kind": "synced",
    "sha": "c8d4573d494565d645e17611ebc32b3d4bfda4aa088c3b46ac50298124767730"
+  },
+  {
+   "title": "YAMS",
+   "artist": "TopOppGen",
+   "file": "topoppgen-yams.lrc",
+   "kind": "synced",
+   "sha": "d3deda74d0c381eecf5977f45bd2ff7a9a695d3ccb767b435c545b8bd5581422"
+  },
+  {
+   "title": "YAMS",
+   "artist": "TopOppGen",
+   "file": "topoppgen-yams.txt",
+   "kind": "plain",
+   "sha": "6afda14fcd8fe434377357a7a48d3156167dcf594410753d0080b29449af570a"
   },
   {
    "title": "Broke In A Minute",
