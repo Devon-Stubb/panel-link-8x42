@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29 15:35 CST",
- "updated_epoch": 1798580140,
- "library_songs": 2417,
- "total": 1053,
- "done": 972,
+ "updated": "2026-12-29 15:58 CST",
+ "updated_epoch": 1798581523,
+ "library_songs": 2419,
+ "total": 1054,
+ "done": 973,
  "open": 81,
  "by_status": {
   "no_lyrics_yet": 0,
@@ -17,7 +17,7 @@
    "open": 57
   },
   "TopOppGen": {
-   "done": 61,
+   "done": 62,
    "open": 0
   },
   "BabyRu78": {
@@ -34,6 +34,10 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "topoppgen-take-that-risk",
+   "when": "Dec 29 15:49"
+  },
   {
    "slug": "topoppgen-imagesofu-yams",
    "when": "Dec 29 15:33"
@@ -63,9 +67,7 @@
    "when": "Dec 28 11:00"
   }
  ],
- "transcribing_now": [
-  "audio"
- ],
+ "transcribing_now": [],
  "in_progress": [
   {
    "slug": "krispylife-kidd-certified-motion",
