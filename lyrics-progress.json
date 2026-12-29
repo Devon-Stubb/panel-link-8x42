@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29 15:30 CST",
- "updated_epoch": 1798579840,
- "library_songs": 2411,
- "total": 1052,
- "done": 971,
+ "updated": "2026-12-29 15:35 CST",
+ "updated_epoch": 1798580140,
+ "library_songs": 2417,
+ "total": 1053,
+ "done": 972,
  "open": 81,
  "by_status": {
   "no_lyrics_yet": 0,
@@ -17,7 +17,7 @@
    "open": 57
   },
   "TopOppGen": {
-   "done": 60,
+   "done": 61,
    "open": 0
   },
   "BabyRu78": {
@@ -35,6 +35,18 @@
  },
  "finished_recently": [
   {
+   "slug": "topoppgen-imagesofu-yams",
+   "when": "Dec 29 15:33"
+  },
+  {
+   "slug": "topoppgen-yams",
+   "when": "Dec 29 15:33"
+  },
+  {
+   "slug": "topoppgen-lledo",
+   "when": "Dec 29 15:33"
+  },
+  {
    "slug": "billie-eilish-juice-wrld-khalid-lovely",
    "when": "Dec 29 11:04"
   },
@@ -51,7 +63,9 @@
    "when": "Dec 28 11:00"
   }
  ],
- "transcribing_now": [],
+ "transcribing_now": [
+  "audio"
+ ],
  "in_progress": [
   {
    "slug": "krispylife-kidd-certified-motion",
