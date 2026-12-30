@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T21:59:12Z",
- "count": 2419,
+ "generated_at": "2026-12-30T19:17:50Z",
+ "count": 2423,
  "songs": [
   {
    "title": "CARNIVAL",
@@ -6002,6 +6002,20 @@
    "sha": "804879c5a1d216397761d7735abcdfead5474642c75c25df77e1cf0506e2169a"
   },
   {
+   "title": "734 (15 min version)",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-734-15-min-version.lrc",
+   "kind": "synced",
+   "sha": "b15546c95e35f60352166eb3cf40bf896752e60dc2d69af50921471f79d280ea"
+  },
+  {
+   "title": "734 (15 min version)",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-734-15-min-version.txt",
+   "kind": "plain",
+   "sha": "988b8be8feaf4ae9892e83a262a4400a9a814400584084754a7f169fea2a0ae5"
+  },
+  {
    "title": "999wrld- Chrome",
    "artist": "Juice WRLD",
    "file": "juice-wrld-999wrld-chrome.lrc",
@@ -6091,6 +6105,20 @@
    "file": "juice-wrld-both-ways.lrc",
    "kind": "synced",
    "sha": "57252d18afac53fe7b97e8ea338838edb3008edfb1fb7765566423dfac25ea3b"
+  },
+  {
+   "title": "bottle og",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-bottle-og.lrc",
+   "kind": "synced",
+   "sha": "48e55da7b5529d075f72e196e8321b3403c61a2ee5cd2f769e8de2f24cef2e21"
+  },
+  {
+   "title": "bottle og",
+   "artist": "Juice WRLD",
+   "file": "juice-wrld-bottle-og.txt",
+   "kind": "plain",
+   "sha": "ea3401b1dd1f241701ab93e9bee8d05fa8a4682fdcf6048f549511454da48d95"
   },
   {
    "title": "cali girl... where are you </3 (prod. nick mira)",
