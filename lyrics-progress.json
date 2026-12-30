@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-30 04:05 CST",
- "updated_epoch": 1798625137,
- "library_songs": 2419,
+ "updated": "2026-12-30 13:06 CST",
+ "updated_epoch": 1798657603,
+ "library_songs": 2423,
  "total": 1054,
- "done": 973,
- "open": 81,
+ "done": 975,
+ "open": 79,
  "by_status": {
   "no_lyrics_yet": 0,
-  "has_lyrics_needs_sync": 9,
+  "has_lyrics_needs_sync": 7,
   "transcribing": 0,
   "blocked_on_audio": 72
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 760,
-   "open": 57
+   "done": 762,
+   "open": 55
   },
   "TopOppGen": {
    "done": 62,
@@ -34,6 +34,14 @@
   }
  },
  "finished_recently": [
+  {
+   "slug": "juice-wrld-734-15-min-version",
+   "when": "Dec 30 10:46"
+  },
+  {
+   "slug": "juice-wrld-bottle-og",
+   "when": "Dec 30 10:46"
+  },
   {
    "slug": "topoppgen-take-that-risk",
    "when": "Dec 29 15:49"
@@ -57,14 +65,6 @@
   {
    "slug": "juice-wrld-emotional-overdose-extended",
    "when": "Dec 29 11:04"
-  },
-  {
-   "slug": "klouxt-sippin-syrup",
-   "when": "Dec 28 11:00"
-  },
-  {
-   "slug": "juice-wrld-sad-smile-og",
-   "when": "Dec 28 11:00"
   }
  ],
  "transcribing_now": [],
@@ -84,14 +84,6 @@
    "tier": "Rest of playlist",
    "stage": "Fix in progress",
    "detail": "Re-checking specific lines against the audio"
-  },
-  {
-   "slug": "juice-wrld-734-15-min-version",
-   "title": "734 (15 min version)",
-   "artist": "Juice WRLD",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
   },
   {
    "slug": "timbaland-blk-odyssy-on-site",
@@ -129,14 +121,6 @@
    "slug": "donut999-rockstar-girl",
    "title": "Rockstar Girl",
    "artist": "Donut999",
-   "tier": "Rest of playlist",
-   "stage": "Transcription paused",
-   "detail": "1 of 3 passes in \u2014 more transcription queued"
-  },
-  {
-   "slug": "juice-wrld-bottle-og",
-   "title": "bottle og",
-   "artist": "Juice WRLD",
    "tier": "Rest of playlist",
    "stage": "Transcription paused",
    "detail": "1 of 3 passes in \u2014 more transcription queued"
