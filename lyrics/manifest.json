@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T19:17:50Z",
- "count": 2423,
+ "generated_at": "2026-12-31T19:30:48Z",
+ "count": 2433,
  "songs": [
   {
    "title": "CARNIVAL",
@@ -687,6 +687,20 @@
    "file": "4block-lil-mari-ok.lrc",
    "kind": "synced",
    "sha": "2cf8a2b4d02affe8450499e081d05c4727ae6847a2f27933a1da11b983d9d955"
+  },
+  {
+   "title": "NightLife",
+   "artist": "5dirtyVon",
+   "file": "5dirtyvon-nightlife.lrc",
+   "kind": "synced",
+   "sha": "ba8dd09bc11aed1b3c14981ce95dc3b04561f8b7c21e6e7a8d80a1c23be84a92"
+  },
+  {
+   "title": "NightLife",
+   "artist": "5dirtyVon",
+   "file": "5dirtyvon-nightlife.txt",
+   "kind": "plain",
+   "sha": "95fd0c6aa904cc112326cb75378d2ecc249fc06687d5eb0e7b025abb55902f44"
   },
   {
    "title": "BILLY",
@@ -3580,6 +3594,20 @@
    "sha": "3d1ecaf73947cbc9df6feb968ac4ab1daff0c61bd6083da62dd5fe9389a48510"
   },
   {
+   "title": "Sad Songs",
+   "artist": "Cj Wick",
+   "file": "cj-wick-sad-songs.lrc",
+   "kind": "synced",
+   "sha": "557c123c9b03ec47cd11f123f519497eaf588e936689d10c842ea6b282cc8568"
+  },
+  {
+   "title": "Sad Songs",
+   "artist": "Cj Wick",
+   "file": "cj-wick-sad-songs.txt",
+   "kind": "plain",
+   "sha": "5364541aa0d214e899012c1807211805deaa9268b3ce54f8afea1dcf29bef7bf"
+  },
+  {
    "title": "Sedated 2",
    "artist": "Cj Wick",
    "file": "cj-wick-sedated-2.lrc",
@@ -3648,6 +3676,20 @@
    "file": "cj-wick-timeforit.lrc",
    "kind": "synced",
    "sha": "27fe9c83dac23133f6e47827a9a87fc62f08f00336079c83e3e131a5b31039b3"
+  },
+  {
+   "title": "Tired",
+   "artist": "Cj Wick",
+   "file": "cj-wick-tired.lrc",
+   "kind": "synced",
+   "sha": "c61da79e5402aac73e029a005e667d7604893c1c3e24563a5682edf2975aff77"
+  },
+  {
+   "title": "Tired",
+   "artist": "Cj Wick",
+   "file": "cj-wick-tired.txt",
+   "kind": "plain",
+   "sha": "367a2a41764479eacc53e45ba3e0552c9ca62f833a829cdbdad872919821c9b7"
   },
   {
    "title": "Wackem",
@@ -10160,6 +10202,20 @@
    "sha": "aef59fb20c22c468f13a5ef6b0180772a6ac0d1e463cfae73dd62563f4ec92cd"
   },
   {
+   "title": "Coochie Runtz",
+   "artist": "Mg Sleepy, DoubleOTucko, 10TA Lil A",
+   "file": "mg-sleepy-coochie-runtz.lrc",
+   "kind": "synced",
+   "sha": "7219d57c2ca23e44ee2753e01306b9384775c77f8f6f10589bdd48e7136f3ac7"
+  },
+  {
+   "title": "Coochie Runtz",
+   "artist": "Mg Sleepy, DoubleOTucko, 10TA Lil A",
+   "file": "mg-sleepy-coochie-runtz.txt",
+   "kind": "plain",
+   "sha": "0732b820a5bdf2a0a3be955a641c2979190747f92b234e24945aeafd208569d5"
+  },
+  {
    "title": "Dizzzney Land",
    "artist": "Mg Sleepy",
    "file": "mg-sleepy-dizzzney-land.lrc",
@@ -15611,6 +15667,20 @@
    "file": "vonoff1700-dead-n-s.lrc",
    "kind": "synced",
    "sha": "87f29d6a07f01044cd6f62204241d51f1c2df9c0c38e467ccab176cd776cb27d"
+  },
+  {
+   "title": "Dumbass",
+   "artist": "VonOff1700",
+   "file": "vonoff1700-dumbass.lrc",
+   "kind": "synced",
+   "sha": "f02fb5276fc63f42befca7efdc943ed5604e8d4e7a0a4536ca50b63c1d26dd71"
+  },
+  {
+   "title": "Dumbass",
+   "artist": "VonOff1700",
+   "file": "vonoff1700-dumbass.txt",
+   "kind": "plain",
+   "sha": "051c16225c6d19a51811e824b9a6cb7379379fa2af3a9b657d2d896b4e3919d0"
   },
   {
    "title": "First One (feat. YTB Fatt)",
