@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 13:56 CST",
- "updated_epoch": 1798747004,
+ "updated": "2026-12-31 19:56 CST",
+ "updated_epoch": 1798768587,
  "library_songs": 2433,
  "total": 1054,
  "done": 980,
@@ -61,22 +61,6 @@
   {
    "slug": "juice-wrld-bottle-og",
    "when": "Dec 30 10:46"
-  },
-  {
-   "slug": "topoppgen-take-that-risk",
-   "when": "Dec 29 15:49"
-  },
-  {
-   "slug": "topoppgen-imagesofu-yams",
-   "when": "Dec 29 15:33"
-  },
-  {
-   "slug": "topoppgen-yams",
-   "when": "Dec 29 15:33"
-  },
-  {
-   "slug": "topoppgen-lledo",
-   "when": "Dec 29 15:33"
   }
  ],
  "transcribing_now": [],
