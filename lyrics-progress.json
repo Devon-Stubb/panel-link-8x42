@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01 05:56 CST",
- "updated_epoch": 1798804587,
- "library_songs": 2433,
- "total": 1054,
- "done": 980,
+ "updated": "2027-01-01 14:07 CST",
+ "updated_epoch": 1798834054,
+ "library_songs": 2461,
+ "total": 1068,
+ "done": 994,
  "open": 74,
  "by_status": {
   "no_lyrics_yet": 0,
@@ -17,50 +17,78 @@
    "open": 52
   },
   "TopOppGen": {
-   "done": 62,
+   "done": 63,
    "open": 0
   },
   "BabyRu78": {
-   "done": 70,
+   "done": 81,
    "open": 20
   },
   "AZIEDOESNTEXIST": {
-   "done": 21,
+   "done": 22,
    "open": 0
   },
   "Gen circle (Klouxt/Cj Wick/lady2x/We Heart Gen)": {
-   "done": 62,
+   "done": 63,
    "open": 2
   }
  },
  "finished_recently": [
   {
-   "slug": "vonoff1700-dumbass",
-   "when": "Dec 31 11:09"
+   "slug": "klouxt-lledo",
+   "when": "Jan 01 11:23"
   },
   {
-   "slug": "mg-sleepy-coochie-runtz",
-   "when": "Dec 31 11:09"
+   "slug": "aziedoesntexist-strange",
+   "when": "Jan 01 11:23"
   },
   {
-   "slug": "5dirtyvon-nightlife",
-   "when": "Dec 31 11:09"
+   "slug": "babyru78-couple-racks",
+   "when": "Jan 01 11:17"
   },
   {
-   "slug": "cj-wick-tired",
-   "when": "Dec 31 11:09"
+   "slug": "babyru78-geek-bonding",
+   "when": "Jan 01 11:17"
   },
   {
-   "slug": "cj-wick-sad-songs",
-   "when": "Dec 31 11:09"
+   "slug": "babyru78-suki",
+   "when": "Jan 01 11:17"
   },
   {
-   "slug": "juice-wrld-734-15-min-version",
-   "when": "Dec 30 10:46"
+   "slug": "babyru78-scream-br",
+   "when": "Jan 01 11:17"
   },
   {
-   "slug": "juice-wrld-bottle-og",
-   "when": "Dec 30 10:46"
+   "slug": "babyru78-drugs-at-night",
+   "when": "Jan 01 11:17"
+  },
+  {
+   "slug": "babyru78-i-hate-you",
+   "when": "Jan 01 11:17"
+  },
+  {
+   "slug": "babyru78-texas",
+   "when": "Jan 01 11:17"
+  },
+  {
+   "slug": "babyru78-throw-up-two-fingers",
+   "when": "Jan 01 11:17"
+  },
+  {
+   "slug": "babyru78-hunnid-rounds",
+   "when": "Jan 01 11:17"
+  },
+  {
+   "slug": "babyru78-walking-on-a-cloud",
+   "when": "Jan 01 11:17"
+  },
+  {
+   "slug": "babyru78-geeked-bout-you",
+   "when": "Jan 01 11:17"
+  },
+  {
+   "slug": "topoppgen-realest-hit-i-ever-wrote-pt-2",
+   "when": "Jan 01 11:17"
   }
  ],
  "transcribing_now": [],
