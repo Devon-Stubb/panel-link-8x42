@@ -1,43 +1,43 @@
 {
  "v": 1,
- "generated_at": "2026-12-28T14:43:08Z",
+ "generated_at": "2027-01-01T14:42:52Z",
  "brief": {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T14:43:08Z",
-  "headline": "Monday Dec 28 — quiet start, concerts check at noon, lyrics feed live",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T14:42:52Z",
+  "headline": "Friday Jan 1 — New Year's Day, concerts check at noon, lyrics feed live, saved Mac listings to review",
   "highlights": [
    {
     "kind": "calendar",
     "title": "Nearby concerts check today at noon",
-    "detail": "Daily check runs Mon Dec 28 at noon"
+    "detail": "Daily check runs Fri Jan 1 at noon for tonight's nearby shows"
    },
    {
     "kind": "fyi",
-    "title": "Lyrics feed live, new track staged",
-    "detail": "Live feed at 2,402 songs; queue at 967 done"
+    "title": "Lyrics feed live at 2,433 songs",
+    "detail": "Queue at 980 done, 74 open; phone sync still to confirm"
    },
    {
-    "kind": "home",
-    "title": "Home devices back on new Wi-Fi",
-    "detail": "Speaker, cameras, lights, vacuum and AC reconnected Dec 26"
+    "kind": "fyi",
+    "title": "Saved Mac listings ready to review",
+    "detail": "Fourteen listings saved overnight; no sellers messaged yet"
    },
    {
     "kind": "calendar",
-    "title": "Glasses availability check Thu Dec 31",
-    "detail": "Next weekly check Thu Dec 31; Illinois exclusion still in place"
+    "title": "Glasses availability check Thursday",
+    "detail": "Weekly check Thu Jan 7; Illinois exclusion still in place"
    },
    {
     "kind": "fyi",
-    "title": "Steam wishlist sale through Jan 4",
-    "detail": "A wishlist game stays on sale through Mon Jan 4"
+    "title": "Steam wishlist sale ends Jan 4",
+    "detail": "Wishlist sale runs through Mon Jan 4"
    }
   ],
-  "decide_count": 12
+  "decide_count": 14
  },
  "house": {
   "mode": null,
   "in_sync": false,
-  "reported_at": "2026-12-28T14:43:08Z",
+  "reported_at": "2027-01-01T14:42:52Z",
   "source": "peanut"
  }
 }
