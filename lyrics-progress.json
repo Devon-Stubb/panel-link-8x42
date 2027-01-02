@@ -1,19 +1,19 @@
 {
- "updated": "2027-01-02 05:56 CST",
- "updated_epoch": 1798890989,
- "library_songs": 2461,
+ "updated": "2027-01-02 11:46 CST",
+ "updated_epoch": 1798911967,
+ "library_songs": 2501,
  "total": 1068,
- "done": 994,
- "open": 74,
+ "done": 1014,
+ "open": 54,
  "by_status": {
   "no_lyrics_yet": 0,
   "has_lyrics_needs_sync": 7,
   "transcribing": 0,
-  "blocked_on_audio": 67
+  "blocked_on_audio": 47
  },
  "tiers": {
   "Rest of playlist": {
-   "done": 765,
+   "done": 785,
    "open": 52
   },
   "TopOppGen": {
@@ -22,7 +22,7 @@
   },
   "BabyRu78": {
    "done": 81,
-   "open": 20
+   "open": 0
   },
   "AZIEDOESNTEXIST": {
    "done": 22,
@@ -35,60 +35,60 @@
  },
  "finished_recently": [
   {
-   "slug": "klouxt-lledo",
-   "when": "Jan 01 11:23"
+   "slug": "glokk40spaz-when-i-m-awake",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "aziedoesntexist-strange",
-   "when": "Jan 01 11:23"
+   "slug": "glokk40spaz-cleveland",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-couple-racks",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-terabithia",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-geek-bonding",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-die-with-regret",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-suki",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-fix-my-habits",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-scream-br",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-turbo",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-drugs-at-night",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-i-3-techno",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-i-hate-you",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-violet",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-texas",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-save-our-life",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-throw-up-two-fingers",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-2-fa-2",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-hunnid-rounds",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-vanish",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-walking-on-a-cloud",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-who-won",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "babyru78-geeked-bout-you",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-atlantastan",
+   "when": "Jan 02 10:48"
   },
   {
-   "slug": "topoppgen-realest-hit-i-ever-wrote-pt-2",
-   "when": "Jan 01 11:17"
+   "slug": "glokk40spaz-kimber",
+   "when": "Jan 02 10:48"
   }
  ],
  "transcribing_now": [],
